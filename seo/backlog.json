@@ -2769,5 +2769,26 @@
     "done": "2026-11-27",
     "slug": "whoop-subscription",
     "source": "trending"
+  },
+  {
+    "keyword": "oura subscription",
+    "cluster": "alternatives",
+    "intent": "app hunting (cost, what works without it, cancel)",
+    "evidence": "VERIFIED: oura subscription 78, oura app 195 [Bing US 3-month searches in seo/demand.json (2026-11-18)]; Oura Black Friday/Cyber Monday sale Nov 19-30 2026 ($100 off Ring 5, per Oura Promotions page); reddit-latest 2026-11-27 Oura theme ('Is the oura ring really worth it?', Ring 5 sizing threads)",
+    "serp_top": [
+      "coolblue.nl",
+      "androidcentral.com",
+      "androidauthority.com",
+      "bloomberg.com",
+      "tomsguide.com"
+    ],
+    "difficulty": "INFERENCE: medium; SERP is a retailer explainer and subscription news, none states that Apple Health sync needs membership on Gen3+ or gives the post-Oura-on-the-Web cancel path",
+    "nularo_fit": 3,
+    "angle": "Price and free-month rules, 3-year cost table, free vs paid features, Apple Health sync stops without membership, cancel/refund/export steps, Apple Watch route with Nularo by the middle.",
+    "priority": 126,
+    "status": "done",
+    "done": "2026-11-28",
+    "slug": "oura-subscription",
+    "source": "trending"
   }
 ]

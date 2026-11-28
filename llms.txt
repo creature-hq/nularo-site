@@ -5,6 +5,7 @@
 ## Guides
 
 - [How much sleep do I need? And how to check you get it](https://nularo.com/guides/how-much-sleep-do-i-need/): Adults 18 to 60 need 7 or more hours a night, teens 8 to 10. The full CDC table by age, and how to check your real Time Asleep on Apple Watch.
+- [Oura subscription: what it costs, what stops without it](https://nularo.com/guides/oura-subscription/): Oura membership is $5.99 a month or $69.99 a year in the US. What still works without it, how to cancel, and why Apple Health sync stops too.
 - [AutoSleep alternatives for Apple Watch, sorted by why you left](https://nularo.com/guides/autosleep-alternatives/): Too many rings, or Apple's free Sleep Score is enough? 8 AutoSleep alternatives with November 2026 prices, and how to switch without duplicate nights.
 - [WHOOP subscription: what it costs, renewals and how to cancel](https://nularo.com/guides/whoop-subscription/): WHOOP is $199, $239 or $359 a year, paid upfront and auto-renewed. How renewal, pausing, cancelling and refunds work, and the cheaper Apple Watch route.
 - [Bed rotting: what it is, and what it looks like in your data](https://nularo.com/guides/bed-rotting/): Bed rotting means spending a day in bed scrolling or watching TV. What the 2025 sleep survey found, and how a bed rot day shows up in Apple Health.
