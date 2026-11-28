@@ -1,5 +1,5 @@
 {
-  "pulled": "2026-11-27",
+  "pulled": "2026-11-28",
   "source": "Google Autocomplete (US, English)",
   "backlog_demand": [
     {
@@ -10,23 +10,6 @@
       "suggestion_count": 1,
       "suggestions": [
         "widgetable alternatives"
-      ]
-    },
-    {
-      "keyword": "how much sleep do i need",
-      "priority": 19,
-      "exact_in_autocomplete": true,
-      "rank": 1,
-      "suggestion_count": 10,
-      "suggestions": [
-        "how much sleep do i need",
-        "how much sleep do i need calculator",
-        "how much sleep do i need to lose weight",
-        "how much sleep do i need a night",
-        "how much sleep do i need quiz",
-        "how much sleep do i need for muscle growth",
-        "how much sleep do i need pregnant",
-        "how much sleep do i need to grow taller"
       ]
     },
     {
@@ -250,8 +233,8 @@
         "apple health age test",
         "apple health age score",
         "apple health age release date",
-        "apple health age calculator",
-        "apple health age reddit"
+        "apple health age reddit",
+        "apple health age calculator"
       ]
     },
     {
