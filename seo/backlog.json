@@ -2795,5 +2795,28 @@
     "done": "2026-11-28",
     "slug": "oura-subscription",
     "source": "trending"
+  },
+  {
+    "keyword": "sweatcoin alternatives",
+    "cluster": "alternatives",
+    "intent": "listicle",
+    "evidence": "VERIFIED: sweatcoin app 36, stepn 35, walking app 60 [Bing US 3-month searches, seo/demand.json, 2026-11-18]; exact phrase unmeasured, queued in demand-queue.json",
+    "serp_top": [
+      "alternativeto.net",
+      "cbinsights.com",
+      "producthunt.com",
+      "walking-startup.uk",
+      "gigworker.com",
+      "thebudgetdiet.com"
+    ],
+    "difficulty": "VERIFIED: SERP is directories (AlternativeTo, Product Hunt, CB Insights) and money blogs with no App Store terms",
+    "nularo_fit": 2,
+    "angle": "Sorted by what you want back for steps (gift cards, cash at stake, charity, a game, nothing); Sweatcoin's real conversion rate from its help center; Nularo second as the no-money pick.",
+    "priority": 127,
+    "status": "done",
+    "done": "2026-11-29",
+    "slug": "sweatcoin-alternatives",
+    "source": "bing-demand-2026-11-18",
+    "download_test": "A"
   }
 ]
