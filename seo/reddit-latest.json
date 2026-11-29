@@ -1,41 +1,41 @@
 {
- "pulled": "2026-11-28",
+ "pulled": "2026-11-29",
  "window_days": 7,
  "source": "Arctic Shift Reddit archive (reddit.com blocks unauthenticated reads)",
  "posts_scanned": {
-  "AppleWatch": 326,
-  "AppleWatchFitness": 66,
-  "sleep": 313,
-  "whoop": 156,
-  "ouraring": 352,
-  "finch": 353,
-  "nightshift": 126,
-  "getdisciplined": 248,
+  "AppleWatch": 333,
+  "AppleWatchFitness": 55,
+  "sleep": 321,
+  "whoop": 147,
+  "ouraring": 358,
+  "finch": 346,
+  "nightshift": 131,
+  "getdisciplined": 259,
   "selfimprovement": 500,
   "iphone": 500
  },
  "themes": [
   {
    "words": "oura ring",
-   "posts": 19,
+   "posts": 21,
    "examples": [
     "So, how many Oura Ring 4 battery replacements have YOU had? (And is the 5 better?)",
     "Is the oura ring really worth it?",
     "Any Oura Ring or other smart ring users interested in helping with my PhD research?",
     "Anyone looking to buy an Oura Ring? Have an unused Amex Platinum credit",
     "Where’s the Oura ring 5 in size 5?",
-    "Do not buy an oura ring"
+    "Weird crack/water lines on my 2 day old Gold Oura Ring 5?"
    ]
   },
   {
    "words": "night shift",
-   "posts": 15,
+   "posts": 14,
    "examples": [
+    "Night shift and chronic pain options?",
     "Remote night shift ending at 3 AM, unable to fall asleep until 7 AM. How do you trick your body into shutting down?",
-    "How do I tell my managers I can’t work night shift anymore?",
     "New to WHOOP — how do night shift workers stop it logging work as a workout?",
-    "Where do You deal with the guilt of not going to the gym after night shift?",
     "starting my first job, and it's a night shift! any advice?",
+    "Where do You deal with the guilt of not going to the gym after night shift?",
     "ex night shift, now on lates and still up all night. anyone else?"
    ]
   },
@@ -43,44 +43,45 @@
    "words": "asleep fall",
    "posts": 7,
    "examples": [
-    "Remote night shift ending at 3 AM, unable to fall asleep until 7 AM. How do you trick your body into shutting down?",
     "Does exercising before bed actually help you fall asleep faster?",
-    "Struggling to Fall Asleep Until 3:00 AM Every Night—How Can I Reset My Sleep Cycle?",
+    "Remote night shift ending at 3 AM, unable to fall asleep until 7 AM. How do you trick your body into shutting down?",
+    "What are your most effective tips to fall asleep as quickly as possible?",
     "Ways to fall asleep after waking up?",
     "I’ve been struggling with sleep maintenance insomnia for weeks. I fall asleep easily but keep waking up throughout the night. Any advice?i want to sleep normally again",
     "Why can't I fall asleep during the day anymore, even when I'm exhausted?"
    ]
   },
   {
-   "words": "night sleep",
-   "posts": 6,
-   "examples": [
-    "Why does Oura refuse to add an option to say your ring died to delete a night of sleep???",
-    "when do other night shifters sleep?? photo from a recent shoot I did just for funzies",
-    "Does waking up in the middle of the night ruin your sleep?",
-    "Struggling to Fall Asleep Until 3:00 AM Every Night—How Can I Reset My Sleep Cycle?",
-    "I’ve been struggling with sleep maintenance insomnia for weeks. I fall asleep easily but keep waking up throughout the night. Any advice?i want to sleep normally again",
-    "Two sleep scores in one night?"
-   ]
-  },
-  {
    "words": "black friday",
-   "posts": 4,
+   "posts": 5,
    "examples": [
     "Is whoops Black Friday deal a joke?",
     "Is that it for Black Friday?",
+    "Can you renew WHOOP Peak at the Black Friday price every year?",
     "Bought new WHOOP devices during US Black Friday instead of extending—will our existing account data and history stay intact?",
     "Sleep & Black Friday: any tips?"
    ]
   },
   {
-   "words": "schedule sleep",
-   "posts": 4,
+   "words": "night sleep",
+   "posts": 5,
    "examples": [
-    "Why can I fix everything in my life but my phone usage and sleep schedule?",
-    "Trying an occasional split sleep schedule (4h + 3h) for freelance crunch days. Sanity check?",
-    "Anyone else’s sleep schedule messed up since time change",
-    "Why cant i have a normal sleep schedule like everyone else around me bruh its frustrating atp i just wanna sleeeeep huss huss huss"
+    "Why does Oura refuse to add an option to say your ring died to delete a night of sleep???",
+    "when do other night shifters sleep?? photo from a recent shoot I did just for funzies",
+    "Does waking up in the middle of the night ruin your sleep?",
+    "Can't sleep after first night panic attack.",
+    "I’ve been struggling with sleep maintenance insomnia for weeks. I fall asleep easily but keep waking up throughout the night. Any advice?i want to sleep normally again"
+   ]
+  },
+  {
+   "words": "like sleep",
+   "posts": 5,
+   "examples": [
+    "Anyone else feel like 8-9 hours of sleep is too much?",
+    "Why do I feel like I’m missing out if I go to sleep instead of staying up late?",
+    "What's the best sleep tracker I could get for like 50 bucks?",
+    "Why cant i have a normal sleep schedule like everyone else around me bruh its frustrating atp i just wanna sleeeeep huss huss huss",
+    "Sleep paralysis(?) that felt like a seizure."
    ]
   },
   {
@@ -114,33 +115,53 @@
    ]
   },
   {
-   "words": "apple watch",
+   "words": "else sleep",
    "posts": 4,
    "examples": [
-    "Why Apple Watch 12 Series new sensors suck so bad?",
-    "Apple Watch Sleep Accuracy doesn’t work for me - anyone else ?",
-    "How well does the Air integrate with Apple Health/sharing time with Apple Watch?",
-    "Is there a way to make my Apple Watch 12 have the same face color whether its in always on or in wake mode?"
+    "Apparently my last good night's sleep was in 2022 😂 Anyone else struggling with chronically fragmented sleep?",
+    "Who else gets ZERO SLEEP in the hospital?",
+    "Anyone else’s sleep schedule messed up since time change",
+    "Kicking, flailing, and whining randomly in my sleep. Has this happened to anyone else?"
+   ]
+  },
+  {
+   "words": "else feel",
+   "posts": 4,
+   "examples": [
+    "Does anyone else feel like they never get a really good night's sleep?",
+    "Anyone else feel like 8-9 hours of sleep is too much?",
+    "Does anyone else feel like they are \"awake\" while they are \"sleeping?\" \"Tired but wired\" feeling constantly.",
+    "Does anyone else feel physically energized but mentally spaced out, detached, and almost dreamlike after using nicotine pouches when sleep-deprived?"
    ]
   },
   {
    "words": "else like",
    "posts": 4,
    "examples": [
-    "Anyone else feel like 8-9 hours of sleep is too much?",
     "Does anyone else feel like they never get a really good night's sleep?",
+    "Anyone else feel like 8-9 hours of sleep is too much?",
     "Does anyone else feel like they are \"awake\" while they are \"sleeping?\" \"Tired but wired\" feeling constantly.",
     "Why cant i have a normal sleep schedule like everyone else around me bruh its frustrating atp i just wanna sleeeeep huss huss huss"
    ]
   },
   {
-   "words": "like sleep",
+   "words": "feel like",
    "posts": 4,
    "examples": [
+    "Does anyone else feel like they never get a really good night's sleep?",
     "Anyone else feel like 8-9 hours of sleep is too much?",
-    "What's the best sleep tracker I could get for like 50 bucks?",
-    "Why cant i have a normal sleep schedule like everyone else around me bruh its frustrating atp i just wanna sleeeeep huss huss huss",
-    "Sleep paralysis(?) that felt like a seizure."
+    "Does anyone else feel like they are \"awake\" while they are \"sleeping?\" \"Tired but wired\" feeling constantly.",
+    "Why do I feel like I’m missing out if I go to sleep instead of staying up late?"
+   ]
+  },
+  {
+   "words": "after night",
+   "posts": 4,
+   "examples": [
+    "Where do You deal with the guilt of not going to the gym after night shift?",
+    "what online doctor do you use when your clinic closes before you wake up after a night shift?",
+    "Can't sleep after first night panic attack.",
+    "After 17 years of shift work, I finally managed a 40-minute jump rope session after a night shift (1,292 skips). How do you guys handle workouts around nights?"
    ]
   },
   {
@@ -187,16 +208,7 @@
    "examples": [
     "Unpopular opinion? Oura should rethink Sleep Debt and introduce a Travel Mode",
     "Worst sleep debt ever??",
-    "Sleep debt not getting tracked?"
-   ]
-  },
-  {
-   "words": "else sleep",
-   "posts": 3,
-   "examples": [
-    "Apparently my last good night's sleep was in 2022 😂 Anyone else struggling with chronically fragmented sleep?",
-    "Who else gets ZERO SLEEP in the hospital?",
-    "Anyone else’s sleep schedule messed up since time change"
+    "Is it possible to pay off possible years of sleep debt?"
    ]
   },
   {
@@ -218,39 +230,12 @@
    ]
   },
   {
-   "words": "every night",
+   "words": "apple watch",
    "posts": 3,
    "examples": [
-    "Besides same bedtime every night and dark/cool room, what’s your biggest non-negotiable for sleep quality?",
-    "Struggling to Fall Asleep Until 3:00 AM Every Night—How Can I Reset My Sleep Cycle?",
-    "Is anyone else waking up at the same time every night? Around 3-4am?"
-   ]
-  },
-  {
-   "words": "best what's",
-   "posts": 3,
-   "examples": [
-    "Currently in the middle of a shift and got curious, what's the best and worst stories you got during your night shifts?",
-    "What's the best sleep tracker I could get for like 50 bucks?",
-    "What's the best pillow you can buy on Amazon (amazon de) without spending too much?"
-   ]
-  },
-  {
-   "words": "else feel",
-   "posts": 3,
-   "examples": [
-    "Anyone else feel like 8-9 hours of sleep is too much?",
-    "Does anyone else feel like they never get a really good night's sleep?",
-    "Does anyone else feel like they are \"awake\" while they are \"sleeping?\" \"Tired but wired\" feeling constantly."
-   ]
-  },
-  {
-   "words": "feel like",
-   "posts": 3,
-   "examples": [
-    "Anyone else feel like 8-9 hours of sleep is too much?",
-    "Does anyone else feel like they never get a really good night's sleep?",
-    "Does anyone else feel like they are \"awake\" while they are \"sleeping?\" \"Tired but wired\" feeling constantly."
+    "Why Apple Watch 12 Series new sensors suck so bad?",
+    "Apple Watch Sleep Accuracy doesn’t work for me - anyone else ?",
+    "How well does the Air integrate with Apple Health/sharing time with Apple Watch?"
    ]
   },
   {
@@ -263,21 +248,21 @@
    ]
   },
   {
+   "words": "sleep without",
+   "posts": 3,
+   "examples": [
+    "How do I actually sleep without waking up having to pee?",
+    "24 hour working without sleep for learning???",
+    "is it possible for a weighted blanket to impact my sleep without me knowing?"
+   ]
+  },
+  {
    "words": "new whoop",
    "posts": 3,
    "examples": [
     "New to WHOOP — how do night shift workers stop it logging work as a workout?",
     "New WHOOP user – Is inconsistent sleep tracking and recovery normal?",
     "Bought new WHOOP devices during US Black Friday instead of extending—will our existing account data and history stay intact?"
-   ]
-  },
-  {
-   "words": "after night",
-   "posts": 3,
-   "examples": [
-    "Where do You deal with the guilt of not going to the gym after night shift?",
-    "what online doctor do you use when your clinic closes before you wake up after a night shift?",
-    "After 17 years of shift work, I finally managed a 40-minute jump rope session after a night shift (1,292 skips). How do you guys handle workouts around nights?"
    ]
   },
   {
@@ -299,30 +284,30 @@
    ]
   },
   {
-   "words": "one time",
+   "words": "been sleep",
    "posts": 3,
    "examples": [
-    "Whats the most amount you guys would pay for a one time pay option in Whoop?",
-    "Whoop Testdrive - one last time?",
-    "Terrifying one-time sleep issue, maybe sickness induced?"
+    "Anything to help me stay cool at night? (Been going on for weeks. My whole sleep issue has been going on for almost two years).",
+    "Anyone who’s been diagnosed with sleep apnea, when did you decide to get the test?",
+    "I’ve been struggling with sleep maintenance insomnia for weeks. I fall asleep easily but keep waking up throughout the night. Any advice?i want to sleep normally again"
    ]
   },
   {
-   "words": "fix sleep",
+   "words": "sleep years",
    "posts": 3,
    "examples": [
-    "How do i fix my sleep?",
-    "How to fix sleep cycle",
-    "Just turned 23, working a night shift from home until 3 AM, and struggling to fix my sleep and gain weight. Any advice?"
+    "Does a lack of sleep during the teenage years cause permanent brain damage?",
+    "Does sleep quality matter more than quantity? Have I permanently affected my growth or brain development from years of poor sleep?",
+    "Is it possible to pay off possible years of sleep debt?"
    ]
   },
   {
-   "words": "sleep without",
+   "words": "can't sleep",
    "posts": 3,
    "examples": [
-    "24 hour working without sleep for learning???",
-    "How do I actually sleep without waking up having to pee?",
-    "is it possible for a weighted blanket to impact my sleep without me knowing?"
+    "Can't sleep easily and its frustrating",
+    "Can't sleep after first night panic attack.",
+    "What to do at 2.18 if you can't sleep????? 😭"
    ]
   },
   {
@@ -341,6 +326,15 @@
     "How can i become a nocturnal person",
     "How can i become a nocturnal person",
     "How can i become a nocturnal person"
+   ]
+  },
+  {
+   "words": "schedule sleep",
+   "posts": 3,
+   "examples": [
+    "Trying an occasional split sleep schedule (4h + 3h) for freelance crunch days. Sanity check?",
+    "Anyone else’s sleep schedule messed up since time change",
+    "Why cant i have a normal sleep schedule like everyone else around me bruh its frustrating atp i just wanna sleeeeep huss huss huss"
    ]
   },
   {
@@ -364,6 +358,15 @@
    "excerpt": ""
   },
   {
+   "title": "The best habit you’ve developed for a calm nervous system?",
+   "subreddit": "selfimprovement",
+   "comments": 93,
+   "score": 297,
+   "date": "2026-11-29",
+   "url": "https://www.reddit.com/comments/1y81sc6",
+   "excerpt": "Interested to know from a chronically stressed human :)"
+  },
+  {
    "title": "Can't let go of fall yet 🧡",
    "subreddit": "finch",
    "comments": 19,
@@ -382,13 +385,31 @@
    "excerpt": "My wife and I have been using our Oura 4 for two years now. We are both big fans of the system; it has been great for sleep and activity tracking, and for my wife’s cycles. But the battery life is comically bad. We both have had to replace our rings every six months. Thankfully O"
   },
   {
-   "title": "Anyone else??",
-   "subreddit": "ouraring",
-   "comments": 144,
-   "score": 125,
-   "date": "2026-11-22",
-   "url": "https://www.reddit.com/comments/1y2ox2z",
-   "excerpt": "I get elevated resting heart rate just about every single day. Anyone else?? I am an anxious stressed person but I do take sleep aids to help me rest and I keep getting this. But everyday?! Open to anyone’s feedback who has experienced this. Thank you!"
+   "title": "Is this irritating anyone else",
+   "subreddit": "finch",
+   "comments": 51,
+   "score": 178,
+   "date": "2026-11-28",
+   "url": "https://www.reddit.com/comments/1y78oli",
+   "excerpt": "I'm sure I'm like super late since this was an item from the beginning of the month but since I very suddenly and unexpectedly lost my dog a week into this month (thank you in advance for any condolences) my brain has been kinda mush I really like this hair in theory because the "
+  },
+  {
+   "title": "5 words or less, whats the #1 thing that helped your sleep?",
+   "subreddit": "sleep",
+   "comments": 142,
+   "score": 61,
+   "date": "2026-11-28",
+   "url": "https://www.reddit.com/comments/1y7a4ri",
+   "excerpt": "I'll start with mine. A FAN. Keeping my body temperature comfortable has made the absolute biggest difference and they are cheap"
+  },
+  {
+   "title": "How am i suposed to only choose one!?",
+   "subreddit": "finch",
+   "comments": 25,
+   "score": 177,
+   "date": "2026-11-28",
+   "url": "https://www.reddit.com/comments/1y7p5nf",
+   "excerpt": ""
   },
   {
    "title": "Has anyone else fallen so deep into the endless planning rabbit hole that researching how to fix your life has become your actual procrastination?",
@@ -398,24 +419,6 @@
    "date": "2026-11-23",
    "url": "https://www.reddit.com/comments/1y3rdqb",
    "excerpt": "I’m writing this because I’m sitting at my desk surrounded by three different color-coded paper planners, twenty open browser tabs on habit psychology, and a master to-do list that hasn’t changed in two weeks. It is honestly pathetic how much time I waste trying to optimize my la"
-  },
-  {
-   "title": "Is this irritating anyone else",
-   "subreddit": "finch",
-   "comments": 42,
-   "score": 144,
-   "date": "2026-11-28",
-   "url": "https://www.reddit.com/comments/1y78oli",
-   "excerpt": "I'm sure I'm like super late since this was an item from the beginning of the month but since I very suddenly and unexpectedly lost my dog a week into this month (thank you in advance for any condolences) my brain has been kinda mush I really like this hair in theory because the "
-  },
-  {
-   "title": "5 words or less, whats the #1 thing that helped your sleep?",
-   "subreddit": "sleep",
-   "comments": 108,
-   "score": 43,
-   "date": "2026-11-28",
-   "url": "https://www.reddit.com/comments/1y7a4ri",
-   "excerpt": "I'll start with mine. A FAN. Keeping my body temperature comfortable has made the absolute biggest difference and they are cheap"
   },
   {
    "title": "Why is it like this",
@@ -448,10 +451,28 @@
    "title": "How I try motivating myself for studying.",
    "subreddit": "finch",
    "comments": 20,
-   "score": 101,
+   "score": 107,
    "date": "2026-11-27",
    "url": "https://www.reddit.com/comments/1y6vaxe",
    "excerpt": "I'm working on my master's thesis, so Elpis has to study with me, whether she wants it or not 😭🤞🏻"
+  },
+  {
+   "title": "I’m on a cruise and slept 10 hrs last night so wtf is this about?",
+   "subreddit": "AppleWatch",
+   "comments": 45,
+   "score": 74,
+   "date": "2026-11-29",
+   "url": "https://www.reddit.com/comments/1y8h3xy",
+   "excerpt": "Is it because the boat was rocking a little so my watch thought I was awake??"
+  },
+  {
+   "title": "what to do instead of doomscrolling in free time?",
+   "subreddit": "selfimprovement",
+   "comments": 43,
+   "score": 72,
+   "date": "2026-11-28",
+   "url": "https://www.reddit.com/comments/1y7ct75",
+   "excerpt": "i have ADHD and completing tasks or doing something productive thats a \"hobby\" ex. reading Just completely bores me to the core. I scroll all day on social media for years if i have nothing set for the day. I dont even like it. i learn nothing. but i have nothing else to do that "
   },
   {
    "title": "Wait, what?",
@@ -463,13 +484,31 @@
    "excerpt": "Can someone explain? Maybe I'm just weird from being forced to wear jeans every single day all day from elementary school into college. But now, in my own house, I usually don't wear any pants at all. Moomoos, oversized shirts, shirt dresses, etc. But I honestly don't think I eve"
   },
   {
-   "title": "Who has the biggest streak?",
+   "title": "Finch home thoughts?",
    "subreddit": "finch",
-   "comments": 61,
-   "score": 31,
-   "date": "2026-11-22",
-   "url": "https://www.reddit.com/comments/1y2fvk6",
-   "excerpt": "Show proof!"
+   "comments": 13,
+   "score": 94,
+   "date": "2026-11-28",
+   "url": "https://www.reddit.com/comments/1y7vmht",
+   "excerpt": "Is my home too color coded? I like it, but there’s a lot of browns and greens. Is it too much, or do you think it works?"
+  },
+  {
+   "title": "Is whoops Black Friday deal a joke?",
+   "subreddit": "whoop",
+   "comments": 37,
+   "score": 51,
+   "date": "2026-11-27",
+   "url": "https://www.reddit.com/comments/1y6vvd7",
+   "excerpt": "**Whoop:** For the 2026 Black Friday sale, WHOOP memberships in US dollars start at $189 for the first year of WHOOP One, $199 for WHOOP Peak, and $299 for WHOOP Life. Saving $60 or $89 dollars only. **Others:** **Apple Watch Series 12 (42mm GPS):** **$299** (25% off, was $399) *"
+  },
+  {
+   "title": "What poor habits do people have that they may not even realize?",
+   "subreddit": "selfimprovement",
+   "comments": 30,
+   "score": 56,
+   "date": "2026-11-28",
+   "url": "https://www.reddit.com/comments/1y7tm9p",
+   "excerpt": "&#x200B; I guess silent habits that feels like an everyday routine and just part of the life feels like a silent destructive situation for the body, mind and overall life but we just don't realize it. It could be from lack of exercising to poor eating habits or lack of socializin"
   },
   {
    "title": "what small habit made a surprisingly big difference in your life?",
@@ -481,6 +520,15 @@
    "excerpt": "i'm interested in small, realistic changes rather than completely transforming your daily routine. please dont write basic things like less screen time and similar what's something that requires relatively little effort but has noticeably improved your everyday life?"
   },
   {
+   "title": "When do you charge your watch if you sleep in it?",
+   "subreddit": "AppleWatchFitness",
+   "comments": 76,
+   "score": 6,
+   "date": "2026-11-28",
+   "url": "https://www.reddit.com/comments/1y7mlwh",
+   "excerpt": "Started wearing my watch to bed for sleep tracking a few weeks ago and I can't figure out the charging part. My phone is easy, it charges overnight on my Anker nano charger like always. The watch goes on its charger while I shower in the morning, but 20 minutes isn't always enoug"
+  },
+  {
    "title": "Unpopular opinion? Oura should rethink Sleep Debt and introduce a Travel Mode",
    "subreddit": "ouraring",
    "comments": 19,
@@ -488,33 +536,6 @@
    "date": "2026-11-22",
    "url": "https://www.reddit.com/comments/1y32qns",
    "excerpt": "I’ve been using Oura for a while, and although I love the insights it provides, there are two things I really wish they’d reconsider. **1. Sleep Debt** I’ve been reading more about sleep research, and a lot of studies suggest that while recovery sleep can help, it doesn’t necessa"
-  },
-  {
-   "title": "Is whoops Black Friday deal a joke?",
-   "subreddit": "whoop",
-   "comments": 34,
-   "score": 44,
-   "date": "2026-11-27",
-   "url": "https://www.reddit.com/comments/1y6vvd7",
-   "excerpt": "**Whoop:** For the 2026 Black Friday sale, WHOOP memberships in US dollars start at $189 for the first year of WHOOP One, $199 for WHOOP Peak, and $299 for WHOOP Life. Saving $60 or $89 dollars only. **Others:** **Apple Watch Series 12 (42mm GPS):** **$299** (25% off, was $399) *"
-  },
-  {
-   "title": "How am i suposed to only choose one!?",
-   "subreddit": "finch",
-   "comments": 14,
-   "score": 57,
-   "date": "2026-11-28",
-   "url": "https://www.reddit.com/comments/1y7p5nf",
-   "excerpt": ""
-  },
-  {
-   "title": "what to do instead of doomscrolling in free time?",
-   "subreddit": "selfimprovement",
-   "comments": 28,
-   "score": 42,
-   "date": "2026-11-28",
-   "url": "https://www.reddit.com/comments/1y7ct75",
-   "excerpt": "i have ADHD and completing tasks or doing something productive thats a \"hobby\" ex. reading Just completely bores me to the core. I scroll all day on social media for years if i have nothing set for the day. I dont even like it. i learn nothing. but i have nothing else to do that "
   },
   {
    "title": "What set is this?!",
@@ -526,22 +547,13 @@
    "excerpt": "I LOVE THIS DECOR!!! Can someone tell me what this all is please?! Also to this friend, SO CUTE🥰🥰😍😍"
   },
   {
-   "title": "Why can I fix everything in my life but my phone usage and sleep schedule?",
-   "subreddit": "getdisciplined",
-   "comments": 40,
-   "score": 22,
-   "date": "2026-11-22",
-   "url": "https://www.reddit.com/comments/1y2rre3",
-   "excerpt": "26M here trying to fix my life. Last year I started going to the gym. A friend of mine had been going for about two years and I decided to join him. I managed to have the time to do it and since then I have always showed up twice per week each and every week. After a few months I"
-  },
-  {
-   "title": "Anyone else respond similarly? 😆",
+   "title": "Wait, a Caribou is actually a Reindeer?",
    "subreddit": "finch",
-   "comments": 2,
-   "score": 55,
-   "date": "2026-11-22",
-   "url": "https://www.reddit.com/comments/1y2se0w",
-   "excerpt": "I saw this challenge and started laughing out loud because my immediate response is \"I love inside jokes, I'd love to be a part of one someday\" 🤣😭🤣 Then got sad quickly after when my smooth brain couldn't remember any inside jokes 🥲 (it be okay, will remember some later, just nee"
+   "comments": 19,
+   "score": 44,
+   "date": "2026-11-29",
+   "url": "https://www.reddit.com/comments/1y8khsm",
+   "excerpt": "I feel so stupid. I did not know that Caramel the Caribou was a reindeer. I thought it was another one of the blob micropets with a made up name. I searched for what a caribou was and felt so stupid upon realising that it was a reindeer. I had never heard the term caribou before."
   },
   {
    "title": "There is always a serious question for me I want to ask, When and how did you realize you’re only built for night shifts???",
@@ -551,6 +563,15 @@
    "date": "2026-11-24",
    "url": "https://www.reddit.com/comments/1y4s989",
    "excerpt": "For me, I sleep way better during the day than at night, since I was really young."
+  },
+  {
+   "title": "Anyone know why I can’t have conversations with my birb and this is what my discoveries look like?💔",
+   "subreddit": "finch",
+   "comments": 4,
+   "score": 52,
+   "date": "2026-11-28",
+   "url": "https://www.reddit.com/comments/1y7gubh",
+   "excerpt": ""
   },
   {
    "title": "It's late somewhere in the world right now. What's keeping you awake?",
@@ -571,15 +592,6 @@
    "excerpt": "Yesterday I finished my laundry and cleaned up around the place. Didn't really have anything else to do so I sat on the couch and started scrolling through my prize. Not even 10 mins later I started thinking about what else I could get done. Ended up checking my to do list and lo"
   },
   {
-   "title": "When do you charge your watch if you sleep in it?",
-   "subreddit": "AppleWatchFitness",
-   "comments": 49,
-   "score": 1,
-   "date": "2026-11-28",
-   "url": "https://www.reddit.com/comments/1y7mlwh",
-   "excerpt": "Started wearing my watch to bed for sleep tracking a few weeks ago and I can't figure out the charging part. My phone is easy, it charges overnight on my Anker nano charger like always. The watch goes on its charger while I shower in the morning, but 20 minutes isn't always enoug"
-  },
-  {
    "title": "Anyone else kind of hate thanksgiving?",
    "subreddit": "Nightshift",
    "comments": 21,
@@ -596,6 +608,15 @@
    "date": "2026-11-27",
    "url": "https://www.reddit.com/comments/1y6i7bb",
    "excerpt": "I'm 51, male and I can sleep all day long. I go to bed after midnight, then finally fall asleep around 4:00 am. I'll wake up around 9:15 am, then go back to sleep and wake up every hour or so to go to the bathroom, then back to sleep. I can do this all day long. I've felt this wa"
+  },
+  {
+   "title": "How do you guys actually relax before going to bed?",
+   "subreddit": "selfimprovement",
+   "comments": 34,
+   "score": 15,
+   "date": "2026-11-29",
+   "url": "https://www.reddit.com/comments/1y84okw",
+   "excerpt": "One thing I've noticed is that just being tired doesn't necessarily mean your mind is ready to sleep. Sometimes there's work, stress, random thoughts, stuff you keep thinking about and it just makes it harder to relax. I've seen people recommend meditation, reading, journaling, b"
   },
   {
    "title": "Why does Oura refuse to add an option to say your ring died to delete a night of sleep???",
@@ -625,6 +646,15 @@
    "excerpt": "I wore a WHOOP for 2 years straight without ever really complaining about it. A few months ago, I decided to ditch the subscription to save some money and switched to a Fitbit paired with Bevel (whose food tracking module I genuinely love). Fast forward 4 months: I took the Fitbi"
   },
   {
+   "title": "How do you stay disciplined when you're trying to change too many things in your life at once?",
+   "subreddit": "getdisciplined",
+   "comments": 18,
+   "score": 28,
+   "date": "2026-11-28",
+   "url": "https://www.reddit.com/comments/1y79vwy",
+   "excerpt": "I'm 28M, working full time on night shifts, trying to continue my studies, and also working on a few projects of my own. The thing is, I have so many things I want to achieve before I turn 30. Financial stability, a better career, finishing my education, building something of my "
+  },
+  {
    "title": "Day 7 of quitting weed, and somehow I feel worse than Day 1. Is this normal or have I fucked up?",
    "subreddit": "selfimprovement",
    "comments": 29,
@@ -632,6 +662,15 @@
    "date": "2026-11-26",
    "url": "https://www.reddit.com/comments/1y5q1u6",
    "excerpt": "Guys, today is Day 7 of quitting weed, and honestly, I'm frustrated and scared. I posted here earlier, and some people told me things would get better in 5 days, 6 days or a week. But today is Day 7, and I feel worse than before. Since yesterday, my cravings have become stronger."
+  },
+  {
+   "title": "Caffeine Intake?",
+   "subreddit": "Nightshift",
+   "comments": 32,
+   "score": 13,
+   "date": "2026-11-27",
+   "url": "https://www.reddit.com/comments/1y6ih9b",
+   "excerpt": "Happy Thanksgiving! I cover a few overnight shifts to help out my hospital so people that normally work overnights can spend time with their families. So, I don’t function the best at night. I truly respect what you are all able to do! I survive on caffeine but I wanted to know w"
   },
   {
    "title": "Why aren’t there any sleep products designed specifically for coffee drinkers?",
@@ -652,15 +691,6 @@
    "excerpt": "The Black Friday sales are making the oura ring look tempting. Is it really worth the money? For context, 25F already owning an Apple Watch. Would be interested to hear the opinions of what makes this better than the watch and the health benefits people have seen."
   },
   {
-   "title": "Caffeine Intake?",
-   "subreddit": "Nightshift",
-   "comments": 31,
-   "score": 13,
-   "date": "2026-11-27",
-   "url": "https://www.reddit.com/comments/1y6ih9b",
-   "excerpt": "Happy Thanksgiving! I cover a few overnight shifts to help out my hospital so people that normally work overnights can spend time with their families. So, I don’t function the best at night. I truly respect what you are all able to do! I survive on caffeine but I wanted to know w"
-  },
-  {
    "title": "Question. What kind of bear is best?",
    "subreddit": "finch",
    "comments": 15,
@@ -679,6 +709,24 @@
    "excerpt": "Hi all! Apple watch user here for the last 4 years, Garmin user before that. Last few weeks, even months, I’m thinking of getting Whoop. What bother me most on my Apple Watch is that I have to charge it every day. I’m the person that loves stats, regardless if it’s HR, fitness, w"
   },
   {
+   "title": "Should I finish finchie forest before going somewhere else?",
+   "subreddit": "finch",
+   "comments": 30,
+   "score": 12,
+   "date": "2026-11-29",
+   "url": "https://www.reddit.com/comments/1y8hcyj",
+   "excerpt": "I like to complete things so I kinda wanted to go all in and finish finchie forest before going anywhere else. However, im only at 37% and I wonder if it's even worth it. I think I have all the items I like."
+  },
+  {
+   "title": "Why is my birb crying?",
+   "subreddit": "finch",
+   "comments": 13,
+   "score": 28,
+   "date": "2026-11-27",
+   "url": "https://www.reddit.com/comments/1y7070i",
+   "excerpt": "I don't know why he's sad..."
+  },
+  {
    "title": "Apparently my last good night's sleep was in 2022 😂 Anyone else struggling with chronically fragmented sleep?",
    "subreddit": "sleep",
    "comments": 25,
@@ -695,6 +743,15 @@
    "date": "2026-11-24",
    "url": "https://www.reddit.com/comments/1y4f69w",
    "excerpt": "Hi! Just found this subreddit and would love some advice. I'm 37F, active and fit with a very consistent bedtime of 10PM. I have zero issues falling asleep most nights-- I'm in bed at like 9:45 and completely passed out in about 10 minutes. However, since July I have NOT been abl"
+  },
+  {
+   "title": "How's your streak?!",
+   "subreddit": "finch",
+   "comments": 10,
+   "score": 29,
+   "date": "2026-11-28",
+   "url": "https://www.reddit.com/comments/1y7aijh",
+   "excerpt": "***Tweetie is super proud of our streak!!***"
   },
   {
    "title": "Any New Girl Fans?",
@@ -742,13 +799,13 @@
    "excerpt": "Hi everyone, I'm currently working on my PhD research, focusing on how people experience and continue using smart rings such as Oura Ring and other health-focused smart rings. I'm still in the early stages of preparing my research survey, but I wanted to reach out to this communi"
   },
   {
-   "title": "Why is my birb crying?",
+   "title": "What’s the favorite name you’ve given a pet?",
    "subreddit": "finch",
-   "comments": 13,
-   "score": 25,
+   "comments": 16,
+   "score": 22,
    "date": "2026-11-27",
-   "url": "https://www.reddit.com/comments/1y7070i",
-   "excerpt": "I don't know why he's sad..."
+   "url": "https://www.reddit.com/comments/1y71sy9",
+   "excerpt": "Here’s mine lol"
   },
   {
    "title": "Anyone looking to buy an Oura Ring? Have an unused Amex Platinum credit",
@@ -769,22 +826,22 @@
    "excerpt": "Hi birb friends! I received this little insert with my pin that came today. Under my thumb, there’s a QR code. However, when I scan it, nothing really happens? It just opens my Finch app and that’s it lol. Does anyone know what this is actually for?"
   },
   {
-   "title": "How's your streak?!",
-   "subreddit": "finch",
-   "comments": 10,
-   "score": 24,
-   "date": "2026-11-28",
-   "url": "https://www.reddit.com/comments/1y7aijh",
-   "excerpt": "***Tweetie is super proud of our streak!!***"
+   "title": "What’s the one nightmare you’ve seen come true on the clock",
+   "subreddit": "Nightshift",
+   "comments": 15,
+   "score": 20,
+   "date": "2026-11-29",
+   "url": "https://www.reddit.com/comments/1y8aixr",
+   "excerpt": "Night shifters, it’s happened to most of us so let’s hear it what is that one thing that sends chills down your spine that one thing you thought wasn’t possible but then you saw it at 1 AM? Let’s start with me, first off having some lunatic come bursting in at midnight drunk and "
   },
   {
-   "title": "What’s the favorite name you’ve given a pet?",
-   "subreddit": "finch",
-   "comments": 14,
-   "score": 20,
-   "date": "2026-11-27",
-   "url": "https://www.reddit.com/comments/1y71sy9",
-   "excerpt": "Here’s mine lol"
+   "title": "Besides same bedtime every night and dark/cool room, what’s your biggest non-negotiable for sleep quality?",
+   "subreddit": "ouraring",
+   "comments": 26,
+   "score": 8,
+   "date": "2026-11-28",
+   "url": "https://www.reddit.com/comments/1y77w85",
+   "excerpt": "What thing really moves the needle so much that when you ignore it, sleep quality declines no matter what?"
   },
   {
    "title": "What’s your favorite song to brighten your mood?",
@@ -814,6 +871,24 @@
    "excerpt": "Hello hello! So I have been a plus user for something like two years now, but my subscription expires this December and, sparing sob stories, life has changed enough that other things take priority. For those who have went back to the free plan, especially after a long time, what"
   },
   {
+   "title": "Has anyone managed to make their Oura more actionable?",
+   "subreddit": "ouraring",
+   "comments": 18,
+   "score": 13,
+   "date": "2026-11-27",
+   "url": "https://www.reddit.com/comments/1y6r45i",
+   "excerpt": "I love the idea of a small data collector that helps me live a better life. I've had my Oura Ring 5 since August, but honestly I don't use it much. The app's approach is basically \"here's a look back at your data, do with it what you will.\" That's interesting, but it doesn't real"
+  },
+  {
+   "title": "Night shift and chronic pain options?",
+   "subreddit": "finch",
+   "comments": 11,
+   "score": 19,
+   "date": "2026-11-28",
+   "url": "https://www.reddit.com/comments/1y7mjd0",
+   "excerpt": "I really wish there was an option for us night owls. Because I work nights and can't fully enjoy and use the app most days because I'm sleeping! 😴 Also as a neurospicy human with chronic pain I'd love options for managing and following physical pain. The where do you feel the emo"
+  },
+  {
    "title": "Next Month?",
    "subreddit": "finch",
    "comments": 22,
@@ -821,15 +896,6 @@
    "date": "2026-11-23",
    "url": "https://www.reddit.com/comments/1y3irfs",
    "excerpt": "What do we think next month’s theme will be?"
-  },
-  {
-   "title": "Has anyone managed to make their Oura more actionable?",
-   "subreddit": "ouraring",
-   "comments": 17,
-   "score": 12,
-   "date": "2026-11-27",
-   "url": "https://www.reddit.com/comments/1y6r45i",
-   "excerpt": "I love the idea of a small data collector that helps me live a better life. I've had my Oura Ring 5 since August, but honestly I don't use it much. The app's approach is basically \"here's a look back at your data, do with it what you will.\" That's interesting, but it doesn't real"
   },
   {
    "title": "Should I send my ring back?",
@@ -841,6 +907,15 @@
    "excerpt": "I ordered Oura 5 and got it yesterday around midday, wore it all day and night. It was a little tight in the morning but not uncomfortable (when I wore the ring sizer it felt way tighter than the actual ring!) and to take it off I had to pull and twist and was more difficult than"
   },
   {
+   "title": "\"Cozy woodsy\"?",
+   "subreddit": "finch",
+   "comments": 0,
+   "score": 29,
+   "date": "2026-11-28",
+   "url": "https://www.reddit.com/comments/1y7r4mz",
+   "excerpt": "Just enjoying Jigsaw's aesthetic today and thought I'd share. 🤗"
+  },
+  {
    "title": "What do you do on your nights off?",
    "subreddit": "Nightshift",
    "comments": 25,
@@ -848,6 +923,15 @@
    "date": "2026-11-25",
    "url": "https://www.reddit.com/comments/1y565ud",
    "excerpt": "Most places are closed at night so no shopping, no ’days’ out since stuff closes at midnight latest, restaurants and cafes are usually shut too. Clubs (like martial arts, dance, etc) don’t really run at night. Can’t really sightsee in the dark. Friends are asleep. Going out for a"
+  },
+  {
+   "title": "Does exercising before bed actually help you fall asleep faster?",
+   "subreddit": "sleep",
+   "comments": 22,
+   "score": 6,
+   "date": "2026-11-28",
+   "url": "https://www.reddit.com/comments/1y7rbw6",
+   "excerpt": "Most nights, I don't really feel sleepy even when it's time to go to bed. Sometimes my mind just stays active, even though my body is tired. I've been wondering whether exercising before bedtime helps you physically and mentally relax enough to fall asleep. I've also heard people"
   },
   {
    "title": "Remote night shift ending at 3 AM, unable to fall asleep until 7 AM. How do you trick your body into shutting down?",
@@ -859,6 +943,15 @@
    "excerpt": "I just turned 23 and work from home until 3 AM. Even though I am tired, I cannot seem to fall asleep for three or four hours after my shift ends. I am also trying to gain some weight since I am quite skinny, so I am trying to figure out the best time to eat my biggest meals. How "
   },
   {
+   "title": "Way to completely disable Humans?",
+   "subreddit": "whoop",
+   "comments": 4,
+   "score": 23,
+   "date": "2026-11-28",
+   "url": "https://www.reddit.com/comments/1y7qv5h",
+   "excerpt": "Tired of having to constantly clear the suggestion that every activity I’ve ever done is worth remembering. This is worse than U2 on the iPhone."
+  },
+  {
    "title": "Recovering stats after quitting GLP1?",
    "subreddit": "ouraring",
    "comments": 16,
@@ -868,13 +961,13 @@
    "excerpt": "By now we all know GLP1s completely wreck our stats.. HR going up, HRV going down, bad stress scores and so on. I've recently quit and was wondering.. How long does it take for your stats to normalize again? I can't wait to see my HR under 70 again haha"
   },
   {
-   "title": "21F, finished my finance degree & passed CFA L3, but feeling completely burned out, blank, and stuck trying to upskill now. How do I reset?",
-   "subreddit": "getdisciplined",
-   "comments": 19,
-   "score": 8,
-   "date": "2026-11-22",
-   "url": "https://www.reddit.com/comments/1y2iilu",
-   "excerpt": "Hi everyone, 21F here. I recently graduated in finance and passed all three levels of the CFA, which I’m truly grateful to God for. However, getting through Levels 2 and 3 took a huge toll on me. Even though I used strict app blocks during study hours and wasn’t doomscrolling for"
+   "title": "Swing shift or graveyard?",
+   "subreddit": "Nightshift",
+   "comments": 22,
+   "score": 5,
+   "date": "2026-11-28",
+   "url": "https://www.reddit.com/comments/1y7l2mi",
+   "excerpt": "Recently the plant I work in will finally hire a new guy which means we will bid on new shifts. As of now I’m working midnights 7pm-7am. Which would you choose? Graveyard Sunday-Thursday 12am-8am Swing Shift Tuesday-Saturday 4pm-12am I prefer to sleep like normal ppl but I hate n"
   },
   {
    "title": "Why Apple Watch 12 Series new sensors suck so bad?",
@@ -886,6 +979,15 @@
    "excerpt": "It measures Heart Rate every 5 seconds vs ANCIENT Google Pixel Watch 2 measures every 1 second (obviously newest Pixel Watch 5 does same 1s). Even el-cheapo ANTIQUE Fitbit Charge 6 measures every 1s."
   },
   {
+   "title": "Should I get up or…?",
+   "subreddit": "sleep",
+   "comments": 20,
+   "score": 6,
+   "date": "2026-11-27",
+   "url": "https://www.reddit.com/comments/1y6zdx1",
+   "excerpt": "Male over 60. Im stuck in a dysfunctional sleep cycle. I usually drift off sometimes around midnight with a book in bed - the best! And yes, a couple cocktails in the evening. Often I wake up anywhere from 4 to 6AM at which point I have to take a pill on an empty stomach ( thyroi"
+  },
+  {
    "title": "Not properly picking up on sickness??",
    "subreddit": "ouraring",
    "comments": 22,
@@ -895,22 +997,22 @@
    "excerpt": "So I’m 1000% sick, I have the WORST body aches, headache, sniffles, etc but for some reason my ring has zero signs of strain on symptom radar. However, it *is* picking up on my body being under a LOT of stress. Has anyone else experienced this?? I had more stress than usual yeste"
   },
   {
-   "title": "Anyone struggle to do their goals💔",
-   "subreddit": "finch",
-   "comments": 4,
-   "score": 22,
-   "date": "2026-11-22",
-   "url": "https://www.reddit.com/comments/1y2ejo0",
-   "excerpt": "Got back on Finch and restarted with a new birb since I got caught up with life and work(doggy daycare) and stopped checking in (my old birb is safely saved on my iPad now!). I started a new save with Dolly who fits my current vibe more and I love her so much. I do enough goals t"
+   "title": "I can break bad habits but I can't build good ones. How did you fix this?",
+   "subreddit": "getdisciplined",
+   "comments": 13,
+   "score": 13,
+   "date": "2026-11-27",
+   "url": "https://www.reddit.com/comments/1y74fbc",
+   "excerpt": "I'm a 3rd semester CS student. On paper I have everything: a supportive family, no money problems, a good environment. But I can't get myself to do the things I actually want to do. The problem: \\- Bad habits run my day: gaming, vaping, phone scrolling. One usually leads to the n"
   },
   {
-   "title": "Should I get up or…?",
+   "title": "Does anyone else feel like they never get a really good night's sleep?",
    "subreddit": "sleep",
-   "comments": 20,
-   "score": 5,
-   "date": "2026-11-27",
-   "url": "https://www.reddit.com/comments/1y6zdx1",
-   "excerpt": "Male over 60. Im stuck in a dysfunctional sleep cycle. I usually drift off sometimes around midnight with a book in bed - the best! And yes, a couple cocktails in the evening. Often I wake up anywhere from 4 to 6AM at which point I have to take a pill on an empty stomach ( thyroi"
+   "comments": 15,
+   "score": 10,
+   "date": "2026-11-28",
+   "url": "https://www.reddit.com/comments/1y7dtar",
+   "excerpt": "Not sure how to explain it but lately my sleep just hasn't felt that great. I can sleep for 7-8 hours and still wake up feeling kinda drained. Some nights I fall asleep pretty easily, other nights I just keep tossing and turning. It's frustrating because I feel like I'm doing eve"
   },
   {
    "title": "What is one bedtime habit you are happy you started?",
@@ -920,6 +1022,15 @@
    "date": "2026-11-25",
    "url": "https://www.reddit.com/comments/1y5296a",
    "excerpt": "There is something wonderful about waking up after a really good night's sleep. Sometimes, even a small change to your routine winds you down. What is your favorite sleep habit?"
+  },
+  {
+   "title": "What is your favorite state of being for your birb's?",
+   "subreddit": "finch",
+   "comments": 7,
+   "score": 18,
+   "date": "2026-11-28",
+   "url": "https://www.reddit.com/comments/1y7xsn3",
+   "excerpt": "Mine is when Fluffins is feeling loved and is hugging that oversized heart, especially with her besties. The real question is, what sorcery is involved that gives them the ability to hold objects at the same time? Lol 😆"
   },
   {
    "title": "December Theme?",
@@ -949,22 +1060,13 @@
    "excerpt": "it feels wrong tbh lol"
   },
   {
-   "title": "Is Falling Asleep in Less Than 2 Minutes Normal or a Sign of Something?",
-   "subreddit": "sleep",
-   "comments": 23,
-   "score": 0,
-   "date": "2026-11-22",
-   "url": "https://www.reddit.com/comments/1y2jdnk",
-   "excerpt": "I honestly don't know whether I'm just lucky or if there might be something wrong with me. I've only recently realised that I fall asleep incredibly quickly. The moment my head hits the pillow, I'm usually asleep in less than two minutes. A colleague even asked me: \"Don't you hav"
-  },
-  {
-   "title": "Besides same bedtime every night and dark/cool room, what’s your biggest non-negotiable for sleep quality?",
-   "subreddit": "ouraring",
-   "comments": 17,
-   "score": 6,
-   "date": "2026-11-28",
-   "url": "https://www.reddit.com/comments/1y77w85",
-   "excerpt": "What thing really moves the needle so much that when you ignore it, sleep quality declines no matter what?"
+   "title": "One of the cutest Micropets ever?",
+   "subreddit": "finch",
+   "comments": 1,
+   "score": 22,
+   "date": "2026-11-29",
+   "url": "https://www.reddit.com/comments/1y8if39",
+   "excerpt": ""
   },
   {
    "title": "Can I pause the app?",
@@ -976,13 +1078,22 @@
    "excerpt": "I feel so bad but this app is a chore for me... i don't read the little chat options anymore I just click through as fast as possible... i love my little bird and don't want to abandon him but I fr do not know how to pause/leave the app? Is my birb gunna d!e????"
   },
   {
-   "title": "How do I reward small to make it to bigger rewards?",
-   "subreddit": "selfimprovement",
-   "comments": 15,
-   "score": 8,
-   "date": "2026-11-23",
-   "url": "https://www.reddit.com/comments/1y3gtkz",
-   "excerpt": "I’m not sure if the heading is going to be confusing so bear with me. I(37 F) am someone who has tons of motivation, but no willpower. I want to change so many things: every day habits; eating; cleaning; exercising; but I’ve never been able to change anything long term. Maybe it’"
+   "title": "Currently in the middle of a shift and got curious, what's the best and worst stories you got during your night shifts?",
+   "subreddit": "Nightshift",
+   "comments": 16,
+   "score": 7,
+   "date": "2026-11-27",
+   "url": "https://www.reddit.com/comments/1y6jjcw",
+   "excerpt": "As a hotel night shifter, its usually fairly quiet. Couldn't call my stories best but I like clients coming to chit chat about whatever, be it life, work, etc... Just a good way to forget about work for a while. Worst case was a group of folks coming back to the hotel from a club"
+  },
+  {
+   "title": "Klonopin vs Ativan for insomnia?",
+   "subreddit": "sleep",
+   "comments": 18,
+   "score": 4,
+   "date": "2026-11-27",
+   "url": "https://www.reddit.com/comments/1y6wdj2",
+   "excerpt": "What do you all feel is the best between the two? I’m leaning more towards Klonopin for staying asleep but Ativan for the initial push to fall asleep?"
   },
   {
    "title": "GLP-1s and Oura – do your stats eventually stabilize?",
@@ -1003,49 +1114,31 @@
    "excerpt": "Dealing with some insomnia lately…anyone else? 🫠"
   },
   {
-   "title": "Anyone know why I can’t have conversations with my birb and this is what my discoveries look like?💔",
-   "subreddit": "finch",
-   "comments": 3,
-   "score": 19,
-   "date": "2026-11-28",
-   "url": "https://www.reddit.com/comments/1y7gubh",
-   "excerpt": ""
-  },
-  {
-   "title": "Currently in the middle of a shift and got curious, what's the best and worst stories you got during your night shifts?",
-   "subreddit": "Nightshift",
-   "comments": 15,
-   "score": 7,
-   "date": "2026-11-27",
-   "url": "https://www.reddit.com/comments/1y6jjcw",
-   "excerpt": "As a hotel night shifter, its usually fairly quiet. Couldn't call my stories best but I like clients coming to chit chat about whatever, be it life, work, etc... Just a good way to forget about work for a while. Worst case was a group of folks coming back to the hotel from a club"
-  },
-  {
-   "title": "Does exercising before bed actually help you fall asleep faster?",
-   "subreddit": "sleep",
-   "comments": 14,
-   "score": 7,
-   "date": "2026-11-28",
-   "url": "https://www.reddit.com/comments/1y7rbw6",
-   "excerpt": "Most nights, I don't really feel sleepy even when it's time to go to bed. Sometimes my mind just stays active, even though my body is tired. I've been wondering whether exercising before bedtime helps you physically and mentally relax enough to fall asleep. I've also heard people"
-  },
-  {
-   "title": "Are there Finch events or items that never come back to the shops? Are there items that are considered rare?",
+   "title": "Do they have crochet?",
    "subreddit": "finch",
    "comments": 8,
-   "score": 13,
-   "date": "2026-11-22",
-   "url": "https://www.reddit.com/comments/1y2hgf8",
-   "excerpt": "Hi everyone! I'm able to request two items from Finch support, and I want to choose carefully! I've noticed that items from a lot of past events do show up in the shops, but I'm wondering if some events or items never return, or are considered rare. I've seen mentions that the Su"
+   "score": 14,
+   "date": "2026-11-28",
+   "url": "https://www.reddit.com/comments/1y7hl62",
+   "excerpt": "So this is just a tiny thing but I love to crochet, really helps block out my anxiety and stress, I'd love by birb to crochet too. I noticed they have a yarn ball in the shop with knitting needles, does anyone know if they have a one with a crochet hook?"
   },
   {
-   "title": "Klonopin vs Ativan for insomnia?",
+   "title": "What are your most effective tips to fall asleep as quickly as possible?",
    "subreddit": "sleep",
-   "comments": 17,
-   "score": 3,
-   "date": "2026-11-27",
-   "url": "https://www.reddit.com/comments/1y6wdj2",
-   "excerpt": "What do you all feel is the best between the two? I’m leaning more towards Klonopin for staying asleep but Ativan for the initial push to fall asleep?"
+   "comments": 13,
+   "score": 8,
+   "date": "2026-11-29",
+   "url": "https://www.reddit.com/comments/1y8gwll",
+   "excerpt": "Honestly struggling so bad with sleep since my second semester at college. Normally I only get about 4 hours each night, but this week it’s been brutal, and I have my first ever solo piano recital this Tuesday! I woke up at 2:40 AM and couldn’t get back to sleep, and I even went "
+  },
+  {
+   "title": "How accurate is whoops blood oxygen (SPO2)",
+   "subreddit": "whoop",
+   "comments": 16,
+   "score": 5,
+   "date": "2026-11-28",
+   "url": "https://www.reddit.com/comments/1y7onn2",
+   "excerpt": "Trying to figure out if it’s messed up or if I’m in serious danger lol."
   },
   {
    "title": "Anyone else feel like 8-9 hours of sleep is too much?",
@@ -1066,6 +1159,15 @@
    "excerpt": "Any chance of an updated UI app refresh for Whoop? Anything major, or even a refinement or two in the near future?"
   },
   {
+   "title": "Weird crack/water lines on my 2 day old Gold Oura Ring 5?",
+   "subreddit": "ouraring",
+   "comments": 12,
+   "score": 8,
+   "date": "2026-11-28",
+   "url": "https://www.reddit.com/comments/1y7ws5g",
+   "excerpt": "Got my Oura Ring 5 in gold two days ago and already noticed these thin, jagged lines on the top of the ring (pics attached). They don't wipe off, even with soap and water, and I can't feel them with my fingernail, so they don't seem like scratches. Has anyone else had this with t"
+  },
+  {
    "title": "Do not buy an oura ring",
    "subreddit": "ouraring",
    "comments": 20,
@@ -1084,12 +1186,12 @@
    "excerpt": "Just curious... what finger do you wear your Oura ring on?"
   },
   {
-   "title": "Why hasn’t oura confirmed ovulation yet? I’m now 6 DPO with a clear temp shift.",
-   "subreddit": "ouraring",
-   "comments": 17,
-   "score": 3,
-   "date": "2026-11-22",
-   "url": "https://www.reddit.com/comments/1y2q64i",
+   "title": "How time flies",
+   "subreddit": "finch",
+   "comments": 2,
+   "score": 18,
+   "date": "2026-11-28",
+   "url": "https://www.reddit.com/comments/1y7ht41",
    "excerpt": ""
   },
   {
@@ -1100,15 +1202,6 @@
    "date": "2026-11-25",
    "url": "https://www.reddit.com/comments/1y4yra4",
    "excerpt": "I unfortunately was slacking on last months event. Will this bed be available in the shop? I’m having serious fomo not owning it"
-  },
-  {
-   "title": "Where is everyone planning to go for this holiday season?",
-   "subreddit": "finch",
-   "comments": 15,
-   "score": 5,
-   "date": "2026-11-22",
-   "url": "https://www.reddit.com/comments/1y2eyu0",
-   "excerpt": "I was in Bergen last year and this year I decided to go to NYC"
   },
   {
    "title": "Honest question: do you actually do anything with your HRV numbers?",
@@ -1147,13 +1240,13 @@
    "excerpt": "A recap Sept 2021 - Buy Gen 2 Oura Ring, Ring 1. Battery is struggling, but works for at least 3 nights. October 2021 - Gen 3 released. Email received that I can upgrade for free. Sign me up! Feb 2022 - Gen 3 ring finally arrives, finally. This is Ring #2. Feb 2023 - Ring 2 batte"
   },
   {
-   "title": "Swing shift or graveyard?",
-   "subreddit": "Nightshift",
-   "comments": 16,
-   "score": 3,
+   "title": "How do I stop yearning for love and feel happy single?",
+   "subreddit": "selfimprovement",
+   "comments": 12,
+   "score": 7,
    "date": "2026-11-28",
-   "url": "https://www.reddit.com/comments/1y7l2mi",
-   "excerpt": "Recently the plant I work in will finally hire a new guy which means we will bid on new shifts. As of now I’m working midnights 7pm-7am. Which would you choose? Graveyard Sunday-Thursday 12am-8am Swing Shift Tuesday-Saturday 4pm-12am I prefer to sleep like normal ppl but I hate n"
+   "url": "https://www.reddit.com/comments/1y7wdp1",
+   "excerpt": "Hey everyone, 22F here. I've been in relationships before, and my last one made me feel completely understood, cared for, and loved. We ended up breaking up because of distance, not because the feelings weren't there. Having felt that, a part of me just wants it again. At the sam"
   },
   {
    "title": "Apple Watch Sleep Accuracy doesn’t work for me - anyone else ?",
@@ -1183,6 +1276,15 @@
    "excerpt": "Sup, wondering if this is some kind of early discounts case and better deals are coming or is this it? My sister wanted to try whoop out. Told her to wait for bf because with the direction everything is going there should be some large discounts. I hope this is not it because if "
   },
   {
+   "title": "High BBT for days, all the period symptoms, not pregnant. Help?!!",
+   "subreddit": "ouraring",
+   "comments": 12,
+   "score": 6,
+   "date": "2026-11-29",
+   "url": "https://www.reddit.com/comments/1y8ersk",
+   "excerpt": "Hi everyone! As you can see from the photos, I’ve been experiencing high BBT for days, I have all the period symptoms (cramps, hungrier, tired, larger breasts), but still no period. I know for a fact that I’m not pregnant. Can anyone please help me think of why I still haven’t go"
+  },
+  {
    "title": "How do I unsync the app from my phone contacts?",
    "subreddit": "finch",
    "comments": 10,
@@ -1199,24 +1301,6 @@
    "date": "2026-11-23",
    "url": "https://www.reddit.com/comments/1y3bb5i",
    "excerpt": "Does anyone know what Hidden Hollow is based on? The flute player and the herd of animal spirits in the promo video make it seem like it takes inspiration from an existing story, and I want to learn more about it"
-  },
-  {
-   "title": "What’s the biggest frustration you have with habit trackers?",
-   "subreddit": "selfimprovement",
-   "comments": 13,
-   "score": 5,
-   "date": "2026-11-22",
-   "url": "https://www.reddit.com/comments/1y2x5l4",
-   "excerpt": "I’ve used several habit trackers over the years (Streaks, Habitica, Notion, etc.) and I always end up abandoning them. The main issues for me are: • I can see the streaks, but I don’t really know if I’m actually improving • After a while it just becomes another thing to maintain "
-  },
-  {
-   "title": "Does VO2 max consider length of run?",
-   "subreddit": "AppleWatchFitness",
-   "comments": 12,
-   "score": 5,
-   "date": "2026-11-22",
-   "url": "https://www.reddit.com/comments/1y2xeec",
-   "excerpt": "I understand to calculate vo2 max it looks at your heart rate compared to your movements. Basically how much effort a run takes. But ironically, I feel like this can punish you on your reading for doing longer runs. I used to run, and I’m trying to get back into it, but I have to"
   },
   {
    "title": "Any tips on how to sleep longer?",
@@ -1255,24 +1339,6 @@
    "excerpt": ""
   },
   {
-   "title": "How do I tell my managers I can’t work night shift anymore?",
-   "subreddit": "Nightshift",
-   "comments": 17,
-   "score": 0,
-   "date": "2026-11-22",
-   "url": "https://www.reddit.com/comments/1y2jhbn",
-   "excerpt": ""
-  },
-  {
-   "title": "Does anyone else feel like they never get a really good night's sleep?",
-   "subreddit": "sleep",
-   "comments": 6,
-   "score": 10,
-   "date": "2026-11-28",
-   "url": "https://www.reddit.com/comments/1y7dtar",
-   "excerpt": "Not sure how to explain it but lately my sleep just hasn't felt that great. I can sleep for 7-8 hours and still wake up feeling kinda drained. Some nights I fall asleep pretty easily, other nights I just keep tossing and turning. It's frustrating because I feel like I'm doing eve"
-  },
-  {
    "title": "I've been sleeping <=6 hours per day for a few months, how long to return to normal?",
    "subreddit": "sleep",
    "comments": 12,
@@ -1280,15 +1346,6 @@
    "date": "2026-11-24",
    "url": "https://www.reddit.com/comments/1y4ggv7",
    "excerpt": "Around July I started bleeding sleep time. I forget what my baseline was, but my average amount of time spent in bed per day crept down from 6:40 down to 5:15 over those months. Despite that I felt pretty functional, awake and alert for the whole work day because my work is excit"
-  },
-  {
-   "title": "\"Cozy woodsy\"?",
-   "subreddit": "finch",
-   "comments": 0,
-   "score": 16,
-   "date": "2026-11-28",
-   "url": "https://www.reddit.com/comments/1y7r4mz",
-   "excerpt": "Just enjoying Jigsaw's aesthetic today and thought I'd share. 🤗"
   },
   {
    "title": "Can't wait 🥰, did you guys get anything?",
@@ -1336,13 +1393,22 @@
    "excerpt": "Im sleepy as hell im sorry, I get 3 days off. I work 7pm-5:30am, but I think since its night shift, the days kinda blends into each other. am I trippin."
   },
   {
-   "title": "What poor habits do people have that they may not even realize?",
+   "title": "What to do about post habit void?",
    "subreddit": "selfimprovement",
-   "comments": 9,
-   "score": 7,
+   "comments": 8,
+   "score": 8,
    "date": "2026-11-28",
-   "url": "https://www.reddit.com/comments/1y7tm9p",
-   "excerpt": "&#x200B; I guess silent habits that feels like an everyday routine and just part of the life feels like a silent destructive situation for the body, mind and overall life but we just don't realize it. It could be from lack of exercising to poor eating habits or lack of socializin"
+   "url": "https://www.reddit.com/comments/1y7se1g",
+   "excerpt": "I got rid of all my bad habits that kept me company while i had nothing to do. I could also avoid the heavy lifting in life, like studying and developing social skills. But now my life is back to being empty, and I'm bored. What do I do now? I really want to study and develop a p"
+  },
+  {
+   "title": "How do I actually sleep without waking up having to pee?",
+   "subreddit": "sleep",
+   "comments": 9,
+   "score": 6,
+   "date": "2026-11-28",
+   "url": "https://www.reddit.com/comments/1y7ug9q",
+   "excerpt": "I used to be able to sleep up to 10 hours and not wake up a single time, and it was great. But starting early this year, I keep waking up having to pee. Almost every single night since around February I've been waking up after 5 hours, maybe 6 hours if I'm lucky, having to pee. A"
   },
   {
    "title": "Waking up around 4:00/am almost every morning. Why?",
@@ -1372,6 +1438,24 @@
    "excerpt": "Hi everyone, I'm new to WHOOP and I work night shifts. My job involves a lot of lifting and moving things around, and WHOOP keeps auto-detecting it as weightlifting sessions, even though I'm not training. I've been reclassifying them as Manual Labor in the app, but it happens alm"
   },
   {
+   "title": "do i blow 300 on a ring..?",
+   "subreddit": "ouraring",
+   "comments": 15,
+   "score": 0,
+   "date": "2026-11-28",
+   "url": "https://www.reddit.com/comments/1y7f503",
+   "excerpt": "hiiii i came to this sub to see if anyone has any reasons as to why i wouldn’t buy a ring? i’ve been really wanting one because i struggle with health anxiety and i don’t sleep very well so id love to see my stats on that! but is it worth the $300? especially if i don’t exercise "
+  },
+  {
+   "title": "Should we have a Rudolph pet?",
+   "subreddit": "finch",
+   "comments": 2,
+   "score": 13,
+   "date": "2026-11-29",
+   "url": "https://www.reddit.com/comments/1y87lir",
+   "excerpt": ""
+  },
+  {
    "title": "How is finch better than any other reminder app?",
    "subreddit": "finch",
    "comments": 15,
@@ -1399,6 +1483,15 @@
    "excerpt": "So far I've got this, which is just an affirmation which helps me with my fear of attracting bad things. I was also thinking about something like an affirmation \"you've resisted the urge to ask for reassurance. Congrats!\" Or \"it's okay, they are just thoughts\" I was wondering if "
   },
   {
+   "title": "starting my first job, and it's a night shift! any advice?",
+   "subreddit": "Nightshift",
+   "comments": 12,
+   "score": 3,
+   "date": "2026-11-27",
+   "url": "https://www.reddit.com/comments/1y6lehh",
+   "excerpt": "i recently got my first job, and i'll be starting in december! my working hours will be 8:30 pm to 5 am, monday to friday. this is my first proper job, so i'm excited but also a little nervous about adjusting to the night shift and figuring out a routine that works for me. i'm us"
+  },
+  {
    "title": "Do you ever get lonely when the world goes to sleep?",
    "subreddit": "Nightshift",
    "comments": 13,
@@ -1417,6 +1510,15 @@
    "excerpt": "Today I woke up at 11, laid in bed until 11:50 and then went to have lunch to my mom because she needed me in the house to wait for the boiler technician. I wanted to go to the gym in the afternoon but It was late when the technician was done and my girlfriend would come home soo"
   },
   {
+   "title": "How do I actually start doing something with my life?",
+   "subreddit": "selfimprovement",
+   "comments": 10,
+   "score": 5,
+   "date": "2026-11-28",
+   "url": "https://www.reddit.com/comments/1y7tq5k",
+   "excerpt": "Hey guys, I'm not exactly a regular here, but I figured I'd give this a try. So basically, I've been struggling a lot with procrastination, and it often feels like there's nothing I can really do about it. It's been affecting my life for far too long, and I'm currently in a posit"
+  },
+  {
    "title": "Why is HRV on apple health scary",
    "subreddit": "AppleWatch",
    "comments": 14,
@@ -1424,6 +1526,15 @@
    "date": "2026-11-23",
    "url": "https://www.reddit.com/comments/1y3qyeu",
    "excerpt": "I randomly checked today my hrv, which i don t do usually, before the last update i did sometimes but avg was maximum 80ms or something like this. Checked today and scared the sh out of me because of some outliers. I will attack some photos for you to understand. I started to sea"
+  },
+  {
+   "title": "Anyone else keep waking up way too early? How do you deal with it?",
+   "subreddit": "sleep",
+   "comments": 10,
+   "score": 4,
+   "date": "2026-11-29",
+   "url": "https://www.reddit.com/comments/1y8ckv3",
+   "excerpt": "Lately I’ve been waking up around 4-5am almost every day and can’t fall back asleep no matter what. I’m usually in bed by 11pm and my schedule is pretty consistent, but I still end up wide awake way too early and then feel exhausted all day. Anyone dealing with the same thing? An"
   },
   {
    "title": "Advice on waking up in the morning?",
@@ -1453,40 +1564,13 @@
    "excerpt": "First time Oura Ring 5 owner. Not enough data currently. One night which was rated good (74). Like the title states, what if I’m a night owl. Will that have an impact on my score? For example I might stay up until midnight, go to sleep and wake up at 0730. Will being up late impa"
   },
   {
-   "title": "Sleep score throwing me off?",
-   "subreddit": "ouraring",
-   "comments": 11,
-   "score": 3,
-   "date": "2026-11-22",
-   "url": "https://www.reddit.com/comments/1y2e7yr",
-   "excerpt": "Have plans to grab my first aura ring but have concerns of getting thrown off by metrics if they happen to be bad such as a bad sleep score or something, then thinking all day I should be feeling worse because of the bad concern. Am I overthinking?"
-  },
-  {
-   "title": "Does anyone else get sad when they can’t get all the theme items?",
+   "title": "What do I do to make the adventures and streak the same?",
    "subreddit": "finch",
-   "comments": 6,
-   "score": 8,
-   "date": "2026-11-22",
-   "url": "https://www.reddit.com/comments/1y2hai5",
-   "excerpt": "Not been able to keep up with finch this month due to uni work and my illness flaring up, so I’m going to be missing the last 2 items to complete this month’s theme. I know it’s silly, and I can still get the items via trading or the furniture shop, but it’s been genuinely bummin"
-  },
-  {
-   "title": "starting my first job, and it's a night shift! any advice?",
-   "subreddit": "Nightshift",
-   "comments": 11,
-   "score": 3,
-   "date": "2026-11-27",
-   "url": "https://www.reddit.com/comments/1y6lehh",
-   "excerpt": "i recently got my first job, and i'll be starting in december! my working hours will be 8:30 pm to 5 am, monday to friday. this is my first proper job, so i'm excited but also a little nervous about adjusting to the night shift and figuring out a routine that works for me. i'm us"
-  },
-  {
-   "title": "How do you stay disciplined when you're trying to change too many things in your life at once?",
-   "subreddit": "getdisciplined",
-   "comments": 4,
-   "score": 10,
-   "date": "2026-11-28",
-   "url": "https://www.reddit.com/comments/1y79vwy",
-   "excerpt": "I'm 28M, working full time on night shifts, trying to continue my studies, and also working on a few projects of my own. The thing is, I have so many things I want to achieve before I turn 30. Financial stability, a better career, finishing my education, building something of my "
+   "comments": 5,
+   "score": 9,
+   "date": "2026-11-29",
+   "url": "https://www.reddit.com/comments/1y85a20",
+   "excerpt": ""
   },
   {
    "title": "At what point do productivity apps become another thing you have to manage?",
@@ -1507,13 +1591,22 @@
    "excerpt": "I am tired of living this way and living as this person. It's been weeks of feeling on edge, anxious, and snappy even though my everyday life isn't that stressful. I feel like I do all the things people recommend for anxiety/depression: I work full time, I strive to do strength e"
   },
   {
-   "title": "Whats the most amount you guys would pay for a one time pay option in Whoop?",
-   "subreddit": "whoop",
-   "comments": 11,
-   "score": 2,
+   "title": "Why sleep regularity beat total 8-hour duration in a 60,977-person UK Biobank study (and the 4-step circadian anchor protocol)",
+   "subreddit": "sleep",
+   "comments": 4,
+   "score": 9,
    "date": "2026-11-28",
-   "url": "https://www.reddit.com/comments/1y7iu18",
-   "excerpt": "And what would be a fair price for the different subscribtion tiers for you?"
+   "url": "https://www.reddit.com/comments/1y7kaco",
+   "excerpt": "We tend to treat sleep like an arithmetic problem—get 7 to 9 hours and call it a day—yet still feel jetlagged every Monday morning. An analysis in *SLEEP* (Windred et al.) looked at ~10 million hours of wrist-accelerometer recordings across 60,977 UK Biobank participants followed"
+  },
+  {
+   "title": "Anyone else’s whoop been feeling super inaccurate lately?",
+   "subreddit": "whoop",
+   "comments": 6,
+   "score": 7,
+   "date": "2026-11-29",
+   "url": "https://www.reddit.com/comments/1y82csh",
+   "excerpt": "I’ve been lifting and I’ll be breathing really hard and my heart will be beating really fast and it’ll show my HR lower than the start of my lift. I’m using wrist band which I know is less accurate but still it was never like this. Anyone else experiencing the same thing?"
   },
   {
    "title": "Finally a camo band… but WHOOP still hasn't released it?",
@@ -1525,15 +1618,6 @@
    "excerpt": "Just saw this box for a whoop Your Way SuperKnit band (5.0) with a blue camo / military-style pattern, and honestly it's one of the best designs I've seen from whoop. We've been asking for something like this for a long time, and it looks like it already exists, but it's not avai"
   },
   {
-   "title": "do i blow 300 on a ring..?",
-   "subreddit": "ouraring",
-   "comments": 13,
-   "score": 0,
-   "date": "2026-11-28",
-   "url": "https://www.reddit.com/comments/1y7f503",
-   "excerpt": "hiiii i came to this sub to see if anyone has any reasons as to why i wouldn’t buy a ring? i’ve been really wanting one because i struggle with health anxiety and i don’t sleep very well so id love to see my stats on that! but is it worth the $300? especially if i don’t exercise "
-  },
-  {
    "title": "Is this normal?",
    "subreddit": "ouraring",
    "comments": 10,
@@ -1541,15 +1625,6 @@
    "date": "2026-11-26",
    "url": "https://www.reddit.com/comments/1y65yhm",
    "excerpt": "I’ve had my ring for a few months now. Recently I’ve been waking up atleast 5 times a night so my restfulness is pretty lacking, and I’ve been feeling it too. Just overall bad sleep. This screenshot isn’t even the worst of it either. So far I’ve tried a new mattress topper, a bet"
-  },
-  {
-   "title": "How time flies",
-   "subreddit": "finch",
-   "comments": 1,
-   "score": 12,
-   "date": "2026-11-28",
-   "url": "https://www.reddit.com/comments/1y7ht41",
-   "excerpt": ""
   },
   {
    "title": "Re-rolls of mystery chests?",
@@ -1561,22 +1636,13 @@
    "excerpt": "Has it been confirmed if there is a set number of days or any formula behind re-rolls of the mystery chests for the monthly theme? Mine have been awful this month – I love the decor but virtually all of the black chests have been clothing, they've mostly been smaller items, and I"
   },
   {
-   "title": "How do i stop taking life so seriously??",
-   "subreddit": "selfimprovement",
-   "comments": 10,
-   "score": 3,
-   "date": "2026-11-22",
-   "url": "https://www.reddit.com/comments/1y2pxfk",
-   "excerpt": "Im often sad and depressed bcuz i take life too seriously . I keep crying about how bad my past has been and how bad my future is going to be . I take everything so so seriously . I cant just chill out and relax even for a bit . Im always stressed about something . Ive been like "
-  },
-  {
-   "title": "Why sleep regularity beat total 8-hour duration in a 60,977-person UK Biobank study (and the 4-step circadian anchor protocol)",
+   "title": "Do you still use a real alarm clock?",
    "subreddit": "sleep",
-   "comments": 4,
-   "score": 8,
+   "comments": 9,
+   "score": 3,
    "date": "2026-11-28",
-   "url": "https://www.reddit.com/comments/1y7kaco",
-   "excerpt": "We tend to treat sleep like an arithmetic problem—get 7 to 9 hours and call it a day—yet still feel jetlagged every Monday morning. An analysis in *SLEEP* (Windred et al.) looked at ~10 million hours of wrist-accelerometer recordings across 60,977 UK Biobank participants followed"
+   "url": "https://www.reddit.com/comments/1y7gc1r",
+   "excerpt": "I've been trying to get my phone off the nightstand. The last thing I do every night is scroll and the first thing I do every morning is scroll, and I'm tired of it. The catch is my phone is also my alarm, so it has to be next to me. I've been looking at an Anker MagStand for the"
   },
   {
    "title": "HOW TO WAKE UP",
@@ -1606,6 +1672,24 @@
    "excerpt": "I guess I should say, how do you train yourself to fall asleep in a different position? For years, I haven't been able to get comfortable unless I'm laying half on my side half on my stomach with my arm under my pillow. But lately, my neck and shoulders really don't like this pos"
   },
   {
+   "title": "Whats the most amount you guys would pay for a one time pay option in Whoop?",
+   "subreddit": "whoop",
+   "comments": 11,
+   "score": 1,
+   "date": "2026-11-28",
+   "url": "https://www.reddit.com/comments/1y7iu18",
+   "excerpt": "And what would be a fair price for the different subscribtion tiers for you?"
+  },
+  {
+   "title": "Just started wearing oura ring and the cardio effort seems absurdly high. I do workout pretty hard one or two hours a day but is anyone getting numbers like this?",
+   "subreddit": "ouraring",
+   "comments": 10,
+   "score": 2,
+   "date": "2026-11-29",
+   "url": "https://www.reddit.com/comments/1y851gj",
+   "excerpt": ""
+  },
+  {
    "title": "Is it worth it to keep",
    "subreddit": "ouraring",
    "comments": 12,
@@ -1624,13 +1708,40 @@
    "excerpt": "Hi everyone, I got my Oura ring a couple of weeks ago, and today I got my first cardiovascular age reading. I am a 22yo female who is very active (a lot of running + strength training), but 8.5 years younger than 22 seems pretty crazy. Does it change all that much as it continues"
   },
   {
-   "title": "Do they have crochet?",
+   "title": "Is there a way to see goals from old challenges?",
    "subreddit": "finch",
-   "comments": 6,
-   "score": 6,
+   "comments": 2,
+   "score": 10,
    "date": "2026-11-28",
-   "url": "https://www.reddit.com/comments/1y7hl62",
-   "excerpt": "So this is just a tiny thing but I love to crochet, really helps block out my anxiety and stress, I'd love by birb to crochet too. I noticed they have a yarn ball in the shop with knitting needles, does anyone know if they have a one with a crochet hook?"
+   "url": "https://www.reddit.com/comments/1y7kpin",
+   "excerpt": "Is there a way to see old challenges? I dont mean the challenge itself. I mean all the goals from challenges that are already done. If not I wish there were a possibility for this cuz they are so cutely written and helped me a lot. I would like to do the one or other again. (I am"
+  },
+  {
+   "title": "What do I do if I feel lost in life? *Please read I need advice*",
+   "subreddit": "selfimprovement",
+   "comments": 3,
+   "score": 9,
+   "date": "2026-11-28",
+   "url": "https://www.reddit.com/comments/1y7ykan",
+   "excerpt": "Hello, for some context I’m 19 year old (f) and I am so lost, and I am constantly stressing out about my future. Since 2026 began I fell into a really deep depression. It sounds really dumb, but I started streaming on Tiktok and I guess the money was really good, so I’d stay on f"
+  },
+  {
+   "title": "1 yr 59 dys alcohol free and 5yrs drug free.Am I burning myself out in recovery? Anyone been here?",
+   "subreddit": "selfimprovement",
+   "comments": 2,
+   "score": 10,
+   "date": "2026-11-28",
+   "url": "https://www.reddit.com/comments/1y7wq3z",
+   "excerpt": "Good afternoon family. I hope everyone had good holiday with what they're working with. First, I thank my higher power for waking me up. I woke up late today, so I'm feeling like I started the day wrong. I stayed in bed having a moment, and that's the worst thing for me. If I don"
+  },
+  {
+   "title": "How to stand up for yourself from controlling parents?",
+   "subreddit": "selfimprovement",
+   "comments": 7,
+   "score": 5,
+   "date": "2026-11-28",
+   "url": "https://www.reddit.com/comments/1y7dw5x",
+   "excerpt": "I need help and im sick and tired of my family doing this. When i was little my parents have been harsh to me, they hit me with belts, hangers, and slippers whenever i did something wrong and i eventually got the idea that i'll receive harsh punishments if i ever disobey them. Fa"
   },
   {
    "title": "Does a lack of sleep during the teenage years cause permanent brain damage?",
@@ -1649,6 +1760,24 @@
    "date": "2026-11-25",
    "url": "https://www.reddit.com/comments/1y5lrnd",
    "excerpt": "On average 2000 is normal to lose with working out and stuff, but either my WHOOP is broken or something weird is going on"
+  },
+  {
+   "title": "First Trimester Worries?",
+   "subreddit": "ouraring",
+   "comments": 11,
+   "score": 0,
+   "date": "2026-11-29",
+   "url": "https://www.reddit.com/comments/1y8lg1w",
+   "excerpt": "Slight pregnancy loss trigger warning? • • • A little pre-context: I had a miscarriage in July at around 6 weeks. Bleeding started at 6w2d, and my ultrasound at 6w3d showed I was measuring 5w3d. My midwife confirmed at 6w4d that there was no longer anything left. My Oura ring did"
+  },
+  {
+   "title": "Should i just take off my ring for the time being?",
+   "subreddit": "ouraring",
+   "comments": 10,
+   "score": 1,
+   "date": "2026-11-27",
+   "url": "https://www.reddit.com/comments/1y6yfhu",
+   "excerpt": "Right now I'm dealing with some chronic illnesses and recovering from a takotsubo cardiomyopathy so am in a fair amount of pain. The metrics I usually use to monitor my health, things like stress, HRV, sleep, readiness, are all bolluxed up. The only thing that seems worth anythin"
   },
   {
    "title": "Oura Ring 5 heart rate measurement intervals – is this normal?",
@@ -1687,6 +1816,15 @@
    "excerpt": "Hey everyone, Ever since I got my Oura Ring, my Cumulative Stress graph has been practically glued to the ceiling. I previously took escitalopram for anxiety (stopped 3 months ago), and even on medication, Oura consistently showed my stress levels maxed out. Two weeks ago, I fina"
   },
   {
+   "title": "Translations?",
+   "subreddit": "finch",
+   "comments": 1,
+   "score": 10,
+   "date": "2026-11-28",
+   "url": "https://www.reddit.com/comments/1y797tq",
+   "excerpt": "I was wondering if there are any translations in the foreseeable (or even not so foreseeable) future? I know that there are a lot of people who would love the app, but don't speak particularly good English."
+  },
+  {
    "title": "Where to find gratitude notes sent from friends?",
    "subreddit": "finch",
    "comments": 5,
@@ -1694,15 +1832,6 @@
    "date": "2026-11-26",
    "url": "https://www.reddit.com/comments/1y5sgnf",
    "excerpt": "Hi! A friend of mine sent me a Gratitude note while I was at work the other day, and I swiped away the notification. But now I can't find it in the app! Is it gone forever?"
-  },
-  {
-   "title": "How y'all feeling???",
-   "subreddit": "finch",
-   "comments": 3,
-   "score": 8,
-   "date": "2026-11-22",
-   "url": "https://www.reddit.com/comments/1y2ebxr",
-   "excerpt": "*Tweetie's feeling a little......relaaaaxed in blue!!*"
   },
   {
    "title": "ex night shift, now on lates and still up all night. anyone else?",
@@ -1723,33 +1852,6 @@
    "excerpt": "work 7p to 7a, sleep till 3 and my clinic closes at 4.30, so by the time i'm up and functional it's basically closed. so anything that isn't an emergency waits until my day off, which is how a minor thing turns into 3 week thing ngl. narrowed it to doctronic, goodrx and teladoc. "
   },
   {
-   "title": "What to do about post habit void?",
-   "subreddit": "selfimprovement",
-   "comments": 6,
-   "score": 5,
-   "date": "2026-11-28",
-   "url": "https://www.reddit.com/comments/1y7se1g",
-   "excerpt": "I got rid of all my bad habits that kept me company while i had nothing to do. I could also avoid the heavy lifting in life, like studying and developing social skills. But now my life is back to being empty, and I'm bored. What do I do now? I really want to study and develop a p"
-  },
-  {
-   "title": "How to stand up for yourself from controlling parents?",
-   "subreddit": "selfimprovement",
-   "comments": 6,
-   "score": 5,
-   "date": "2026-11-28",
-   "url": "https://www.reddit.com/comments/1y7dw5x",
-   "excerpt": "I need help and im sick and tired of my family doing this. When i was little my parents have been harsh to me, they hit me with belts, hangers, and slippers whenever i did something wrong and i eventually got the idea that i'll receive harsh punishments if i ever disobey them. Fa"
-  },
-  {
-   "title": "Do you still use a real alarm clock?",
-   "subreddit": "sleep",
-   "comments": 8,
-   "score": 2,
-   "date": "2026-11-28",
-   "url": "https://www.reddit.com/comments/1y7gc1r",
-   "excerpt": "I've been trying to get my phone off the nightstand. The last thing I do every night is scroll and the first thing I do every morning is scroll, and I'm tired of it. The catch is my phone is also my alarm, so it has to be next to me. I've been looking at an Anker MagStand for the"
-  },
-  {
    "title": "Does anyone else feel like they are \"awake\" while they are \"sleeping?\" \"Tired but wired\" feeling constantly.",
    "subreddit": "sleep",
    "comments": 6,
@@ -1757,6 +1859,33 @@
    "date": "2026-11-23",
    "url": "https://www.reddit.com/comments/1y3m8r2",
    "excerpt": "Does anyone else feel like that? I constantly feel like my brain is awake despite my apple watch/oura ring showing I am asleep. While my devices show I have many awakenings, its still showing I get 7-8 hours of sleep. But the weird thing is, my brain just constantly feels like I "
+  },
+  {
+   "title": "When i wash my hair in the shower my whoop picks it up as a workout",
+   "subreddit": "whoop",
+   "comments": 8,
+   "score": 2,
+   "date": "2026-11-28",
+   "url": "https://www.reddit.com/comments/1y7urla",
+   "excerpt": "that’s all"
+  },
+  {
+   "title": "Shall I do it again? Had whoop for the past 2 years… is there a way to get a better deal somehow ?",
+   "subreddit": "whoop",
+   "comments": 10,
+   "score": 0,
+   "date": "2026-11-27",
+   "url": "https://www.reddit.com/comments/1y6xe16",
+   "excerpt": ""
+  },
+  {
+   "title": "Why can’t oura tell you what is wrong?",
+   "subreddit": "ouraring",
+   "comments": 10,
+   "score": 0,
+   "date": "2026-11-28",
+   "url": "https://www.reddit.com/comments/1y7h5yg",
+   "excerpt": "I have received two minor sings of strain and 1 major this week. No biometrics stands out, when I ask advisor what shifted it cannot tell me. Why can’t just oura tell me why it flagged me strain? Which biometric combination shifted?"
   },
   {
    "title": "Does the Oura ring 5 size 7 fit ring 4 size 7 charging case?",
@@ -1795,6 +1924,15 @@
    "excerpt": "I've noticed that working night shifts can make ordinary daily routines much harder to maintain. Meal times, sleep schedules, social activities, and even finding time to exercise can become quite different from a traditional work schedule It made me realize that following a regul"
   },
   {
+   "title": "Why do I feel like I’m missing out if I go to sleep instead of staying up late?",
+   "subreddit": "selfimprovement",
+   "comments": 5,
+   "score": 5,
+   "date": "2026-11-29",
+   "url": "https://www.reddit.com/comments/1y8ann1",
+   "excerpt": "It feels like you miss out on so much. For me, my friends sometimes hang out on games during the late hours of the night and that makes me feel like I miss out on so much, when in reality it's just a few games. I also just feel like I miss out on everything if I go to sleep early"
+  },
+  {
    "title": "Why does Sunday evening kill my mood even though my job is fine?",
    "subreddit": "selfimprovement",
    "comments": 8,
@@ -1811,6 +1949,24 @@
    "date": "2026-11-23",
    "url": "https://www.reddit.com/comments/1y3rowd",
    "excerpt": "I realised I almost always end the run the second I get to my door, and then walk around for another five or ten minutes that never get logged. Part of me thinks it doesn't matter at all, part of me wonders if it changes how the effort rating or the heart rate afterwards looks. D"
+  },
+  {
+   "title": "What the heck was that?!",
+   "subreddit": "sleep",
+   "comments": 5,
+   "score": 4,
+   "date": "2026-11-29",
+   "url": "https://www.reddit.com/comments/1y874en",
+   "excerpt": "I think i just experienced my first panic attack or something. I was watching TV then I dozed off next thing I notice is jumping out of bed with tunnel vision, dizziness and extreme fear. I calmed down after walking around the block. Idk what that was but I dont want to experienc"
+  },
+  {
+   "title": "Does sleep quality matter more than quantity? Have I permanently affected my growth or brain development from years of poor sleep?",
+   "subreddit": "sleep",
+   "comments": 4,
+   "score": 5,
+   "date": "2026-11-29",
+   "url": "https://www.reddit.com/comments/1y820fi",
+   "excerpt": "I’m 16 years old, and I’ve been struggling with my sleep for around three years now. I’m genuinely curious about how much damage, if any, I’ve potentially done to my body and brain, and whether sleep quality can compensate for sleep quantity. Since I was around 13, I’ve averaged "
   },
   {
    "title": "Can I as a night owl become a morning bird?",
@@ -1831,31 +1987,13 @@
    "excerpt": "I’ve been struggling with my sleep for a very long time now, and I don’t know how to deal with it. I will say that caffeine intake has its part in this problem, but it’s not the main concern; even when I’m tired and about to pass out, it still takes me literally hours to fall asl"
   },
   {
-   "title": "Way to completely disable Humans?",
-   "subreddit": "whoop",
-   "comments": 3,
-   "score": 6,
-   "date": "2026-11-28",
-   "url": "https://www.reddit.com/comments/1y7qv5h",
-   "excerpt": "Tired of having to constantly clear the suggestion that every activity I’ve ever done is worth remembering. This is worse than U2 on the iPhone."
-  },
-  {
-   "title": "Shall I do it again? Had whoop for the past 2 years… is there a way to get a better deal somehow ?",
-   "subreddit": "whoop",
-   "comments": 9,
-   "score": 0,
-   "date": "2026-11-27",
-   "url": "https://www.reddit.com/comments/1y6xe16",
-   "excerpt": ""
-  },
-  {
-   "title": "Should i just take off my ring for the time being?",
+   "title": "Just bought the Oura 5, now what? :)",
    "subreddit": "ouraring",
-   "comments": 8,
-   "score": 1,
-   "date": "2026-11-27",
-   "url": "https://www.reddit.com/comments/1y6yfhu",
-   "excerpt": "Right now I'm dealing with some chronic illnesses and recovering from a takotsubo cardiomyopathy so am in a fair amount of pain. The metrics I usually use to monitor my health, things like stress, HRV, sleep, readiness, are all bolluxed up. The only thing that seems worth anythin"
+   "comments": 7,
+   "score": 2,
+   "date": "2026-11-28",
+   "url": "https://www.reddit.com/comments/1y7yzoh",
+   "excerpt": "Alright I’m joining the Oura family. I did all kinds of research on Oura ring versus the bands out there, which I initially wanted because I’m not too fond of rings (after an intense competition, final competitors were Oura vs. Whoop). I just bought the new Oura ring and I’m a bi"
   },
   {
    "title": "gifted an oura ring – anything I should know before ordering?",
@@ -1865,15 +2003,6 @@
    "date": "2026-11-23",
    "url": "https://www.reddit.com/comments/1y3kmb0",
    "excerpt": "someone is going to order an oura ring as a gift for me using their amex credit card, and I just wanted to know if there’s anything I should be aware of beforehand! mainly wondering about the warranty and membership. how does that work when someone else purchases the ring for you"
-  },
-  {
-   "title": "Translations?",
-   "subreddit": "finch",
-   "comments": 0,
-   "score": 9,
-   "date": "2026-11-28",
-   "url": "https://www.reddit.com/comments/1y797tq",
-   "excerpt": "I was wondering if there are any translations in the foreseeable (or even not so foreseeable) future? I know that there are a lot of people who would love the app, but don't speak particularly good English."
   },
   {
    "title": "Did my daughter’s app glitch or is there a way to catch up in the special event?",
@@ -1903,6 +2032,24 @@
    "excerpt": "Hello! I am looking for some opinions about allowing yourself SOME screen time. I have struggled in the past with being a total phone addict. It went something like this: \\- Say I want to cut down on screen time but not have the self control to do it, struggle with that for a ver"
   },
   {
+   "title": "How to break our own vicious loop?",
+   "subreddit": "selfimprovement",
+   "comments": 3,
+   "score": 6,
+   "date": "2026-11-29",
+   "url": "https://www.reddit.com/comments/1y85ogu",
+   "excerpt": "Hi Adults, So I am 25M but I behave like I am younger than that. I don't know how to talk to people. I always kind of procrastinate things even which needs to be handled asap. One day I think I will talk with more people and I do talk but after 2-3 days I again go into introvert "
+  },
+  {
+   "title": "What have you guys tried to improve your sleep?",
+   "subreddit": "sleep",
+   "comments": 3,
+   "score": 5,
+   "date": "2026-11-29",
+   "url": "https://www.reddit.com/comments/1y84i7q",
+   "excerpt": "I've been reading a lot about sleep lately and it seems like everyone has a different thing they swear by, Some people say cutting caffeine, others say fixing their bedtime, using supplements, staying off their phone etc. But I'm curious what actually makes a difference for peopl"
+  },
+  {
    "title": "Who else gets ZERO SLEEP in the hospital?",
    "subreddit": "sleep",
    "comments": 3,
@@ -1930,13 +2077,13 @@
    "excerpt": "So I have insomina, and been trying out CBT methods, it does say if I cannot fall asleep for more than 20 minutes, I need to get out of bed and do light activity like reading, and then they say you shouldn't look at the clock, like how do I really know how long I have been awake "
   },
   {
-   "title": "Cold or warm pillow?",
-   "subreddit": "sleep",
-   "comments": 4,
-   "score": 4,
-   "date": "2026-11-22",
-   "url": "https://www.reddit.com/comments/1y2gv8i",
-   "excerpt": "Goodnight, people! It is now 01:52 AM here in Brazil and I got something to say... I never have and never will get the saying \"I hope your pillow is warm on both sides\". Like, is that supposed to be a bad thing? Personally, I don't really care about the warmth of my pillow, but I"
+   "title": "WHOOP recorded a 3:46/km pace during my walk... 6.16 km in 23 minutes? 😂 GPS issue or something else?",
+   "subreddit": "whoop",
+   "comments": 8,
+   "score": 0,
+   "date": "2026-11-28",
+   "url": "https://www.reddit.com/comments/1y7f7r1",
+   "excerpt": "&#x200B; Hey everyone! I noticed something really strange with my WHOOP activity tracking today and wanted to check if anyone else has experienced something similar. I went out for a normal walk today. I wasn't running or doing any kind of fast-paced walking, just a regular walk."
   },
   {
    "title": "How can I be more stressed while sleeping?",
@@ -1957,15 +2104,6 @@
    "excerpt": "Been using whoop for 3 months now and worried my HRV stats are too low (lowest 11ms, highest 32ms) compared to others I see in the app. I’m 35 male and I strength train 4-5 times a week. Unsure what this means tbh. My VO2 max hovers around 42. Would this be a medical situation th"
   },
   {
-   "title": "Mostly calisthenics / strenght - what and why?",
-   "subreddit": "whoop",
-   "comments": 3,
-   "score": 5,
-   "date": "2026-11-22",
-   "url": "https://www.reddit.com/comments/1y2l2k9",
-   "excerpt": "Switched from Whoop to a Fenix 9 Pro a few weeks ago and now I'm thinking about going back. **My profile:** 42M, mostly calisthenics and strength 2–3x/week (pull-ups, dips, push-ups, rows, lunges, sometimes EMOM or circuits), plus 1–2 easy runs a week with a chest strap. Lots of "
-  },
-  {
    "title": "Can anyone share what meal logging looks like over time?",
    "subreddit": "ouraring",
    "comments": 6,
@@ -1973,15 +2111,6 @@
    "date": "2026-11-24",
    "url": "https://www.reddit.com/comments/1y4fagc",
    "excerpt": "I'm considering using Oura's meal logging feature and would love to see what it looks like in real-world use. Could anyone share screenshots of: * Your meal history/log * How past meals are displayed * Any trends or insights Oura provides I'm especially interested in whether you "
-  },
-  {
-   "title": "Is there a way to see goals from old challenges?",
-   "subreddit": "finch",
-   "comments": 2,
-   "score": 6,
-   "date": "2026-11-28",
-   "url": "https://www.reddit.com/comments/1y7kpin",
-   "excerpt": "Is there a way to see old challenges? I dont mean the challenge itself. I mean all the goals from challenges that are already done. If not I wish there were a possibility for this cuz they are so cutely written and helped me a lot. I would like to do the one or other again. (I am"
   },
   {
    "title": "Does anyone work Overnight CNA? How is the Overnight Shift?",
@@ -2011,148 +2140,13 @@
    "excerpt": "I've noticed a pattern with every habit tracker I've used: the first two weeks are great, then I start checking things off out of guilt or habit, even on days I didn't really do the thing. The tracker becomes a to-do list for my conscience instead of a record of what happened. It"
   },
   {
-   "title": "How do I help anhedonia?",
+   "title": "any advices are welcomed",
    "subreddit": "selfimprovement",
-   "comments": 3,
-   "score": 5,
-   "date": "2026-11-26",
-   "url": "https://www.reddit.com/comments/1y6emre",
-   "excerpt": "Like every other teen I have too much dopamine in my daily life? Idk how to say it but my mental is not well right now. Without typing too much because I have to go to sleep already I wanna know how to fix this before it's too late and I have missed too many opportunities for my "
-  },
-  {
-   "title": "What do you consider a healthy screen time on your phone?",
-   "subreddit": "selfimprovement",
-   "comments": 5,
-   "score": 3,
-   "date": "2026-11-25",
-   "url": "https://www.reddit.com/comments/1y5drtz",
-   "excerpt": "I am a lot on my phone. I realized this since I became a mother and I am deadset on not letting my child be raised by screens. But that took a lot of adjusting on my part. I basically use my phone for everything. I keep track of household chores, grocery list, I track my calories"
-  },
-  {
-   "title": "How do you actually make a daily plan that you can stick to?",
-   "subreddit": "selfimprovement",
-   "comments": 4,
-   "score": 4,
-   "date": "2026-11-23",
-   "url": "https://www.reddit.com/comments/1y3o9gu",
-   "excerpt": "I think one common mistake people make when planning their day is trying to do too much. We make these perfect routines: wake up at 5 AM, exercise, study for 4 hours, learn a new skill, read books, etc. It looks great on paper, but following it consistently is a different story. "
-  },
-  {
-   "title": "Autosleep changing apple data?",
-   "subreddit": "AppleWatch",
-   "comments": 4,
-   "score": 3,
-   "date": "2026-11-26",
-   "url": "https://www.reddit.com/comments/1y64olq",
-   "excerpt": "I use the autosleep app alongside the apple sleep data. I am finding that the apple health data seems more accurate but I still want autosleep to work. It seems like autosleep is editing the apple health data. I turned off autosleep writing in apple health and most of my data for"
-  },
-  {
-   "title": "Asymptomatic sickness ?",
-   "subreddit": "AppleWatch",
-   "comments": 7,
-   "score": 0,
-   "date": "2026-11-22",
-   "url": "https://www.reddit.com/comments/1y2pqke",
-   "excerpt": "This is my first month or so with awu4 and it looks like the last few days ive been going through some kind of sickness/infection but i dont have any symptoms and i feel great. My readiness score has been 1-2 the last week and it concerned me a bit as since owning the watch it av"
-  },
-  {
-   "title": "Help with Jetlag for upcoming trip. Had a miserable time last time. Which meds should I try?",
-   "subreddit": "sleep",
-   "comments": 5,
+   "comments": 6,
    "score": 2,
-   "date": "2026-11-28",
-   "url": "https://www.reddit.com/comments/1y7ddyp",
-   "excerpt": "Last year I went to London for work for a week (from US Mountain time). The jetlag was so bad I was getting maybe 1 hour of sleep per night. I ended up leaving early because I couldn't take the sleeplessness anymore. I am going to Spain this time around in a week. Going for 2 wee"
-  },
-  {
-   "title": "How TF Do Yall Sleep On Command In The Middle Of The Day?!",
-   "subreddit": "sleep",
-   "comments": 1,
-   "score": 6,
-   "date": "2026-11-26",
-   "url": "https://www.reddit.com/comments/1y6atmb",
-   "excerpt": "I have tried laying down for like 2 hours straight in my free time during the day when im tired and need to rest. Im never able to fall asleep that way. Its like a requirement that i have to be up for 12 hours straight if I even wanna be close to falling asleep. The only times Iv"
-  },
-  {
-   "title": "Best tape to stop mouth breathing in sleep?",
-   "subreddit": "sleep",
-   "comments": 4,
-   "score": 3,
-   "date": "2026-11-26",
-   "url": "https://www.reddit.com/comments/1y67fz4",
-   "excerpt": "I have this mouth breathing habit I’m trying to shake and I need a good tape rec for when I’m sleeping. I’ve been told I revert to mouth breathing during sleep. When I awake I’m pretty much always consciously trying to focus on nasal breathing but obviously I can’t force myself d"
-  },
-  {
-   "title": "What's the best sleep tracker I could get for like 50 bucks?",
-   "subreddit": "sleep",
-   "comments": 5,
-   "score": 2,
-   "date": "2026-11-25",
-   "url": "https://www.reddit.com/comments/1y4t12k",
-   "excerpt": "I get crap sleep, and I want to see exactly what level/quality of sleep I get during the night and when. Ability to keep a log on my phone would be very nice. Extra points if I can keep the info to myself (e.g. no \"\"\"\"\"\"privacy policy\"\"\"\"\"\" yfeelme)"
-  },
-  {
-   "title": "How do I stop sleeping so much?",
-   "subreddit": "sleep",
-   "comments": 4,
-   "score": 3,
-   "date": "2026-11-24",
-   "url": "https://www.reddit.com/comments/1y47wes",
-   "excerpt": ""
-  },
-  {
-   "title": "How to fix sleep cycle",
-   "subreddit": "sleep",
-   "comments": 3,
-   "score": 4,
-   "date": "2026-11-21",
-   "url": "https://www.reddit.com/comments/1y29x1u",
-   "excerpt": "I'm dual degree student. So I have very little room to manage. I have such a weird relation with sleep. If the task looks hard or overwhleming I will be sleepy all the time but the moment it starts looking doable ah ha I'm awake whole night. I tried to reduce nap time after getti"
-  },
-  {
-   "title": "WHOOP recorded a 3:46/km pace during my walk... 6.16 km in 23 minutes? 😂 GPS issue or something else?",
-   "subreddit": "whoop",
-   "comments": 7,
-   "score": 0,
-   "date": "2026-11-28",
-   "url": "https://www.reddit.com/comments/1y7f7r1",
-   "excerpt": "&#x200B; Hey everyone! I noticed something really strange with my WHOOP activity tracking today and wanted to check if anyone else has experienced something similar. I went out for a normal walk today. I wasn't running or doing any kind of fast-paced walking, just a regular walk."
-  },
-  {
-   "title": "Are your whoops also this oblique",
-   "subreddit": "whoop",
-   "comments": 4,
-   "score": 3,
-   "date": "2026-11-27",
-   "url": "https://www.reddit.com/comments/1y73sqd",
-   "excerpt": "Hello! I bought a whoop peak yesterday during the Black Friday week sale. I can’t stop staring at my whoop clasp and how oblique it is. Is this normal or not Best regards!"
-  },
-  {
-   "title": "Does Your Recovery Score Affect Your Workouts?",
-   "subreddit": "whoop",
-   "comments": 5,
-   "score": 2,
-   "date": "2026-11-25",
-   "url": "https://www.reddit.com/comments/1y4wat9",
-   "excerpt": "I've been interested in how recovery scores influence people's workout decisions. Sometimes you might feel ready to train, but your wearable suggests that your body hasn't fully recovered. Other days, the numbers look great even when you don't feel particularly energetic It made "
-  },
-  {
-   "title": "Lost my Oura Ring 5, any advice?",
-   "subreddit": "ouraring",
-   "comments": 5,
-   "score": 2,
-   "date": "2026-11-26",
-   "url": "https://www.reddit.com/comments/1y5rb19",
-   "excerpt": "I lost my new Oura Ring 5 today. I have my location services turned on and my Bluetooth has been connected to the ring all day, the app even made recommendations on my activity. However it says my last known location was updated yesterday 🤦‍♂️ I’ve walked around with my phone try"
-  },
-  {
-   "title": "the WHAT yard?????",
-   "subreddit": "finch",
-   "comments": 7,
-   "score": 0,
-   "date": "2026-11-24",
-   "url": "https://www.reddit.com/comments/1y4liy4",
-   "excerpt": ""
+   "date": "2026-11-29",
+   "url": "https://www.reddit.com/comments/1y8dn4z",
+   "excerpt": "So hey guys I have wasted my life by just being lazy and over eating forever also i have been bullied alot and now I wish to be changed and work on myself and I have like stamina a laptop that's 15 years old, basically I meant no stamina if I walk for 20 to 30 mins I get super ti"
   }
  ]
 }
