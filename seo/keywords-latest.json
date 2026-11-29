@@ -1,17 +1,7 @@
 {
-  "pulled": "2026-11-28",
+  "pulled": "2026-11-29",
   "source": "Google Autocomplete (US, English)",
   "backlog_demand": [
-    {
-      "keyword": "widgetable alternatives",
-      "priority": 13,
-      "exact_in_autocomplete": true,
-      "rank": 1,
-      "suggestion_count": 1,
-      "suggestions": [
-        "widgetable alternatives"
-      ]
-    },
     {
       "keyword": "streaks app alternatives",
       "priority": 20,
