@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://nularo.com/</loc><lastmod>2026-11-29</lastmod></url>
-  <url><loc>https://nularo.com/guides/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://nularo.com/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://nularo.com/guides/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://nularo.com/guides/how-we-write/</loc></url>
   <url><loc>https://nularo.com/support.html</loc></url>
   <url><loc>https://nularo.com/privacy.html</loc></url>
@@ -25,7 +25,7 @@
   <url><loc>https://nularo.com/guides/apple-watch-fitness-age/</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://nularo.com/guides/bevel-alternative-free/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://nularo.com/guides/apple-watch-time-in-bed/</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://nularo.com/guides/apple-watch-sleep-graph-explained/</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://nularo.com/guides/apple-watch-sleep-graph-explained/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://nularo.com/guides/apple-sleep-score-vs-autosleep/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://nularo.com/guides/does-apple-watch-have-recovery-score/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://nularo.com/guides/apple-watch-hrv-during-sleep/</loc><lastmod>2026-11-18</lastmod></url>
@@ -64,4 +64,5 @@
   <url><loc>https://nularo.com/guides/oura-subscription/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://nularo.com/guides/sweatcoin-alternatives/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://nularo.com/guides/widgetable-alternatives/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://nularo.com/guides/streaks-app-alternatives/</loc><lastmod>2026-11-30</lastmod></url>
 </urlset>

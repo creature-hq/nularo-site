@@ -316,9 +316,11 @@
     "nularo_fit": 3,
     "angle": "Small but app-hunting: Streaks alternatives for iPhone, including habit trackers that read Apple Health. Nularo early.",
     "priority": 20,
-    "status": "todo",
+    "status": "done",
     "source": "bing-demand-2026-11-18",
-    "download_test": "A"
+    "download_test": "A",
+    "done": "2026-11-30",
+    "slug": "streaks-app-alternatives"
   },
   {
     "keyword": "virtual pet app that uses apple health",
@@ -2817,6 +2819,48 @@
     "done": "2026-11-29",
     "slug": "sweatcoin-alternatives",
     "source": "bing-demand-2026-11-18",
+    "download_test": "A"
+  },
+  {
+    "keyword": "bearable app alternatives",
+    "cluster": "alternatives",
+    "intent": "alternative",
+    "evidence": "VERIFIED: bearable app 143 [Bing US 3-month searches, seo/demand.json]; exact phrase unmeasured, queued in demand-queue.json",
+    "serp_top": [],
+    "difficulty": "INFERENCE: check SERP in step 3",
+    "nularo_fit": 3,
+    "angle": "App hunting: mood and symptom trackers that read Apple Health (Bearable, Daylio, Welltory, How We Feel), with Nularo as the zero-logging option for sleep and movement. Verify every price on the App Store.",
+    "priority": 128,
+    "status": "todo",
+    "source": "bing-demand-head",
+    "download_test": "A"
+  },
+  {
+    "keyword": "daylio alternatives",
+    "cluster": "alternatives",
+    "intent": "alternative",
+    "evidence": "VERIFIED: daylio app 86 [Bing US 3-month searches, seo/demand.json]; exact phrase unmeasured, queued in demand-queue.json",
+    "serp_top": [],
+    "difficulty": "INFERENCE: check SERP in step 3",
+    "nularo_fit": 3,
+    "angle": "App hunting: mood diary alternatives sorted by why people leave Daylio; Nularo only where sleep and activity are the point.",
+    "priority": 129,
+    "status": "todo",
+    "source": "bing-demand-head",
+    "download_test": "A"
+  },
+  {
+    "keyword": "welltory alternatives",
+    "cluster": "alternatives",
+    "intent": "alternative",
+    "evidence": "VERIFIED: welltory app 16 [Bing US 3-month searches, seo/demand.json]; exact phrase unmeasured, queued in demand-queue.json",
+    "serp_top": [],
+    "difficulty": "INFERENCE: check SERP in step 3",
+    "nularo_fit": 3,
+    "angle": "App hunting: HRV and stress apps for Apple Watch compared with Welltory; ties to apple-watch-stress-app-free (top earner).",
+    "priority": 130,
+    "status": "todo",
+    "source": "bing-demand-head",
     "download_test": "A"
   }
 ]

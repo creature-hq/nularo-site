@@ -5,6 +5,11 @@ top of this file and leans its picks toward what works.
 
 **Reset 2026-11-18 (founder: "articles feel random, no traffic, no conversions"):** Bing keyword data (seo/demand.json) showed 285 of 344 candidate phrases, including almost the whole old backlog, have no measurable demand. New rule: the download test in PLAYBOOK (only app-hunting or Nularo's-job queries get guides), 12 demand-backed targets at the top of the backlog, Nularo in every Short answer, a CTA inside the Short answer box and mid-article. Next Monday: compare impressions and clicks of guides published after 2026-11-18 against the old ones.
 
+**Now (2026-11-30, Search Console 2026-10-30 to 2026-11-27, pulled 2026-11-29: 822 impressions, 18 clicks, 114 queries; 34 of 58 index entries PASS):**
+- Working: impressions more than doubled again (361 to 822) and clicks 11 to 18, still all from pre-reset guides (33 of them: 652 impressions, 15 clicks). apple-watch-stress-app-free is now the top earner (142 impr, 7 clicks, pos 14.1), then self-care-tamagotchi-apps (69/3), apple-watch-time-in-bed (67/2), virtual-pet-apps-apple-health (26/2). Of the 25 post-reset guides only finch-app-review (86 impr, pos 26), sleep-calculator (31, pos 72) and rise-app-alternatives (6) show at all, and none has a click.
+- Not working: rule r (6 guides) and rule t (2) still have 0 impressions; most are "Discovered" or "URL is unknown", so indexing lag remains the bottleneck. Eight pages have 20+ impressions and 0 clicks; finch-app-review, sleep-graph, gamified-fitness, sleep-calculator and bevel-alternative-free were retitled to their real queries today (sleep-graph also got a "what sleep data Apple Watch tracks" section for its pos-9 query).
+- Next week: the last bing-demand backlog item (streaks app alternatives) is done today; morning runs move to uncovered measured heads (bearable app 143, daylio app 86, welltory app 16, added to the backlog) and keep routing links through PASS pages. Next Monday compare the five retitled pages' CTR and check whether the stress guide climbs into the top 10.
+
 **Now (2026-11-23, Search Console 2026-10-23 to 2026-11-20, pulled 2026-11-22: 361 impressions, 11 clicks, 51 queries; 28 of 44 index entries PASS, 26 of them guides):**
 - Working: impressions more than doubled in a week (161 to 361) and clicks went 5 to 11, still almost all from pre-reset rule b guides: self-care-tamagotchi-apps (58 impr, 3 clicks, pos 8.7, up from 10 after last week's new section), apple-watch-time-in-bed (29, 2), apple-watch-stress-app-free (45, 1), virtual-pet-apps-apple-health (16, 1), apps-that-rate-your-sleep (10, 1). The homepage gets 3 clicks at pos 3.5.
 - Not working: the 10 guides published since the 2026-11-18 reset have 4 impressions and 0 clicks between them, but 9 of them are still "Discovered" or "URL is unknown", so this is indexing lag, not a verdict. Three pages have 20+ impressions and 0 clicks (night-shift 44 at pos 7.2, apps-that-roast-you 28 at pos 20, finch-alternatives 24 at pos 31). Rule r (6 guides) has 0 impressions so far, none indexed long enough to judge.
@@ -19,14 +24,15 @@ top of this file and leans its picks toward what works.
 
 | Rule | Guides | Impressions | Clicks | Notes |
 |---|---|---|---|---|
-| a (Search Console) | 0 | 0 | 0 | no opportunities yet (needs 5+ impressions on a query) |
-| b (backlog) | 28 logged + 4 early | ~320 | 8 | earners: self-care-tamagotchi-apps (58/3), apple-watch-time-in-bed (29/2), apple-watch-stress-app-free (45/1), virtual-pet-apps-apple-health (16/1), apps-that-rate-your-sleep (10/1); 0-click: night-shift (44), apps-that-roast-you (28), finch-alternatives (24) |
+| a (Search Console) | 0 | 0 | 0 | its 'new guide' queries (finch, finch app) are already targeted; used only for retitles |
+| b (backlog) | 41 logged + 4 early | ~800 | 18 | earners: apple-watch-stress-app-free (142/7), self-care-tamagotchi-apps (69/3), apple-watch-time-in-bed (67/2), virtual-pet-apps-apple-health (26/2), night-shift (54/1); 0-click: finch-app-review (86), apple-sleep-score-vs-autosleep (53), sleep-graph (47), finch-alternatives (38), gamified-fitness (38) |
 | c (top-up) | 0 | | | |
-| t (trending) | 0 | | | evening runs found nothing new and winnable all week |
-| r (Reddit) | 6 | 0 | 0 | none indexed long enough yet (apple-sleep-score-always-high is PASS but 0 impressions) |
+| t (trending) | 2 | 0 | 0 | whoop-subscription, oura-subscription (both not indexed yet) |
+| r (Reddit) | 6 | 0 | 0 | none showing yet; apple-sleep-score-always-high is PASS but 0 impressions |
 
 ## Weekly history
 
 - 2026-11-15: baseline (161 impressions, 5 clicks, 7 of 28 indexed by our earlier count).
 - 2026-11-16: same GSC window (no newer pull); 17 guides PASS. Weekly fixes: night-shift seo_title/description retargeted, self-care-tamagotchi-apps deepened, link report clean.
 - 2026-11-23: 361 impressions, 11 clicks, 51 queries; 26 guides PASS. Weekly fixes: seo_title/description retargeted on night-shift, apps-that-roast-you, finch-alternatives; stress-app description; link report clean.
+- 2026-11-30: 822 impressions, 18 clicks, 114 queries; 34 index entries PASS. Weekly fixes: seo_title/description retargeted on finch-app-review, sleep-graph, gamified-fitness, sleep-calculator, bevel-alternative-free; sleep-graph deepened; link report lists no broken links.
