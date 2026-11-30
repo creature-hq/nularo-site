@@ -1,20 +1,7 @@
 {
-  "pulled": "2026-11-29",
+  "pulled": "2026-11-30",
   "source": "Google Autocomplete (US, English)",
   "backlog_demand": [
-    {
-      "keyword": "streaks app alternatives",
-      "priority": 20,
-      "exact_in_autocomplete": true,
-      "rank": 1,
-      "suggestion_count": 4,
-      "suggestions": [
-        "streaks app alternatives",
-        "streaks app alternative reddit",
-        "apps similar to line",
-        "how to use streaks app"
-      ]
-    },
     {
       "keyword": "sleep regularity score",
       "priority": 87,
@@ -223,8 +210,8 @@
         "apple health age test",
         "apple health age score",
         "apple health age release date",
-        "apple health age reddit",
-        "apple health age calculator"
+        "apple health age calculator",
+        "apple health age reddit"
       ]
     },
     {
@@ -347,6 +334,44 @@
       "rank": null,
       "suggestion_count": 0,
       "suggestions": []
+    },
+    {
+      "keyword": "bearable app alternatives",
+      "priority": 128,
+      "exact_in_autocomplete": true,
+      "rank": 1,
+      "suggestion_count": 6,
+      "suggestions": [
+        "bearable app alternatives",
+        "alternative vs suitable alternative",
+        "alternative to alternative for",
+        "instead of alternative",
+        "alternative to app",
+        "alternative to best"
+      ]
+    },
+    {
+      "keyword": "daylio alternatives",
+      "priority": 129,
+      "exact_in_autocomplete": true,
+      "rank": 1,
+      "suggestion_count": 2,
+      "suggestions": [
+        "daylio alternatives",
+        "apps like daylio"
+      ]
+    },
+    {
+      "keyword": "welltory alternatives",
+      "priority": 130,
+      "exact_in_autocomplete": true,
+      "rank": 1,
+      "suggestion_count": 3,
+      "suggestions": [
+        "welltory alternatives",
+        "interesting alternatives",
+        "feel good alternatives"
+      ]
     }
   ],
   "new_candidates": [
