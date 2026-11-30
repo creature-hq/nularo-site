@@ -2826,14 +2826,22 @@
     "cluster": "alternatives",
     "intent": "alternative",
     "evidence": "VERIFIED: bearable app 143 [Bing US 3-month searches, seo/demand.json]; exact phrase unmeasured, queued in demand-queue.json",
-    "serp_top": [],
-    "difficulty": "INFERENCE: check SERP in step 3",
+    "serp_top": [
+      "alternativeto.net/software/bearable",
+      "dev.to (promotional post)",
+      "cbinsights.com",
+      "choosingtherapy.com review",
+      "producthunt.com reviews"
+    ],
+    "difficulty": "low: VERIFIED WebSearch 2026-11-30: AlternativeTo, a promotional dev.to post, CB Insights, ChoosingTherapy review, Product Hunt; none with App Store prices or the Health app State of Mind option.",
     "nularo_fit": 3,
     "angle": "App hunting: mood and symptom trackers that read Apple Health (Bearable, Daylio, Welltory, How We Feel), with Nularo as the zero-logging option for sleep and movement. Verify every price on the App Store.",
     "priority": 128,
-    "status": "todo",
+    "status": "done",
     "source": "bing-demand-head",
-    "download_test": "A"
+    "download_test": "A",
+    "done": "2026-11-30",
+    "slug": "bearable-app-alternatives"
   },
   {
     "keyword": "daylio alternatives",
