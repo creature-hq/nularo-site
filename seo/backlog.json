@@ -2869,8 +2869,10 @@
     "nularo_fit": 3,
     "angle": "App hunting: HRV and stress apps for Apple Watch compared with Welltory; ties to apple-watch-stress-app-free (top earner).",
     "priority": 130,
-    "status": "todo",
+    "status": "done",
     "source": "bing-demand-head",
-    "download_test": "A"
+    "download_test": "A",
+    "done": "2026-12-01",
+    "slug": "welltory-alternatives"
   }
 ]
