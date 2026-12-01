@@ -2853,9 +2853,11 @@
     "nularo_fit": 3,
     "angle": "App hunting: mood diary alternatives sorted by why people leave Daylio; Nularo only where sleep and activity are the point.",
     "priority": 129,
-    "status": "todo",
+    "status": "done",
     "source": "bing-demand-head",
-    "download_test": "A"
+    "download_test": "A",
+    "done": "2026-12-01",
+    "slug": "daylio-alternatives"
   },
   {
     "keyword": "welltory alternatives",
