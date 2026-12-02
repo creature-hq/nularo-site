@@ -2914,5 +2914,25 @@
     "status": "todo",
     "source": "keywords-new-candidates",
     "download_test": "A"
+  },
+  {
+    "keyword": "apps that use apple health data",
+    "cluster": "health-pets",
+    "intent": "app hunting",
+    "evidence": "head term 'apple health' us_3mo 3262 (demand.json), also 'apple watch apps' 128; exact phrase unmeasured, queued in demand-queue.json",
+    "serp_top": [
+      "hostinger listicle",
+      "androidauthority",
+      "makeuseof",
+      "howtogeek 2023"
+    ],
+    "difficulty": "VERIFIED: 2026-12-02 SERP is generic health-app listicles, several years old, none sorted by what the app does with Health data or showing the access path",
+    "nularo_fit": 5,
+    "angle": "App hunting hub: apps that read Apple Health and give something back (sleep analysis, recovery, self-ticking habits, a creature, exports), built-in Highlights/Trends first, Nularo second in the table.",
+    "priority": 133,
+    "status": "done",
+    "done": "2026-12-02",
+    "source": "bing-demand-scan",
+    "download_test": "A"
   }
 ]

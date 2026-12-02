@@ -4,6 +4,7 @@
 
 ## Guides
 
+- [Apps that use your Apple Health data (and what they do with it)](https://nularo.com/guides/apps-that-use-apple-health-data/): Apps that read your Apple Health data and turn it into something: sleep analysis, recovery scores, habits that tick themselves, a creature, or your own exports.
 - [Forest app alternatives, sorted by why you are leaving](https://nularo.com/guides/forest-app-alternatives/): Tired of Forest's ads or Plus? Flora keeps the tree for free. Tree deaths stress you: Focus Friend. Phone wins at night: Nularo. 7 picks, 2026 prices.
 - [Daylio alternatives, sorted by why you are leaving](https://nularo.com/guides/daylio-alternatives/): Tired of daily check-ins: How We Feel or Nularo. Want it free: Apple's Journal and State of Mind. Want to write more: Day One. 6 Daylio alternatives, 2026 prices.
 - [Welltory alternatives, sorted by why you are leaving](https://nularo.com/guides/welltory-alternatives/): Hit the one-reading-a-day free limit: Bevel. Want stress alerts: Athlytic. Want it free and built in: Vitals. 6 Welltory alternatives with 2026 prices.
