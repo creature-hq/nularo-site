@@ -1,5 +1,5 @@
 {
-  "pulled": "2026-11-30",
+  "pulled": "2026-12-02",
   "source": "Google Autocomplete (US, English)",
   "backlog_demand": [
     {
@@ -18,10 +18,9 @@
       "priority": 91,
       "exact_in_autocomplete": true,
       "rank": 1,
-      "suggestion_count": 5,
+      "suggestion_count": 4,
       "suggestions": [
         "apple watch app that tells your mood",
-        "mood apps for apple watch",
         "can apple watch detect anxiety",
         "does apple watch track anxiety",
         "is there a stress app for apple watch"
@@ -184,11 +183,11 @@
       "keyword": "does apple watch track stress",
       "priority": 107,
       "exact_in_autocomplete": true,
-      "rank": 1,
+      "rank": 2,
       "suggestion_count": 10,
       "suggestions": [
-        "does apple watch track stress",
         "does apple watch track stress levels",
+        "does apple watch track stress",
         "does apple watch track stress like oura ring",
         "does apple watch track stress and recovery",
         "does apple watch track stress and sleep",
@@ -207,11 +206,11 @@
         "apple health age",
         "apple health age feature",
         "apple health age where to find",
-        "apple health age test",
         "apple health age score",
+        "apple health age test",
         "apple health age release date",
         "apple health age calculator",
-        "apple health age reddit"
+        "apple health age not showing"
       ]
     },
     {
@@ -334,44 +333,6 @@
       "rank": null,
       "suggestion_count": 0,
       "suggestions": []
-    },
-    {
-      "keyword": "bearable app alternatives",
-      "priority": 128,
-      "exact_in_autocomplete": true,
-      "rank": 1,
-      "suggestion_count": 6,
-      "suggestions": [
-        "bearable app alternatives",
-        "alternative vs suitable alternative",
-        "alternative to alternative for",
-        "instead of alternative",
-        "alternative to app",
-        "alternative to best"
-      ]
-    },
-    {
-      "keyword": "daylio alternatives",
-      "priority": 129,
-      "exact_in_autocomplete": true,
-      "rank": 1,
-      "suggestion_count": 2,
-      "suggestions": [
-        "daylio alternatives",
-        "apps like daylio"
-      ]
-    },
-    {
-      "keyword": "welltory alternatives",
-      "priority": 130,
-      "exact_in_autocomplete": true,
-      "rank": 1,
-      "suggestion_count": 3,
-      "suggestions": [
-        "welltory alternatives",
-        "interesting alternatives",
-        "feel good alternatives"
-      ]
     }
   ],
   "new_candidates": [
@@ -460,6 +421,18 @@
       "best_rank": 1
     },
     {
+      "phrase": "virtual pet app for iphone",
+      "cluster": "health-pets",
+      "seen": 2,
+      "best_rank": 1
+    },
+    {
+      "phrase": "tamagotchi app for apple watch",
+      "cluster": "health-pets",
+      "seen": 2,
+      "best_rank": 1
+    },
+    {
       "phrase": "gamified habit app reddit",
       "cluster": "health-pets",
       "seen": 2,
@@ -478,19 +451,19 @@
       "best_rank": 1
     },
     {
-      "phrase": "sleep score apple watch reddit",
-      "cluster": "watch-sleep",
-      "seen": 2,
-      "best_rank": 1
-    },
-    {
       "phrase": "sleep score apple watch app",
       "cluster": "watch-sleep",
       "seen": 2,
       "best_rank": 1
     },
     {
-      "phrase": "sleep score apple watch vs oura ring",
+      "phrase": "sleep score apple watch reddit",
+      "cluster": "watch-sleep",
+      "seen": 2,
+      "best_rank": 1
+    },
+    {
+      "phrase": "sleep score apple watch vs garmin",
       "cluster": "watch-sleep",
       "seen": 2,
       "best_rank": 1
@@ -556,6 +529,12 @@
       "best_rank": 1
     },
     {
+      "phrase": "health age apple reddit",
+      "cluster": "body-age",
+      "seen": 2,
+      "best_rank": 1
+    },
+    {
       "phrase": "body age vs real age",
       "cluster": "body-age",
       "seen": 2,
@@ -569,12 +548,6 @@
     },
     {
       "phrase": "finch app reddit",
-      "cluster": "alternatives",
-      "seen": 2,
-      "best_rank": 1
-    },
-    {
-      "phrase": "finch app vs fabulous app",
       "cluster": "alternatives",
       "seen": 2,
       "best_rank": 1
@@ -682,6 +655,18 @@
       "best_rank": 2
     },
     {
+      "phrase": "finch app vs fabulous app",
+      "cluster": "alternatives",
+      "seen": 2,
+      "best_rank": 2
+    },
+    {
+      "phrase": "bevel app vs apple health",
+      "cluster": "alternatives",
+      "seen": 2,
+      "best_rank": 2
+    },
+    {
       "phrase": "athlytic app review",
       "cluster": "alternatives",
       "seen": 2,
@@ -710,30 +695,6 @@
       "cluster": "together-and-who",
       "seen": 2,
       "best_rank": 2
-    },
-    {
-      "phrase": "college students sleeping in cars",
-      "cluster": "together-and-who",
-      "seen": 2,
-      "best_rank": 2
-    },
-    {
-      "phrase": "do college students sleep",
-      "cluster": "together-and-who",
-      "seen": 2,
-      "best_rank": 2
-    },
-    {
-      "phrase": "apple watch petite wrist",
-      "cluster": "health-pets",
-      "seen": 2,
-      "best_rank": 3
-    },
-    {
-      "phrase": "best apple watch pet app",
-      "cluster": "health-pets",
-      "seen": 2,
-      "best_rank": 3
     }
   ]
 }
