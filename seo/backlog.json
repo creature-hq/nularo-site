@@ -2874,5 +2874,45 @@
     "download_test": "A",
     "done": "2026-12-01",
     "slug": "welltory-alternatives"
+  },
+  {
+    "keyword": "forest app alternatives",
+    "cluster": "health-pets",
+    "intent": "alternative",
+    "evidence": "VERIFIED: forest app 572 [Bing US 3-month searches, seo/demand.json]; exact phrase unmeasured, queued in demand-queue.json",
+    "serp_top": [
+      "alternativeto.net",
+      "dev.to",
+      "bitrix24.com",
+      "saashub.com",
+      "getapp (wrong Forest)"
+    ],
+    "difficulty": "VERIFIED: SERP is directories and generic productivity listicles; none sorts by reason for leaving or covers Forest Plus, ads and the discontinued Pro",
+    "nularo_fit": 2,
+    "angle": "App hunting: focus/tree apps compared with Forest by reason for leaving; Nularo for the bedtime phone problem, honest that it blocks nothing.",
+    "priority": 131,
+    "status": "done",
+    "source": "bing-demand-head",
+    "download_test": "A",
+    "done": "2026-12-02",
+    "slug": "forest-app-alternatives"
+  },
+  {
+    "keyword": "athlytic vs bevel",
+    "cluster": "alternatives",
+    "intent": "comparison",
+    "evidence": "new_candidates-adjacent (bevel app apple watch, athlytic vs bevel seen 2 in keywords-latest 2026-12-02); unmeasured, queued in demand-queue.json",
+    "serp_top": [
+      "similarweb",
+      "cbinsights",
+      "unrelated Bevel grooming pages"
+    ],
+    "difficulty": "VERIFIED: 2026-12-02 SERP has no real Athlytic vs Bevel comparison",
+    "nularo_fit": 3,
+    "angle": "App hunting: two Apple Watch recovery apps head to head (scores, free tier, price); Nularo as the morning-verdict option. Links to bevel-app-review and apple-watch-stress-app-free.",
+    "priority": 132,
+    "status": "todo",
+    "source": "keywords-new-candidates",
+    "download_test": "A"
   }
 ]
