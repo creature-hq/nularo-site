@@ -1,5 +1,5 @@
 {
-  "pulled": "2026-12-02",
+  "pulled": "2026-12-03",
   "source": "Google Autocomplete (US, English)",
   "backlog_demand": [
     {
@@ -183,11 +183,11 @@
       "keyword": "does apple watch track stress",
       "priority": 107,
       "exact_in_autocomplete": true,
-      "rank": 2,
+      "rank": 1,
       "suggestion_count": 10,
       "suggestions": [
-        "does apple watch track stress levels",
         "does apple watch track stress",
+        "does apple watch track stress levels",
         "does apple watch track stress like oura ring",
         "does apple watch track stress and recovery",
         "does apple watch track stress and sleep",
@@ -333,6 +333,23 @@
       "rank": null,
       "suggestion_count": 0,
       "suggestions": []
+    },
+    {
+      "keyword": "athlytic vs bevel",
+      "priority": 132,
+      "exact_in_autocomplete": true,
+      "rank": 1,
+      "suggestion_count": 10,
+      "suggestions": [
+        "athlytic vs bevel",
+        "athlytic vs bevel vs livity",
+        "athlytic vs bevel 2026",
+        "athlytic vs bevel 2025",
+        "athlytic vs bevel cost",
+        "athlytic vs bevel apple watch",
+        "athlytic vs bevel app",
+        "athlytic vs bevel accuracy"
+      ]
     }
   ],
   "new_candidates": [
@@ -571,12 +588,6 @@
       "best_rank": 1
     },
     {
-      "phrase": "athlytic vs bevel",
-      "cluster": "alternatives",
-      "seen": 2,
-      "best_rank": 1
-    },
-    {
       "phrase": "habitica vs finch",
       "cluster": "alternatives",
       "seen": 2,
@@ -692,6 +703,12 @@
     },
     {
       "phrase": "share garmin sleep data with apple health",
+      "cluster": "together-and-who",
+      "seen": 2,
+      "best_rank": 2
+    },
+    {
+      "phrase": "college students sleeping in cars",
       "cluster": "together-and-who",
       "seen": 2,
       "best_rank": 2
