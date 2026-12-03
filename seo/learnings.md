@@ -3,6 +3,8 @@
 Updated every Monday by the morning run (PLAYBOOK step 0). Every run reads the
 top of this file and leans its picks toward what works.
 
+**Demand list exhausted on 2026-12-03, needs a refresh.** Every A/B keyword in seo/demand.json with us_3mo 10+ is covered or was ruled out by the download test (calm app, headspace app, journal app, ladder app, structured app, fitbod app, tiimo app, metabolic age, lumy, apple fitness, sober app). Next Claude session on the founder's Mac: re-measure seo/demand-queue.json (36 phrases) and new A/B candidates in Bing Keyword Research.
+
 **Reset 2026-11-18 (founder: "articles feel random, no traffic, no conversions"):** Bing keyword data (seo/demand.json) showed 285 of 344 candidate phrases, including almost the whole old backlog, have no measurable demand. New rule: the download test in PLAYBOOK (only app-hunting or Nularo's-job queries get guides), 12 demand-backed targets at the top of the backlog, Nularo in every Short answer, a CTA inside the Short answer box and mid-article. Next Monday: compare impressions and clicks of guides published after 2026-11-18 against the old ones.
 
 **Now (2026-11-30, Search Console 2026-10-30 to 2026-11-27, pulled 2026-11-29: 822 impressions, 18 clicks, 114 queries; 34 of 58 index entries PASS):**
