@@ -1,5 +1,5 @@
 {
-  "pulled": "2026-12-03",
+  "pulled": "2026-12-04",
   "source": "Google Autocomplete (US, English)",
   "backlog_demand": [
     {
@@ -209,8 +209,8 @@
         "apple health age score",
         "apple health age test",
         "apple health age release date",
-        "apple health age calculator",
-        "apple health age not showing"
+        "apple health age reddit",
+        "apple health age calculator"
       ]
     },
     {
@@ -510,6 +510,12 @@
       "best_rank": 1
     },
     {
+      "phrase": "apple watch hrv reddit",
+      "cluster": "recovery-scores",
+      "seen": 2,
+      "best_rank": 1
+    },
+    {
       "phrase": "resting heart rate apple watch reddit",
       "cluster": "recovery-scores",
       "seen": 2,
@@ -571,12 +577,6 @@
     },
     {
       "phrase": "finch alternative app",
-      "cluster": "alternatives",
-      "seen": 2,
-      "best_rank": 1
-    },
-    {
-      "phrase": "bevel app apple watch",
       "cluster": "alternatives",
       "seen": 2,
       "best_rank": 1
@@ -672,12 +672,6 @@
       "best_rank": 2
     },
     {
-      "phrase": "bevel app vs apple health",
-      "cluster": "alternatives",
-      "seen": 2,
-      "best_rank": 2
-    },
-    {
       "phrase": "athlytic app review",
       "cluster": "alternatives",
       "seen": 2,
@@ -709,6 +703,12 @@
     },
     {
       "phrase": "college students sleeping in cars",
+      "cluster": "together-and-who",
+      "seen": 2,
+      "best_rank": 2
+    },
+    {
+      "phrase": "do college students sleep",
       "cluster": "together-and-who",
       "seen": 2,
       "best_rank": 2
