@@ -2934,5 +2934,25 @@
     "done": "2026-12-02",
     "source": "bing-demand-scan",
     "download_test": "A"
+  },
+  {
+    "keyword": "walking app",
+    "cluster": "health-pets",
+    "intent": "app hunting",
+    "evidence": "'walking app' us_3mo 60 (demand.json, 2026-11-18); also 'stepn' 35; no guide targeted it",
+    "serp_top": [
+      "livestrong roundup",
+      "chatelaine",
+      "App Store listings (Map My Walk, Walkmeter, Step Counter Go)"
+    ],
+    "difficulty": "VERIFIED: 2026-12-05 SERP is one editorial roundup plus raw App Store listings; none mentions that iOS 26 Fitness records an Outdoor Walk from iPhone alone",
+    "nularo_fit": 3,
+    "angle": "App hunting by job: free Fitness/Health and iPhone-only Outdoor Walk first, then Map My Walk/Walkmeter (record walks), Pacer/StepsApp (step counter with streaks/groups), Nularo second in the table as the judge, games and rewards last with links to sweatcoin and gamified guides.",
+    "priority": 134,
+    "status": "done",
+    "done": "2026-12-05",
+    "source": "bing-demand-scan",
+    "download_test": "A",
+    "slug": "walking-apps-for-iphone"
   }
 ]
