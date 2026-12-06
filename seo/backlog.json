@@ -2954,5 +2954,26 @@
     "source": "bing-demand-scan",
     "download_test": "A",
     "slug": "walking-apps-for-iphone"
+  },
+  {
+    "keyword": "best apple watch apps",
+    "cluster": "health-pets",
+    "intent": "app hunting",
+    "evidence": "'best apple watch apps' us_3mo 39, head term 'apple watch apps' 128 (demand.json, 2026-11-18); no guide targeted it",
+    "serp_top": [
+      "imore.com 50 best Apple Watch apps",
+      "tomsguide.com best Apple Watch apps",
+      "stuff.tv best Apple Watch apps",
+      "wareable editors' picks"
+    ],
+    "difficulty": "VERIFIED: 2026-12-06 SERP is big general roundups of 40-50 apps; none leads with watchOS 26 Sleep Score, Vitals and training load as the free baseline or gives current one-time vs subscription prices",
+    "nularo_fit": 3,
+    "angle": "Health, sleep and habit apps only: built-in Sleep Score, Vitals, Workout and training load first, then one app per job (AutoSleep, Nularo second as the iPhone judge with no watch app, Athlytic, Bevel, Gentler Streak, HeartWatch, Streaks, WorkOutDoors, Strava), with how to install apps on the watch.",
+    "priority": 135,
+    "status": "done",
+    "done": "2026-12-06",
+    "source": "bing-demand-scan",
+    "download_test": "A",
+    "slug": "best-apple-watch-apps"
   }
 ]
