@@ -1,16 +1,16 @@
 <!--meta
 {
-  "title": "Sleep calculator: when to go to bed and when to wake up",
-  "seo_title": "Sleep Calculator: What Time to Wake Up or Go to Bed",
-  "description": "Free wake-up time and bedtime calculator: enter when you need to get up or go to sleep and get times based on 90-minute cycles, then check your Apple Watch.",
+  "title": "Sleep calculator: bedtime, wake-up time and hours of sleep",
+  "seo_title": "Sleep Calculator: Bedtime, Wake-Up Time, Hours of Sleep",
+  "description": "Free sleep calculator: bedtimes for a wake-up time, wake-up times for a bedtime, and how many hours you sleep between any two times (11 PM to 6 AM is 7 hours).",
   "keyword": "sleep calculator",
   "cluster": "watch-sleep",
   "published": "2026-11-23",
-  "updated": "2026-11-23",
+  "updated": "2026-12-06",
   "tldr": "Count back from your wake-up time in 90-minute sleep cycles, then add about 15 minutes to fall asleep. For a 7:00 AM alarm that gives bedtimes of 9:45 PM (six cycles, 9 hours), 11:15 PM (five, 7.5 hours) or 12:45 AM (four, 6 hours). Treat 90 minutes as an average: Cleveland Clinic puts one cycle at about 90 to 120 minutes. The CDC recommends 7 or more hours for adults, so five cycles is the usual floor. Nularo then checks the plan against your Apple Health sleep each morning, with no typing.",
   "hero": "The calculator plans the night. Nularo tells you the next morning how it actually went.",
   "howto": [
-    "Choose 'I need to wake up at' or 'I am going to bed at' in the calculator and enter the time.",
+    "Choose 'wake up at' or 'go to bed at' in the first calculator and enter the time. To count the hours between a bedtime and an alarm you already have, use the second calculator instead.",
     "Leave the fall-asleep time at 15 minutes and the cycle at 90 minutes, or change them to match you.",
     "Pick a time that gives at least five cycles (7.5 hours of sleep) if you are an adult aiming for the CDC's 7 or more hours.",
     "Set it as your schedule: in Health on iPhone, tap Browse, Sleep, Sleep, then Full Schedule & Options, and drag the bedtime and wake-up icons. For tonight only, tap Edit under Your Schedule instead.",
@@ -18,6 +18,7 @@
   ],
   "cta": "sleep",
   "faq": [
+    {"q": "If I go to sleep at 11 and wake up at 6, how many hours is that?", "a": "Seven hours in bed. If it takes you about 15 minutes to fall asleep, that is roughly 6 hours 45 minutes asleep, a little under the CDC's 7 or more hours for adults. Going to bed at 10 or 10:30 instead clears 7 hours asleep."},
     {"q": "What time should I go to bed if I wake up at 6 AM?", "a": "With 90-minute cycles and 15 minutes to fall asleep, the bedtimes are 8:45 PM (six cycles, 9 hours of sleep), 10:15 PM (five cycles, 7.5 hours) or 11:45 PM (four cycles, 6 hours). The CDC recommends 7 or more hours for adults aged 18 to 60, so 10:15 PM is the latest of the three that meets it."},
     {"q": "Is the 90-minute sleep cycle real?", "a": "Sleep does run in cycles of non-REM and REM sleep, several a night, and the NICHD says you first enter REM about 90 minutes after you fall asleep. But cycles are not all the same length. Cleveland Clinic gives about 90 to 120 minutes per cycle, so a calculator's exact minute is a rule of thumb, not a measurement."},
     {"q": "How many sleep cycles do I need?", "a": "Cleveland Clinic says most people go through four or five cycles in a full eight hours. Five 90-minute cycles is 7.5 hours, which sits inside the CDC's 7 or more hours for adults. Four cycles is 6 hours, under that recommendation."},
@@ -92,6 +93,58 @@
 })();
 </script>
 <p>The calculator runs in your browser. No account, nothing stored, nothing sent.</p>
+
+<h2>How many hours of sleep will I get?</h2>
+<p>Sometimes the alarm is already fixed and the bedtime is whatever tonight allows. Then the question is simpler: if I go to sleep at 11 and wake up at 6, how many hours is that? Enter both times. The calculator handles midnight, takes off your time to fall asleep, and tells you how many whole 90-minute cycles fit.</p>
+<form class="calc" id="sh-calc" onsubmit="return false">
+  <div class="calc-row">
+    <label for="sh-bed">Bedtime</label>
+    <input id="sh-bed" type="time" value="23:00" />
+  </div>
+  <div class="calc-row">
+    <label for="sh-wake">Wake-up time</label>
+    <input id="sh-wake" type="time" value="06:00" />
+  </div>
+  <div class="calc-row">
+    <label for="sh-latency">Minutes to fall asleep</label>
+    <input id="sh-latency" type="number" min="0" max="120" step="1" value="15" inputmode="numeric" />
+  </div>
+  <div class="calc-out" id="sh-out" aria-live="polite">Enter two times to see your hours.</div>
+</form>
+<script>
+(function () {
+  var b = document.getElementById("sh-bed"), w = document.getElementById("sh-wake"), lat = document.getElementById("sh-latency"), out = document.getElementById("sh-out");
+  function mins(el) { var v = (el.value || "").match(/^(\d{2}):(\d{2})/); return v ? +v[1] * 60 + +v[2] : null; }
+  function dur(min) { var h = Math.floor(min / 60), m = min % 60; return h ? h + " h" + (m ? " " + m + " min" : "") : m + " min"; }
+  function calc() {
+    var B = mins(b), W = mins(w), L = parseInt(lat.value, 10);
+    if (B === null || W === null) { out.textContent = "Enter two times to see your hours."; return; }
+    if (isNaN(L) || L < 0 || L > 120) { out.textContent = "Minutes to fall asleep should be between 0 and 120."; return; }
+    var inBed = ((W - B) % 1440 + 1440) % 1440, asleep = Math.max(inBed - L, 0), cycles = Math.floor(asleep / 90);
+    var note = asleep >= 420 ? "That meets the CDC's 7 or more hours for adults." : "That is under the CDC's 7 or more hours for adults. A bedtime " + dur(420 - asleep) + " earlier would reach 7.";
+    out.innerHTML = "<strong>" + dur(inBed) + "</strong> in bed, about <strong>" + dur(asleep) + "</strong> asleep (" + cycles + " full 90-minute cycle" + (cycles === 1 ? "" : "s") + "). " + note +
+      "<br /><small>Asleep = wake-up time minus bedtime minus " + L + " min to fall asleep. Midnight is handled for you.</small>";
+  }
+  document.getElementById("sh-calc").addEventListener("input", calc);
+  document.getElementById("sh-calc").addEventListener("change", calc);
+  calc();
+})();
+</script>
+<p>Only one of those numbers will come back from your watch. Apple stopped recording In Bed data on watchOS 11 and iOS 18, so new nights in Health show Time Asleep and sleep stages, not time in bed. That is fine, because Time Asleep is the figure to hold up against the CDC's 7 hours anyway. If older nights show a Time in Bed that is somehow shorter than Time Asleep, <a href="/guides/apple-watch-time-in-bed/">why Apple Watch time in bed can be less than time asleep</a> explains where it came from.</p>
+<p>For a quick answer without typing, here are the hours in bed for common times. Take off your time to fall asleep (15 minutes is the usual default) to estimate hours asleep.</p>
+<div class="table-scroll">
+<table>
+  <thead><tr><th>Bedtime</th><th>Wake 5:00 AM</th><th>Wake 6:00 AM</th><th>Wake 7:00 AM</th><th>Wake 8:00 AM</th></tr></thead>
+  <tbody>
+    <tr><td>9:00 PM</td><td>8 h</td><td>9 h</td><td>10 h</td><td>11 h</td></tr>
+    <tr><td>10:00 PM</td><td>7 h</td><td>8 h</td><td>9 h</td><td>10 h</td></tr>
+    <tr><td>11:00 PM</td><td>6 h</td><td>7 h</td><td>8 h</td><td>9 h</td></tr>
+    <tr><td>12:00 AM</td><td>5 h</td><td>6 h</td><td>7 h</td><td>8 h</td></tr>
+    <tr><td>1:00 AM</td><td>4 h</td><td>5 h</td><td>6 h</td><td>7 h</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Notice the trap in the 7-hour cells: 7 hours in bed is not 7 hours asleep. Once you subtract the time it takes to drop off, 11 PM to 6 AM lands just under the CDC line.</p>
 
 <h2>The math, and how far to trust it</h2>
 <p>Every sleep calculator does the same sum. Going backwards from a wake-up time: <em>bedtime = wake-up time minus (cycles times cycle length) minus time to fall asleep</em>. For a 7:00 AM alarm with the defaults:</p>
