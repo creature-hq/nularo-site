@@ -1,5 +1,5 @@
 {
-  "pulled": "2026-12-06",
+  "pulled": "2026-12-07",
   "source": "Google Autocomplete (US, English)",
   "backlog_demand": [
     {
@@ -642,12 +642,6 @@
       "best_rank": 2
     },
     {
-      "phrase": "tamagotchi app for iphone",
-      "cluster": "health-pets",
-      "seen": 2,
-      "best_rank": 2
-    },
-    {
       "phrase": "gamified habit tracker reddit",
       "cluster": "health-pets",
       "seen": 2,
@@ -712,6 +706,12 @@
       "cluster": "together-and-who",
       "seen": 2,
       "best_rank": 2
+    },
+    {
+      "phrase": "apple watch petite wrist",
+      "cluster": "health-pets",
+      "seen": 2,
+      "best_rank": 3
     }
   ]
 }
