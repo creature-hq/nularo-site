@@ -2975,5 +2975,26 @@
     "source": "bing-demand-scan",
     "download_test": "A",
     "slug": "best-apple-watch-apps"
+  },
+  {
+    "keyword": "oura app",
+    "cluster": "alternatives",
+    "intent": "app hunting",
+    "evidence": "'oura app' us_3mo 195 (demand.json, 2026-11-18); no guide targeted it (oura-subscription targets 'oura subscription')",
+    "serp_top": [
+      "apps.apple.com Oura listing",
+      "support.ouraring.com Apple Watch companion app",
+      "9to5mac 2023 Apple Watch app news",
+      "dcrainmaker 2023 integrations post"
+    ],
+    "difficulty": "VERIFIED: 2026-12-07 SERP is App Store listings, Oura help pages and 2023 news; nothing answers 'without a ring' or compares the watch app with Apple's own scores",
+    "nularo_fit": 3,
+    "angle": "What the free app does, free vs membership, the Apple Watch companion app and its limits, Apple Health sync both ways, and the no-ring route on Apple Watch with Nularo second in quick picks.",
+    "priority": 136,
+    "status": "done",
+    "done": "2026-12-07",
+    "source": "bing-demand-scan",
+    "download_test": "A",
+    "slug": "oura-app"
   }
 ]
