@@ -1,5 +1,5 @@
 {
-  "pulled": "2026-12-07",
+  "pulled": "2026-12-08",
   "source": "Google Autocomplete (US, English)",
   "backlog_demand": [
     {
@@ -209,7 +209,7 @@
         "apple health age score",
         "apple health age test",
         "apple health age release date",
-        "apple health age reddit",
+        "apple health age not showing",
         "apple health age calculator"
       ]
     },
@@ -438,12 +438,6 @@
       "best_rank": 1
     },
     {
-      "phrase": "virtual pet app for iphone",
-      "cluster": "health-pets",
-      "seen": 2,
-      "best_rank": 1
-    },
-    {
       "phrase": "tamagotchi app for apple watch",
       "cluster": "health-pets",
       "seen": 2,
@@ -582,6 +576,12 @@
       "best_rank": 1
     },
     {
+      "phrase": "bevel app apple watch",
+      "cluster": "alternatives",
+      "seen": 2,
+      "best_rank": 1
+    },
+    {
       "phrase": "bevel app reddit",
       "cluster": "alternatives",
       "seen": 2,
@@ -636,7 +636,19 @@
       "best_rank": 2
     },
     {
+      "phrase": "virtual pet app for iphone",
+      "cluster": "health-pets",
+      "seen": 2,
+      "best_rank": 2
+    },
+    {
       "phrase": "virtual pet apps",
+      "cluster": "health-pets",
+      "seen": 2,
+      "best_rank": 2
+    },
+    {
+      "phrase": "tamagotchi app for iphone",
       "cluster": "health-pets",
       "seen": 2,
       "best_rank": 2
@@ -644,6 +656,12 @@
     {
       "phrase": "gamified habit tracker reddit",
       "cluster": "health-pets",
+      "seen": 2,
+      "best_rank": 2
+    },
+    {
+      "phrase": "apple watch hrv where to find",
+      "cluster": "recovery-scores",
       "seen": 2,
       "best_rank": 2
     },
@@ -694,24 +712,6 @@
       "cluster": "together-and-who",
       "seen": 2,
       "best_rank": 2
-    },
-    {
-      "phrase": "college students sleeping in cars",
-      "cluster": "together-and-who",
-      "seen": 2,
-      "best_rank": 2
-    },
-    {
-      "phrase": "do college students sleep",
-      "cluster": "together-and-who",
-      "seen": 2,
-      "best_rank": 2
-    },
-    {
-      "phrase": "apple watch petite wrist",
-      "cluster": "health-pets",
-      "seen": 2,
-      "best_rank": 3
     }
   ]
 }

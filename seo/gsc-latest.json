@@ -1,37 +1,37 @@
 {
-  "pulled": "2026-12-07",
+  "pulled": "2026-12-08",
   "range": [
-    "2026-11-07",
-    "2026-12-05"
+    "2026-11-08",
+    "2026-12-06"
   ],
   "totals": {
-    "impressions": 1645,
-    "clicks": 26,
-    "queries": 235
+    "impressions": 1746,
+    "clicks": 30,
+    "queries": 249
   },
   "opportunities": [
     {
       "query": "finch",
       "page": "https://nularo.com/guides/finch-app-review/",
-      "impressions": 25,
+      "impressions": 27,
       "clicks": 0,
       "ctr": 0,
-      "position": 28.8,
+      "position": 27.4,
       "action": "new guide"
     },
     {
       "query": "finch app",
       "page": "https://nularo.com/guides/finch-app-review/",
-      "impressions": 23,
+      "impressions": 24,
       "clicks": 0,
       "ctr": 0,
-      "position": 38.7,
+      "position": 39.3,
       "action": "new guide"
     },
     {
       "query": "autosleep vs apple sleep",
       "page": "https://nularo.com/guides/apple-sleep-score-vs-autosleep/",
-      "impressions": 20,
+      "impressions": 21,
       "clicks": 0,
       "ctr": 0,
       "position": 8.0,
@@ -40,10 +40,10 @@
     {
       "query": "apps like finch",
       "page": "https://nularo.com/guides/finch-alternatives/",
-      "impressions": 14,
+      "impressions": 15,
       "clicks": 0,
       "ctr": 0,
-      "position": 78.9,
+      "position": 79.1,
       "action": "new guide"
     },
     {
@@ -149,93 +149,99 @@
   "pages": [
     {
       "page": "https://nularo.com/guides/apple-watch-stress-app-free/",
-      "impressions": 261,
-      "clicks": 9,
-      "position": 14.0
+      "impressions": 279,
+      "clicks": 11,
+      "position": 13.6
     },
     {
       "page": "https://nularo.com/guides/virtual-pet-apps-apple-health/",
-      "impressions": 39,
+      "impressions": 41,
       "clicks": 5,
-      "position": 6.9
+      "position": 6.8
     },
     {
       "page": "https://nularo.com/guides/self-care-tamagotchi-apps/",
-      "impressions": 71,
+      "impressions": 70,
       "clicks": 4,
       "position": 10.3
     },
     {
       "page": "https://nularo.com/guides/apple-watch-time-in-bed/",
-      "impressions": 104,
-      "clicks": 2,
+      "impressions": 109,
+      "clicks": 3,
       "position": 6.5
     },
     {
+      "page": "https://nularo.com/guides/apple-watch-alarm-after-8-hours-of-sleep/",
+      "impressions": 16,
+      "clicks": 3,
+      "position": 4.5
+    },
+    {
       "page": "https://nularo.com/",
-      "impressions": 36,
+      "impressions": 37,
       "clicks": 2,
       "position": 2.9
     },
     {
-      "page": "https://nularo.com/guides/apple-watch-alarm-after-8-hours-of-sleep/",
-      "impressions": 14,
-      "clicks": 2,
-      "position": 4.4
-    },
-    {
       "page": "https://nularo.com/guides/sleep-app-for-night-shift-workers/",
-      "impressions": 72,
+      "impressions": 70,
       "clicks": 1,
-      "position": 21.6
+      "position": 21.9
     },
     {
       "page": "https://nularo.com/guides/rise-app-alternatives/",
-      "impressions": 22,
+      "impressions": 23,
       "clicks": 1,
-      "position": 43.5
+      "position": 44.2
     },
     {
       "page": "https://nularo.com/guides/finch-app-review/",
-      "impressions": 224,
+      "impressions": 234,
       "clicks": 0,
-      "position": 25.5
+      "position": 25.1
     },
     {
       "page": "https://nularo.com/guides/apple-watch-sleep-graph-explained/",
-      "impressions": 119,
+      "impressions": 124,
       "clicks": 0,
-      "position": 22.6
+      "position": 23.1
     },
     {
       "page": "https://nularo.com/guides/apple-sleep-score-vs-autosleep/",
-      "impressions": 111,
+      "impressions": 117,
       "clicks": 0,
-      "position": 9.1
+      "position": 8.9
     },
     {
       "page": "https://nularo.com/guides/gamified-fitness-apps/",
-      "impressions": 72,
+      "impressions": 74,
       "clicks": 0,
-      "position": 47.4
+      "position": 47.1
+    },
+    {
+      "page": "https://nularo.com/guides/whoop-subscription/",
+      "impressions": 62,
+      "clicks": 0,
+      "position": 38.5
     },
     {
       "page": "https://nularo.com/guides/bevel-alternative-free/",
-      "impressions": 55,
+      "impressions": 57,
       "clicks": 0,
-      "position": 30.4
+      "position": 30.1
     },
     {
       "page": "https://nularo.com/guides/finch-alternatives/",
       "impressions": 55,
       "clicks": 0,
-      "position": 52.6
+      "position": 53.9
     },
     {
-      "page": "https://nularo.com/guides/whoop-subscription/",
-      "impressions": 48,
+      "page": "https://nularo.com/guides/how-to-see-apple-health-age/",
+      "impressions": 49,
       "clicks": 0,
-      "position": 40.2
+      "position": 21.1
     },
     {
       "page": "https://nularo.com/guides/sleep-calculator/",
@@ -244,40 +250,40 @@
       "position": 74.0
     },
     {
-      "page": "https://nularo.com/guides/how-to-see-apple-health-age/",
-      "impressions": 41,
-      "clicks": 0,
-      "position": 24.0
-    },
-    {
       "page": "https://nularo.com/guides/how-to-calculate-social-jet-lag/",
-      "impressions": 37,
+      "impressions": 39,
       "clicks": 0,
-      "position": 44.6
+      "position": 44.5
     },
     {
       "page": "https://nularo.com/guides/apple-watch-fitness-age/",
-      "impressions": 31,
+      "impressions": 35,
       "clicks": 0,
-      "position": 28.6
-    },
-    {
-      "page": "https://nularo.com/guides/apps-that-roast-you/",
-      "impressions": 31,
-      "clicks": 0,
-      "position": 9.3
-    },
-    {
-      "page": "https://nularo.com/guides/apple-watch-hrv-during-sleep/",
-      "impressions": 30,
-      "clicks": 0,
-      "position": 21.7
+      "position": 31.1
     },
     {
       "page": "https://nularo.com/guides/apps-that-rate-your-sleep/",
-      "impressions": 23,
+      "impressions": 33,
       "clicks": 0,
-      "position": 44.2
+      "position": 53.6
+    },
+    {
+      "page": "https://nularo.com/guides/apps-that-roast-you/",
+      "impressions": 32,
+      "clicks": 0,
+      "position": 10.8
+    },
+    {
+      "page": "https://nularo.com/guides/apple-watch-hrv-during-sleep/",
+      "impressions": 31,
+      "clicks": 0,
+      "position": 21.3
+    },
+    {
+      "page": "https://nularo.com/guides/apple-sleep-score-always-high/",
+      "impressions": 22,
+      "clicks": 0,
+      "position": 10.5
     },
     {
       "page": "https://nularo.com/guides/sleepmaxxing-apps/",
@@ -286,16 +292,10 @@
       "position": 7.1
     },
     {
-      "page": "https://nularo.com/guides/apple-sleep-score-always-high/",
-      "impressions": 16,
-      "clicks": 0,
-      "position": 10.2
-    },
-    {
       "page": "https://nularo.com/support.html",
-      "impressions": 10,
+      "impressions": 9,
       "clicks": 0,
-      "position": 6.6
+      "position": 6.9
     },
     {
       "page": "https://nularo.com/guides/",
@@ -341,9 +341,15 @@
     },
     {
       "page": "https://nularo.com/guides/how-much-sleep-do-i-need/",
-      "impressions": 3,
+      "impressions": 5,
       "clicks": 0,
-      "position": 23.7
+      "position": 26.4
+    },
+    {
+      "page": "https://nularo.com/guides/whoop-alternative-apple-watch/",
+      "impressions": 5,
+      "clicks": 0,
+      "position": 6.8
     },
     {
       "page": "https://nularo.com/guides/welltory-alternatives/",
@@ -352,10 +358,10 @@
       "position": 36.7
     },
     {
-      "page": "https://nularo.com/guides/whoop-alternative-apple-watch/",
-      "impressions": 3,
+      "page": "https://nularo.com/guides/doomscrolling-before-bed/",
+      "impressions": 2,
       "clicks": 0,
-      "position": 7
+      "position": 9
     },
     {
       "page": "https://nularo.com/guides/sleep-debt-calculator/",
@@ -368,42 +374,36 @@
       "impressions": 2,
       "clicks": 0,
       "position": 61
-    },
-    {
-      "page": "https://nularo.com/guides/doomscrolling-before-bed/",
-      "impressions": 1,
-      "clicks": 0,
-      "position": 10
     }
   ],
   "queries": [
     {
       "query": "finch",
       "page": "https://nularo.com/guides/finch-app-review/",
-      "impressions": 25,
+      "impressions": 27,
       "clicks": 0,
-      "position": 28.8
+      "position": 27.4
     },
     {
       "query": "finch app",
       "page": "https://nularo.com/guides/finch-app-review/",
-      "impressions": 23,
+      "impressions": 24,
       "clicks": 0,
-      "position": 38.7
+      "position": 39.3
     },
     {
       "query": "autosleep vs apple sleep",
       "page": "https://nularo.com/guides/apple-sleep-score-vs-autosleep/",
-      "impressions": 20,
+      "impressions": 21,
       "clicks": 0,
       "position": 8.0
     },
     {
       "query": "apps like finch",
       "page": "https://nularo.com/guides/finch-alternatives/",
-      "impressions": 14,
+      "impressions": 15,
       "clicks": 0,
-      "position": 78.9
+      "position": 79.1
     },
     {
       "query": "is finch plus worth it",
@@ -483,6 +483,13 @@
       "position": 89.6
     },
     {
+      "query": "best free stress app for apple watch",
+      "page": "https://nularo.com/guides/apple-watch-stress-app-free/",
+      "impressions": 4,
+      "clicks": 0,
+      "position": 8.2
+    },
+    {
       "query": "finch self care app",
       "page": "https://nularo.com/guides/finch-app-review/",
       "impressions": 4,
@@ -539,18 +546,18 @@
       "position": 67
     },
     {
+      "query": "apple watch app that tracks rem sleep",
+      "page": "https://nularo.com/guides/apps-that-rate-your-sleep/",
+      "impressions": 3,
+      "clicks": 0,
+      "position": 90.7
+    },
+    {
       "query": "apple watch stress app",
       "page": "https://nularo.com/guides/apple-watch-stress-app-free/",
       "impressions": 3,
       "clicks": 0,
       "position": 62.3
-    },
-    {
-      "query": "best free stress app for apple watch",
-      "page": "https://nularo.com/guides/apple-watch-stress-app-free/",
-      "impressions": 3,
-      "clicks": 0,
-      "position": 7.7
     },
     {
       "query": "bevel alternatives",
@@ -616,6 +623,13 @@
       "position": 83.3
     },
     {
+      "query": "social jet lag calculator",
+      "page": "https://nularo.com/guides/how-to-calculate-social-jet-lag/",
+      "impressions": 3,
+      "clicks": 0,
+      "position": 79.3
+    },
+    {
       "query": "stress monitor app for apple watch",
       "page": "https://nularo.com/guides/apple-watch-stress-app-free/",
       "impressions": 3,
@@ -628,6 +642,13 @@
       "impressions": 3,
       "clicks": 0,
       "position": 79
+    },
+    {
+      "query": "gratis stress app apple watch",
+      "page": "https://nularo.com/guides/apple-watch-stress-app-free/",
+      "impressions": 2,
+      "clicks": 1,
+      "position": 1
     },
     {
       "query": "apple age health",
@@ -742,6 +763,13 @@
       "position": 2
     },
     {
+      "query": "iphone sleep apps",
+      "page": "https://nularo.com/guides/apps-that-rate-your-sleep/",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 85
+    },
+    {
       "query": "is finch app free",
       "page": "https://nularo.com/guides/finch-app-review/",
       "impressions": 2,
@@ -763,18 +791,18 @@
       "position": 63.5
     },
     {
+      "query": "sleep app iphone",
+      "page": "https://nularo.com/guides/apps-that-rate-your-sleep/",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 65.5
+    },
+    {
       "query": "sleep graph",
       "page": "https://nularo.com/guides/apple-watch-sleep-graph-explained/",
       "impressions": 2,
       "clicks": 0,
       "position": 72
-    },
-    {
-      "query": "social jet lag calculator",
-      "page": "https://nularo.com/guides/how-to-calculate-social-jet-lag/",
-      "impressions": 2,
-      "clicks": 0,
-      "position": 79
     },
     {
       "query": "stress app for apple watch",
@@ -817,6 +845,13 @@
       "impressions": 1,
       "clicks": 0,
       "position": 40
+    },
+    {
+      "query": "abonnement whoop",
+      "page": "https://nularo.com/guides/whoop-subscription/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 39
     },
     {
       "query": "accountability partner app",
@@ -938,6 +973,13 @@
       "position": 9
     },
     {
+      "query": "apple watch sleep stages",
+      "page": "https://nularo.com/guides/apple-watch-sleep-graph-explained/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 73
+    },
+    {
       "query": "apple watch time in bed not showing",
       "page": "https://nularo.com/guides/apple-watch-time-in-bed/",
       "impressions": 1,
@@ -999,6 +1041,13 @@
       "impressions": 1,
       "clicks": 0,
       "position": 95
+    },
+    {
+      "query": "best ios sleep apps",
+      "page": "https://nularo.com/guides/apps-that-rate-your-sleep/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 96
     },
     {
       "query": "best sleep app for ios",
@@ -1078,6 +1127,13 @@
       "position": 95
     },
     {
+      "query": "cardio recovery chart by age apple watch",
+      "page": "https://nularo.com/guides/apple-watch-fitness-age/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 91
+    },
+    {
       "query": "ci sono app simili?",
       "page": "https://nularo.com/guides/self-care-tamagotchi-apps/",
       "impressions": 1,
@@ -1097,6 +1153,13 @@
       "impressions": 1,
       "clicks": 0,
       "position": 46
+    },
+    {
+      "query": "cost of whoop",
+      "page": "https://nularo.com/guides/whoop-subscription/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 68
     },
     {
       "query": "difference between paid and free",
@@ -1274,13 +1337,6 @@
       "position": 1
     },
     {
-      "query": "finch vs other smart home brands \u2013 which finch device is the best value overall?",
-      "page": "https://nularo.com/guides/finch-alternatives/",
-      "impressions": 1,
-      "clicks": 0,
-      "position": 14
-    },
-    {
       "query": "fincj",
       "page": "https://nularo.com/guides/finch-app-review/",
       "impressions": 1,
@@ -1344,6 +1400,20 @@
       "position": 4
     },
     {
+      "query": "free ones",
+      "page": "https://nularo.com/guides/apple-watch-stress-app-free/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 14
+    },
+    {
+      "query": "free only",
+      "page": "https://nularo.com/guides/apple-watch-stress-app-free/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6
+    },
+    {
       "query": "gamification fitness",
       "page": "https://nularo.com/guides/gamified-fitness-apps/",
       "impressions": 1,
@@ -1370,13 +1440,6 @@
       "impressions": 1,
       "clicks": 0,
       "position": 48
-    },
-    {
-      "query": "gratis stress app apple watch",
-      "page": "https://nularo.com/guides/apple-watch-stress-app-free/",
-      "impressions": 1,
-      "clicks": 0,
-      "position": 1
     },
     {
       "query": "group accountability app",
@@ -1491,6 +1554,13 @@
       "position": 13
     },
     {
+      "query": "how much sleep should a 65 year old woman get",
+      "page": "https://nularo.com/guides/how-much-sleep-do-i-need/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 59
+    },
+    {
       "query": "how to check fitness age on apple watch",
       "page": "https://nularo.com/guides/apple-watch-fitness-age/",
       "impressions": 1,
@@ -1538,13 +1608,6 @@
       "impressions": 1,
       "clicks": 0,
       "position": 63
-    },
-    {
-      "query": "iphone sleep apps",
-      "page": "https://nularo.com/guides/apps-that-rate-your-sleep/",
-      "impressions": 1,
-      "clicks": 0,
-      "position": 84
     },
     {
       "query": "iphone sleep tracking app",
@@ -1631,6 +1694,13 @@
       "position": 76
     },
     {
+      "query": "no subscriptions",
+      "page": "https://nularo.com/guides/apple-watch-stress-app-free/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8
+    },
+    {
       "query": "normal sleep pattern apple watch",
       "page": "https://nularo.com/guides/apple-watch-sleep-graph-explained/",
       "impressions": 1,
@@ -1701,11 +1771,11 @@
       "position": 54
     },
     {
-      "query": "sleep app iphone",
+      "query": "sleep analysis iphone",
       "page": "https://nularo.com/guides/apps-that-rate-your-sleep/",
       "impressions": 1,
       "clicks": 0,
-      "position": 57
+      "position": 56
     },
     {
       "query": "sleep calculator time",
@@ -1953,6 +2023,13 @@
       "position": 89
     },
     {
+      "query": "whoop abonnement",
+      "page": "https://nularo.com/guides/whoop-subscription/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6
+    },
+    {
       "query": "whoop cost",
       "page": "https://nularo.com/guides/whoop-subscription/",
       "impressions": 1,
@@ -1974,6 +2051,13 @@
       "position": 70
     },
     {
+      "query": "whoop mg membership",
+      "page": "https://nularo.com/guides/whoop-subscription/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 53
+    },
+    {
       "query": "whoop one membership cost",
       "page": "https://nularo.com/guides/whoop-subscription/",
       "impressions": 1,
@@ -1986,6 +2070,13 @@
       "impressions": 1,
       "clicks": 0,
       "position": 66
+    },
+    {
+      "query": "whoop subscription",
+      "page": "https://nularo.com/guides/whoop-subscription/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 41
     },
     {
       "query": "with watch",
@@ -2028,6 +2119,13 @@
       "impressions": 1,
       "clicks": 0,
       "position": 3
+    },
+    {
+      "query": "\u58d3\u529b",
+      "page": "https://nularo.com/guides/apple-watch-stress-app-free/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1
     },
     {
       "query": "\u6709\u514d\u8cbb\u7684\u55ce",
@@ -2192,7 +2290,7 @@
     {
       "url": "https://nularo.com/guides/does-apple-watch-resting-heart-rate-include-sleep/",
       "verdict": "NEUTRAL",
-      "coverage": "URL is unknown to Google",
+      "coverage": "Discovered - currently not indexed",
       "last_crawl": null
     },
     {
@@ -2288,19 +2386,19 @@
     {
       "url": "https://nularo.com/guides/habitica-alternatives/",
       "verdict": "NEUTRAL",
-      "coverage": "URL is unknown to Google",
+      "coverage": "Discovered - currently not indexed",
       "last_crawl": null
     },
     {
       "url": "https://nularo.com/guides/how-to-track-sleep-on-apple-watch/",
       "verdict": "NEUTRAL",
-      "coverage": "URL is unknown to Google",
+      "coverage": "Discovered - currently not indexed",
       "last_crawl": null
     },
     {
       "url": "https://nularo.com/guides/sleep-cycle-app-alternatives/",
       "verdict": "NEUTRAL",
-      "coverage": "Discovered - currently not indexed",
+      "coverage": "URL is unknown to Google",
       "last_crawl": null
     },
     {
@@ -2312,7 +2410,7 @@
     {
       "url": "https://nularo.com/guides/revenge-bedtime-procrastination/",
       "verdict": "NEUTRAL",
-      "coverage": "URL is unknown to Google",
+      "coverage": "Discovered - currently not indexed",
       "last_crawl": null
     },
     {
@@ -2330,7 +2428,7 @@
     {
       "url": "https://nularo.com/guides/apps-like-pou/",
       "verdict": "NEUTRAL",
-      "coverage": "URL is unknown to Google",
+      "coverage": "Discovered - currently not indexed",
       "last_crawl": null
     },
     {
@@ -2396,7 +2494,7 @@
     {
       "url": "https://nularo.com/guides/widgetable-alternatives/",
       "verdict": "NEUTRAL",
-      "coverage": "Discovered - currently not indexed",
+      "coverage": "URL is unknown to Google",
       "last_crawl": null
     },
     {
