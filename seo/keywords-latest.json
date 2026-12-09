@@ -1,5 +1,5 @@
 {
-  "pulled": "2026-12-08",
+  "pulled": "2026-12-09",
   "source": "Google Autocomplete (US, English)",
   "backlog_demand": [
     {
@@ -209,7 +209,7 @@
         "apple health age score",
         "apple health age test",
         "apple health age release date",
-        "apple health age not showing",
+        "apple health age reddit",
         "apple health age calculator"
       ]
     },
@@ -576,12 +576,6 @@
       "best_rank": 1
     },
     {
-      "phrase": "bevel app apple watch",
-      "cluster": "alternatives",
-      "seen": 2,
-      "best_rank": 1
-    },
-    {
       "phrase": "bevel app reddit",
       "cluster": "alternatives",
       "seen": 2,
@@ -660,12 +654,6 @@
       "best_rank": 2
     },
     {
-      "phrase": "apple watch hrv where to find",
-      "cluster": "recovery-scores",
-      "seen": 2,
-      "best_rank": 2
-    },
-    {
       "phrase": "apple watch readiness score",
       "cluster": "recovery-scores",
       "seen": 2,
@@ -709,6 +697,18 @@
     },
     {
       "phrase": "share garmin sleep data with apple health",
+      "cluster": "together-and-who",
+      "seen": 2,
+      "best_rank": 2
+    },
+    {
+      "phrase": "college students sleeping in cars",
+      "cluster": "together-and-who",
+      "seen": 2,
+      "best_rank": 2
+    },
+    {
+      "phrase": "do college students sleep",
       "cluster": "together-and-who",
       "seen": 2,
       "best_rank": 2
