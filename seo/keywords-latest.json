@@ -1,5 +1,5 @@
 {
-  "pulled": "2026-12-10",
+  "pulled": "2026-12-11",
   "source": "Google Autocomplete (US, English)",
   "backlog_demand": [
     {
@@ -93,14 +93,13 @@
       "priority": 99,
       "exact_in_autocomplete": true,
       "rank": 1,
-      "suggestion_count": 6,
+      "suggestion_count": 5,
       "suggestions": [
         "mostly core sleep apple watch",
         "is apple watch sleep accurate",
         "which apple watch band is best for sleeping",
         "does apple watch track sleep accurately",
-        "how accurate is apple watch deep sleep",
-        "does apple watch help with sleep"
+        "how accurate is apple watch deep sleep"
       ]
     },
     {
@@ -209,8 +208,8 @@
         "apple health age score",
         "apple health age test",
         "apple health age release date",
-        "apple health age reddit",
-        "apple health age calculator"
+        "apple health age not showing",
+        "apple health age reddit"
       ]
     },
     {
@@ -320,10 +319,10 @@
         "is apple watch sleep score accurate reddit",
         "is apple watch sleep score reliable",
         "is apple watch 11 sleep score accurate",
+        "is my apple watch sleep score accurate",
         "apple watch sleep score is not accurate",
         "which sleep score is more accurate - garmin or apple watch",
-        "how accurate is your apple watch sleep score",
-        "is apple watch sleep accurate"
+        "how accurate is your apple watch sleep score"
       ]
     },
     {
@@ -382,12 +381,6 @@
       "cluster": "together-and-who",
       "seen": 3,
       "best_rank": 2
-    },
-    {
-      "phrase": "does apple watch have resting heart rate",
-      "cluster": "recovery-scores",
-      "seen": 3,
-      "best_rank": 3
     },
     {
       "phrase": "share sleep number data with apple health",
@@ -712,6 +705,12 @@
       "cluster": "together-and-who",
       "seen": 2,
       "best_rank": 2
+    },
+    {
+      "phrase": "apple watch petite wrist",
+      "cluster": "health-pets",
+      "seen": 2,
+      "best_rank": 3
     }
   ]
 }
