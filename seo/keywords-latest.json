@@ -1,5 +1,5 @@
 {
-  "pulled": "2026-12-11",
+  "pulled": "2026-12-12",
   "source": "Google Autocomplete (US, English)",
   "backlog_demand": [
     {
@@ -623,12 +623,6 @@
       "best_rank": 2
     },
     {
-      "phrase": "virtual pet app for iphone",
-      "cluster": "health-pets",
-      "seen": 2,
-      "best_rank": 2
-    },
-    {
       "phrase": "virtual pet apps",
       "cluster": "health-pets",
       "seen": 2,
@@ -655,12 +649,6 @@
     {
       "phrase": "biological age app",
       "cluster": "body-age",
-      "seen": 2,
-      "best_rank": 2
-    },
-    {
-      "phrase": "finch app vs fabulous app",
-      "cluster": "alternatives",
       "seen": 2,
       "best_rank": 2
     },
@@ -708,6 +696,18 @@
     },
     {
       "phrase": "apple watch petite wrist",
+      "cluster": "health-pets",
+      "seen": 2,
+      "best_rank": 3
+    },
+    {
+      "phrase": "best apple watch pet app",
+      "cluster": "health-pets",
+      "seen": 2,
+      "best_rank": 3
+    },
+    {
+      "phrase": "apple health benefits for dogs",
       "cluster": "health-pets",
       "seen": 2,
       "best_rank": 3
