@@ -202,13 +202,13 @@
       "suggestion_count": 10,
       "suggestions": [
         "apple health age",
-        "apple health age where to find",
         "apple health age test",
         "apple health age score",
         "apple health age release date",
-        "apple health age reddit",
         "apple health age calculator",
-        "apple health age release"
+        "apple health age reddit",
+        "apple health age release",
+        "apple health age app"
       ]
     },
     {
@@ -562,6 +562,12 @@
       "best_rank": 1
     },
     {
+      "phrase": "bevel app apple watch",
+      "cluster": "alternatives",
+      "seen": 2,
+      "best_rank": 1
+    },
+    {
       "phrase": "bevel app reddit",
       "cluster": "alternatives",
       "seen": 2,
@@ -646,6 +652,12 @@
       "best_rank": 2
     },
     {
+      "phrase": "bevel app vs apple health",
+      "cluster": "alternatives",
+      "seen": 2,
+      "best_rank": 2
+    },
+    {
       "phrase": "athlytic app review",
       "cluster": "alternatives",
       "seen": 2,
@@ -695,18 +707,6 @@
     },
     {
       "phrase": "best apple watch pet app",
-      "cluster": "health-pets",
-      "seen": 2,
-      "best_rank": 3
-    },
-    {
-      "phrase": "apple health benefits for dogs",
-      "cluster": "health-pets",
-      "seen": 2,
-      "best_rank": 3
-    },
-    {
-      "phrase": "virtual pet app for couples free",
       "cluster": "health-pets",
       "seen": 2,
       "best_rank": 3
