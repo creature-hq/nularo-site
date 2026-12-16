@@ -1,5 +1,5 @@
 {
-  "pulled": "2026-12-15",
+  "pulled": "2026-12-16",
   "source": "Google Autocomplete (US, English)",
   "backlog_demand": [
     {
@@ -202,13 +202,13 @@
       "suggestion_count": 10,
       "suggestions": [
         "apple health age",
-        "apple health age feature",
         "apple health age where to find",
-        "apple health age score",
         "apple health age test",
+        "apple health age score",
         "apple health age release date",
-        "apple health age not showing",
-        "apple health age reddit"
+        "apple health age reddit",
+        "apple health age calculator",
+        "apple health age release"
       ]
     },
     {
@@ -390,12 +390,6 @@
     {
       "phrase": "apple watch sleep score",
       "cluster": "watch-sleep",
-      "seen": 3,
-      "best_rank": 4
-    },
-    {
-      "phrase": "revenge bedtime procrastination definition",
-      "cluster": "bedtime-culture",
       "seen": 3,
       "best_rank": 4
     },
@@ -707,6 +701,12 @@
     },
     {
       "phrase": "apple health benefits for dogs",
+      "cluster": "health-pets",
+      "seen": 2,
+      "best_rank": 3
+    },
+    {
+      "phrase": "virtual pet app for couples free",
       "cluster": "health-pets",
       "seen": 2,
       "best_rank": 3
