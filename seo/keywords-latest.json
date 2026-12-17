@@ -1,5 +1,5 @@
 {
-  "pulled": "2026-12-16",
+  "pulled": "2026-12-17",
   "source": "Google Autocomplete (US, English)",
   "backlog_demand": [
     {
@@ -205,10 +205,10 @@
         "apple health age test",
         "apple health age score",
         "apple health age release date",
+        "apple health age not showing",
         "apple health age calculator",
         "apple health age reddit",
-        "apple health age release",
-        "apple health age app"
+        "apple health age release"
       ]
     },
     {
@@ -366,18 +366,6 @@
     {
       "phrase": "is there a tamagotchi app",
       "cluster": "health-pets",
-      "seen": 3,
-      "best_rank": 2
-    },
-    {
-      "phrase": "apple health age limit",
-      "cluster": "body-age",
-      "seen": 3,
-      "best_rank": 2
-    },
-    {
-      "phrase": "does sleep cycle app work for couples",
-      "cluster": "together-and-who",
       "seen": 3,
       "best_rank": 2
     },
@@ -617,6 +605,18 @@
     },
     {
       "phrase": "apple watch virtual pet app",
+      "cluster": "health-pets",
+      "seen": 2,
+      "best_rank": 2
+    },
+    {
+      "phrase": "apple health benefits for dogs",
+      "cluster": "health-pets",
+      "seen": 2,
+      "best_rank": 2
+    },
+    {
+      "phrase": "virtual pet app for couples free",
       "cluster": "health-pets",
       "seen": 2,
       "best_rank": 2
