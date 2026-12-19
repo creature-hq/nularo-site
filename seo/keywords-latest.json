@@ -1,5 +1,5 @@
 {
-  "pulled": "2026-12-18",
+  "pulled": "2026-12-19",
   "source": "Google Autocomplete (US, English)",
   "backlog_demand": [
     {
@@ -202,13 +202,13 @@
       "suggestion_count": 10,
       "suggestions": [
         "apple health age",
+        "apple health age feature",
         "apple health age score",
+        "apple health age test",
         "apple health age release date",
+        "apple health age not showing",
         "apple health age calculator",
-        "apple health age reddit",
-        "apple health age release",
-        "apple health age update",
-        "apple health age app"
+        "apple health age reddit"
       ]
     },
     {
@@ -550,6 +550,12 @@
       "best_rank": 1
     },
     {
+      "phrase": "bevel app apple watch",
+      "cluster": "alternatives",
+      "seen": 2,
+      "best_rank": 1
+    },
+    {
       "phrase": "bevel app reddit",
       "cluster": "alternatives",
       "seen": 2,
@@ -702,12 +708,6 @@
     {
       "phrase": "what is consistent sleep",
       "cluster": "watch-sleep",
-      "seen": 2,
-      "best_rank": 3
-    },
-    {
-      "phrase": "apple watch hrv where to find",
-      "cluster": "recovery-scores",
       "seen": 2,
       "best_rank": 3
     }
