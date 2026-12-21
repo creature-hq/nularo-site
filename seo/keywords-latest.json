@@ -1,5 +1,5 @@
 {
-  "pulled": "2026-12-20",
+  "pulled": "2026-12-21",
   "source": "Google Autocomplete (US, English)",
   "backlog_demand": [
     {
@@ -106,10 +106,11 @@
       "priority": 100,
       "exact_in_autocomplete": true,
       "rank": 1,
-      "suggestion_count": 5,
+      "suggestion_count": 6,
       "suggestions": [
         "readiness score apple watch series 10",
         "does apple watch series 10 have readiness score",
+        "will apple watch series 10 get readiness score",
         "apple watch readiness score",
         "recovery score apple watch",
         "apple watch is slow to respond"
@@ -187,11 +188,11 @@
         "does apple watch track stress",
         "does apple watch track stress levels",
         "does apple watch track stress like oura ring",
-        "does apple watch track stress and recovery",
         "does apple watch track stress and sleep",
-        "does apple watch track stress like garmin",
+        "does apple watch track stress and recovery",
         "does apple watch track stress like whoop",
-        "does apple watch track stress reddit"
+        "does apple watch track stress like garmin",
+        "do apple watches track stress levels"
       ]
     },
     {
@@ -202,13 +203,13 @@
       "suggestion_count": 10,
       "suggestions": [
         "apple health age",
-        "apple health age feature",
         "apple health age score",
         "apple health age test",
         "apple health age release date",
         "apple health age not showing",
         "apple health age calculator",
-        "apple health age reddit"
+        "apple health age reddit",
+        "apple health age release"
       ]
     },
     {
@@ -293,16 +294,16 @@
     {
       "keyword": "pokemon sleep without apple watch",
       "priority": 120,
-      "exact_in_autocomplete": false,
-      "rank": null,
+      "exact_in_autocomplete": true,
+      "rank": 1,
       "suggestion_count": 10,
       "suggestions": [
+        "pokemon sleep without apple watch",
         "pokemon sleep no apple watch",
         "pokemon sleep apple watch",
         "pokemon sleep apple watch face",
         "pokemon sleep apple watch app",
         "pokemon sleep apple watch reddit",
-        "pokemon sleep apple watch not working",
         "apple watch se pokemon sleep",
         "pokemon sleep apple watch wallpaper"
       ]
@@ -317,8 +318,8 @@
         "is apple watch sleep score accurate",
         "is apple watch sleep score accurate reddit",
         "is apple watch sleep score reliable",
-        "is apple watch 11 sleep score accurate",
         "is my apple watch sleep score accurate",
+        "is apple watch 11 sleep score accurate",
         "apple watch sleep score is not accurate",
         "which sleep score is more accurate - garmin or apple watch",
         "how accurate is your apple watch sleep score"
@@ -370,6 +371,12 @@
       "best_rank": 2
     },
     {
+      "phrase": "apple watch readiness score",
+      "cluster": "recovery-scores",
+      "seen": 3,
+      "best_rank": 2
+    },
+    {
       "phrase": "share sleep number data with apple health",
       "cluster": "together-and-who",
       "seen": 3,
@@ -412,13 +419,19 @@
       "best_rank": 1
     },
     {
+      "phrase": "virtual pet app for apple watch",
+      "cluster": "health-pets",
+      "seen": 2,
+      "best_rank": 1
+    },
+    {
       "phrase": "tamagotchi app for apple watch",
       "cluster": "health-pets",
       "seen": 2,
       "best_rank": 1
     },
     {
-      "phrase": "gamified habit app reddit",
+      "phrase": "gamify habits app reddit",
       "cluster": "health-pets",
       "seen": 2,
       "best_rank": 1
@@ -550,12 +563,6 @@
       "best_rank": 1
     },
     {
-      "phrase": "bevel app apple watch",
-      "cluster": "alternatives",
-      "seen": 2,
-      "best_rank": 1
-    },
-    {
       "phrase": "bevel app reddit",
       "cluster": "alternatives",
       "seen": 2,
@@ -604,7 +611,7 @@
       "best_rank": 1
     },
     {
-      "phrase": "apple watch virtual pet app",
+      "phrase": "best apple watch pet app",
       "cluster": "health-pets",
       "seen": 2,
       "best_rank": 2
@@ -634,13 +641,13 @@
       "best_rank": 2
     },
     {
-      "phrase": "apple watch readiness score",
-      "cluster": "recovery-scores",
+      "phrase": "biological age app",
+      "cluster": "body-age",
       "seen": 2,
       "best_rank": 2
     },
     {
-      "phrase": "biological age app",
+      "phrase": "biological age vs",
       "cluster": "body-age",
       "seen": 2,
       "best_rank": 2
@@ -682,12 +689,6 @@
       "best_rank": 2
     },
     {
-      "phrase": "college students sleeping in cars",
-      "cluster": "together-and-who",
-      "seen": 2,
-      "best_rank": 2
-    },
-    {
       "phrase": "do college students sleep",
       "cluster": "together-and-who",
       "seen": 2,
@@ -700,7 +701,7 @@
       "best_rank": 3
     },
     {
-      "phrase": "best apple watch pet app",
+      "phrase": "apple watch virtual pet app",
       "cluster": "health-pets",
       "seen": 2,
       "best_rank": 3
