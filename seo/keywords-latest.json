@@ -1,5 +1,5 @@
 {
-  "pulled": "2026-12-22",
+  "pulled": "2026-12-23",
   "source": "Google Autocomplete (US, English)",
   "backlog_demand": [
     {
@@ -203,13 +203,13 @@
       "suggestion_count": 10,
       "suggestions": [
         "apple health age",
-        "apple health age score",
+        "apple health age feature",
+        "apple health age where to find",
         "apple health age test",
+        "apple health age score",
         "apple health age release date",
         "apple health age not showing",
-        "apple health age calculator",
-        "apple health age reddit",
-        "apple health age release"
+        "apple health age calculator"
       ]
     },
     {
@@ -272,11 +272,10 @@
       "priority": 118,
       "exact_in_autocomplete": false,
       "rank": null,
-      "suggestion_count": 5,
+      "suggestion_count": 4,
       "suggestions": [
         "revenge sleep procrastination adhd reddit",
         "is revenge bedtime procrastination a mental illness",
-        "define revenge bedtime procrastination",
         "what is revenge bedtime procrastination",
         "how to get rid of revenge bedtime procrastination"
       ]
@@ -641,6 +640,12 @@
       "best_rank": 2
     },
     {
+      "phrase": "sleep score apple watch vs oura ring",
+      "cluster": "watch-sleep",
+      "seen": 2,
+      "best_rank": 2
+    },
+    {
       "phrase": "biological age app",
       "cluster": "body-age",
       "seen": 2,
@@ -653,13 +658,13 @@
       "best_rank": 2
     },
     {
-      "phrase": "bevel app vs apple health",
+      "phrase": "finch app vs fabulous app",
       "cluster": "alternatives",
       "seen": 2,
       "best_rank": 2
     },
     {
-      "phrase": "athlytic app review",
+      "phrase": "bevel app vs apple health",
       "cluster": "alternatives",
       "seen": 2,
       "best_rank": 2
@@ -671,8 +676,20 @@
       "best_rank": 2
     },
     {
+      "phrase": "athlytic app review",
+      "cluster": "alternatives",
+      "seen": 2,
+      "best_rank": 2
+    },
+    {
       "phrase": "habitica app review",
       "cluster": "alternatives",
+      "seen": 2,
+      "best_rank": 2
+    },
+    {
+      "phrase": "revenge bedtime procrastination and adhd",
+      "cluster": "bedtime-culture",
       "seen": 2,
       "best_rank": 2
     },
@@ -693,24 +710,6 @@
       "cluster": "together-and-who",
       "seen": 2,
       "best_rank": 2
-    },
-    {
-      "phrase": "apple watch petite wrist",
-      "cluster": "health-pets",
-      "seen": 2,
-      "best_rank": 3
-    },
-    {
-      "phrase": "apple watch virtual pet app",
-      "cluster": "health-pets",
-      "seen": 2,
-      "best_rank": 3
-    },
-    {
-      "phrase": "what is consistent sleep",
-      "cluster": "watch-sleep",
-      "seen": 2,
-      "best_rank": 3
     }
   ]
 }
