@@ -1,5 +1,5 @@
 {
-  "pulled": "2026-12-25",
+  "pulled": "2026-12-26",
   "source": "Google Autocomplete (US, English)",
   "backlog_demand": [
     {
@@ -170,12 +170,11 @@
       "priority": 106,
       "exact_in_autocomplete": true,
       "rank": 1,
-      "suggestion_count": 4,
+      "suggestion_count": 3,
       "suggestions": [
         "readiness score apple watch series 11",
         "does apple watch series 11 have readiness score",
-        "will apple watch series 11 get readiness score",
-        "apple watch readiness score"
+        "will apple watch series 11 get readiness score"
       ]
     },
     {
@@ -198,18 +197,18 @@
     {
       "keyword": "apple health age",
       "priority": 108,
-      "exact_in_autocomplete": true,
-      "rank": 1,
+      "exact_in_autocomplete": false,
+      "rank": null,
       "suggestion_count": 10,
       "suggestions": [
-        "apple health age",
         "apple health age feature",
+        "apple health age where to find",
         "apple health age test",
         "apple health age score",
         "apple health age release date",
         "apple health age not showing",
-        "apple health age reddit",
-        "apple health age calculator"
+        "apple health age calculator",
+        "apple health age reddit"
       ]
     },
     {
