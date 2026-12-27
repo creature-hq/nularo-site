@@ -1,5 +1,5 @@
 {
-  "pulled": "2026-12-26",
+  "pulled": "2026-12-27",
   "source": "Google Autocomplete (US, English)",
   "backlog_demand": [
     {
@@ -170,11 +170,12 @@
       "priority": 106,
       "exact_in_autocomplete": true,
       "rank": 1,
-      "suggestion_count": 3,
+      "suggestion_count": 4,
       "suggestions": [
         "readiness score apple watch series 11",
         "does apple watch series 11 have readiness score",
-        "will apple watch series 11 get readiness score"
+        "will apple watch series 11 get readiness score",
+        "apple watch readiness score"
       ]
     },
     {
@@ -197,17 +198,17 @@
     {
       "keyword": "apple health age",
       "priority": 108,
-      "exact_in_autocomplete": false,
-      "rank": null,
+      "exact_in_autocomplete": true,
+      "rank": 1,
       "suggestion_count": 10,
       "suggestions": [
+        "apple health age",
         "apple health age feature",
         "apple health age where to find",
         "apple health age test",
         "apple health age score",
         "apple health age release date",
         "apple health age not showing",
-        "apple health age calculator",
         "apple health age reddit"
       ]
     },
@@ -375,16 +376,16 @@
       "best_rank": 2
     },
     {
-      "phrase": "share sleep number data with apple health",
-      "cluster": "together-and-who",
+      "phrase": "apple watch sleep score",
+      "cluster": "watch-sleep",
       "seen": 3,
       "best_rank": 3
     },
     {
-      "phrase": "apple watch sleep score",
-      "cluster": "watch-sleep",
+      "phrase": "share sleep number data with apple health",
+      "cluster": "together-and-who",
       "seen": 3,
-      "best_rank": 4
+      "best_rank": 3
     },
     {
       "phrase": "share fitbit sleep data with apple health",
