@@ -1,5 +1,5 @@
 {
-  "pulled": "2026-12-27",
+  "pulled": "2026-12-28",
   "source": "Google Autocomplete (US, English)",
   "backlog_demand": [
     {
@@ -158,10 +158,11 @@
       "priority": 105,
       "exact_in_autocomplete": true,
       "rank": 1,
-      "suggestion_count": 3,
+      "suggestion_count": 4,
       "suggestions": [
         "why does gen z sleep so late",
         "why is the letter z associated with sleep",
+        "why is gen z so woke",
         "are gen z soft"
       ]
     },
@@ -209,7 +210,7 @@
         "apple health age score",
         "apple health age release date",
         "apple health age not showing",
-        "apple health age reddit"
+        "apple health age calculator"
       ]
     },
     {
@@ -370,16 +371,16 @@
       "best_rank": 2
     },
     {
-      "phrase": "apple watch readiness score",
-      "cluster": "recovery-scores",
+      "phrase": "apple watch sleep score",
+      "cluster": "watch-sleep",
       "seen": 3,
       "best_rank": 2
     },
     {
-      "phrase": "apple watch sleep score",
-      "cluster": "watch-sleep",
+      "phrase": "apple watch readiness score",
+      "cluster": "recovery-scores",
       "seen": 3,
-      "best_rank": 3
+      "best_rank": 2
     },
     {
       "phrase": "share sleep number data with apple health",
