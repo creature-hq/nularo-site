@@ -1,5 +1,5 @@
 {
-  "pulled": "2026-12-28",
+  "pulled": "2026-12-29",
   "source": "Google Autocomplete (US, English)",
   "backlog_demand": [
     {
@@ -371,12 +371,6 @@
       "best_rank": 2
     },
     {
-      "phrase": "apple watch sleep score",
-      "cluster": "watch-sleep",
-      "seen": 3,
-      "best_rank": 2
-    },
-    {
       "phrase": "apple watch readiness score",
       "cluster": "recovery-scores",
       "seen": 3,
@@ -387,6 +381,12 @@
       "cluster": "together-and-who",
       "seen": 3,
       "best_rank": 3
+    },
+    {
+      "phrase": "apple watch sleep score",
+      "cluster": "watch-sleep",
+      "seen": 3,
+      "best_rank": 4
     },
     {
       "phrase": "share fitbit sleep data with apple health",
