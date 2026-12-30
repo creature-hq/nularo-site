@@ -1,5 +1,5 @@
 {
-  "pulled": "2026-12-29",
+  "pulled": "2026-12-30",
   "source": "Google Autocomplete (US, English)",
   "backlog_demand": [
     {
@@ -205,9 +205,9 @@
       "suggestions": [
         "apple health age",
         "apple health age feature",
+        "apple health age score",
         "apple health age where to find",
         "apple health age test",
-        "apple health age score",
         "apple health age release date",
         "apple health age not showing",
         "apple health age calculator"
@@ -377,16 +377,22 @@
       "best_rank": 2
     },
     {
-      "phrase": "share sleep number data with apple health",
-      "cluster": "together-and-who",
+      "phrase": "apple watch sleep score",
+      "cluster": "watch-sleep",
       "seen": 3,
       "best_rank": 3
     },
     {
-      "phrase": "apple watch sleep score",
-      "cluster": "watch-sleep",
+      "phrase": "apple health age limit",
+      "cluster": "body-age",
       "seen": 3,
-      "best_rank": 4
+      "best_rank": 3
+    },
+    {
+      "phrase": "share sleep number data with apple health",
+      "cluster": "together-and-who",
+      "seen": 3,
+      "best_rank": 3
     },
     {
       "phrase": "share fitbit sleep data with apple health",
@@ -635,6 +641,12 @@
       "best_rank": 2
     },
     {
+      "phrase": "tamagotchi app for iphone",
+      "cluster": "health-pets",
+      "seen": 2,
+      "best_rank": 2
+    },
+    {
       "phrase": "gamified habit tracker reddit",
       "cluster": "health-pets",
       "seen": 2,
@@ -643,6 +655,12 @@
     {
       "phrase": "sleep score apple watch vs oura ring",
       "cluster": "watch-sleep",
+      "seen": 2,
+      "best_rank": 2
+    },
+    {
+      "phrase": "apple watch hrv where to find",
+      "cluster": "recovery-scores",
       "seen": 2,
       "best_rank": 2
     },
@@ -665,7 +683,7 @@
       "best_rank": 2
     },
     {
-      "phrase": "bevel app vs apple health",
+      "phrase": "athlytic app review",
       "cluster": "alternatives",
       "seen": 2,
       "best_rank": 2
@@ -677,20 +695,8 @@
       "best_rank": 2
     },
     {
-      "phrase": "athlytic app review",
-      "cluster": "alternatives",
-      "seen": 2,
-      "best_rank": 2
-    },
-    {
       "phrase": "habitica app review",
       "cluster": "alternatives",
-      "seen": 2,
-      "best_rank": 2
-    },
-    {
-      "phrase": "revenge bedtime procrastination and adhd",
-      "cluster": "bedtime-culture",
       "seen": 2,
       "best_rank": 2
     },
@@ -702,12 +708,6 @@
     },
     {
       "phrase": "share garmin sleep data with apple health",
-      "cluster": "together-and-who",
-      "seen": 2,
-      "best_rank": 2
-    },
-    {
-      "phrase": "do college students sleep",
       "cluster": "together-and-who",
       "seen": 2,
       "best_rank": 2
