@@ -1,5 +1,5 @@
 {
-  "pulled": "2026-12-31",
+  "pulled": "2027-01-01",
   "source": "Google Autocomplete (US, English)",
   "backlog_demand": [
     {
@@ -210,7 +210,7 @@
         "apple health age test",
         "apple health age release date",
         "apple health age not showing",
-        "apple health age calculator"
+        "apple health age reddit"
       ]
     },
     {
@@ -377,12 +377,6 @@
       "best_rank": 2
     },
     {
-      "phrase": "apple watch sleep score",
-      "cluster": "watch-sleep",
-      "seen": 3,
-      "best_rank": 3
-    },
-    {
       "phrase": "apple health age limit",
       "cluster": "body-age",
       "seen": 3,
@@ -393,6 +387,12 @@
       "cluster": "together-and-who",
       "seen": 3,
       "best_rank": 3
+    },
+    {
+      "phrase": "apple watch sleep score",
+      "cluster": "watch-sleep",
+      "seen": 3,
+      "best_rank": 4
     },
     {
       "phrase": "share fitbit sleep data with apple health",
@@ -677,19 +677,25 @@
       "best_rank": 2
     },
     {
+      "phrase": "fitness age apple health app",
+      "cluster": "body-age",
+      "seen": 2,
+      "best_rank": 2
+    },
+    {
       "phrase": "finch app vs fabulous app",
       "cluster": "alternatives",
       "seen": 2,
       "best_rank": 2
     },
     {
-      "phrase": "athlytic app review",
+      "phrase": "athlytic vs whoop",
       "cluster": "alternatives",
       "seen": 2,
       "best_rank": 2
     },
     {
-      "phrase": "athlytic vs whoop",
+      "phrase": "athlytic app review",
       "cluster": "alternatives",
       "seen": 2,
       "best_rank": 2
@@ -703,12 +709,6 @@
     {
       "phrase": "how to stop doomscrolling at night reddit",
       "cluster": "bedtime-culture",
-      "seen": 2,
-      "best_rank": 2
-    },
-    {
-      "phrase": "share garmin sleep data with apple health",
-      "cluster": "together-and-who",
       "seen": 2,
       "best_rank": 2
     }
